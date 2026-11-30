@@ -3,7 +3,7 @@
 import json, glob, re, base64, gzip, os, sys, time
 out = sys.argv[1]; lim = time.time() - 60 * float(sys.argv[2] if len(sys.argv) > 2 else 90)
 parti = {}; tutte = []
-for f in glob.glob('/tmp/claude-tool-results/**/*.json', recursive=True) + glob.glob('/tmp/claude-tool-results/**/*.txt', recursive=True):
+for f in glob.glob('/tmp/claude-tool-results/**/*.json', recursive=True) + glob.glob('/root/.claude/projects/**/tool-results/*.json', recursive=True) + glob.glob('/tmp/claude-tool-results/**/*.txt', recursive=True):
     if os.path.getmtime(f) < lim: continue
     try:
         t = open(f, encoding='utf-8').read()

@@ -304,7 +304,8 @@
    "path": "/vendita-case/milano/quartiere-forlanini/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Arco della Pace",
@@ -381,7 +382,8 @@
    "path": "/vendita-case/milano/piazza-napoli/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Isola",
@@ -403,7 +405,8 @@
    "path": "/vendita-case/milano/piazzale-siena/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "De Angeli",
@@ -505,7 +508,8 @@
    "path": "/vendita-case/milano/rovereto/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Bande Nere",
@@ -520,7 +524,8 @@
    "path": "/vendita-case/milano/rubattino/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Udine",
@@ -565,14 +570,16 @@
    "path": "/vendita-case/milano/portello-parco-vittoria/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Primaticcio",
    "path": "/vendita-case/milano/primaticcio/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Ghisolfa - Mac Mahon",
@@ -595,7 +602,8 @@
    "path": "/vendita-case/milano/prato-centenaro/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Cimiano",
@@ -626,7 +634,8 @@
    "path": "/vendita-case/milano/quartiere-feltre/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Gorla",
@@ -641,7 +650,8 @@
    "path": "/vendita-case/milano/qt8/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Dergano",
@@ -672,14 +682,16 @@
    "path": "/vendita-case/milano/san-siro/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Precotto",
    "path": "/vendita-case/milano/precotto/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Monte Stella",
@@ -726,7 +738,8 @@
    "path": "/vendita-case/milano/ponte-nuovo/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Niguarda",
@@ -764,14 +777,16 @@
    "path": "/vendita-case/milano/quarto-cagnino/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "San Carlo",
    "path": "/vendita-case/milano/san-carlo/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Bignami - Ponale",
@@ -786,14 +801,16 @@
    "path": "/vendita-case/milano/quartiere-adriano/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Quartiere Olmi",
    "path": "/vendita-case/milano/quartiere-olmi/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Bovisasca",
@@ -816,7 +833,8 @@
    "path": "/vendita-case/milano/quarto-oggiaro/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Gallaratese",
@@ -869,14 +887,16 @@
    "path": "/vendita-case/milano/roserio/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Quinto Romano",
    "path": "/vendita-case/milano/quinto-romano/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Uptown - MIND - Cascina Merlata",

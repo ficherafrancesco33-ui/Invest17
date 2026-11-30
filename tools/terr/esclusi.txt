@@ -1632,3 +1632,9 @@
 134964403;nuda proprietà
 135049055;progetto / nuova costruzione
 135063385;nuda proprietà
+134937575;progetto / nuova costruzione
+135021869;nuda proprietà
+135062493;asta
+135062797;asta
+135075659;non residenziale
+135137929;uso non abitativo
