@@ -142,7 +142,7 @@ const V_EPOCA = { nuova: ["Dopo il 2015", 1.04], recente: ["1990–2015", 1.02],
   epoca: ["D'epoca signorile", 1.05], epocapop: ["D'epoca popolare", 0.97] };
 const V_DEF = { tipo: "appartamento", mq: 60, locali: 2, bagni: 1, balcone: 0, terrazzo: 0, giardino: 0, cantina: 0, box: "no", piano: 2, ascensore: true,
   ultimo: false, stato: "buono", costoLavori: 1000, classe: "?", epoca: "anni70", espo: "singola", vista: "normale",
-  risc: "centralizzato", portineria: false, condominio: "buono", posizione: "media", arredato: false, prezzo: 0, condo: 0, anno: 0, orient: "", note: "", fraz: 0 };
+  risc: "centralizzato", portineria: false, condominio: "buono", posizione: "media", arredato: false, prezzo: 0, condo: 0, anno: 0, ante67: false, orient: "", note: "", fraz: 0 };
 
 function vCalcola(inp, ctx) {
   const q = Object.assign({}, V_DEF, inp); q.stato = V_ALIAS[q.stato] || q.stato; if (!V_STATO[q.stato]) q.stato = "buono";
@@ -224,7 +224,7 @@ function vCalcola(inp, ctx) {
   const sc = scenari(im, { offMax: acquisto });
   return { affid, cmp, wC: cmp ? 1 : 0, sup, supEst, k, kTot, st, fP, vO, vOp, vS, fonteO, vOfascia, vOomi, omiCheck, mqReale, base, box, valCasa, valore, fraz,
     m1: cmp ? sup * (cmp.vO * fP) * kTot : null, m2: cmp && vObase ? sup * vObase * fP * kTot : null, vObase, fonteBase,
-    min: valore * (1 - incer), max: Math.max(valore * (1 + incer), fraz ? fraz.valore : 0), valDopo, lavori,
+    min: valore * (1 - incer), max: Math.max(valore * (1 + Math.min(incer, 0.015)), fraz ? fraz.valore : 0), valDopo, lavori,
     canone, medio, breve, sc, acquisto, prezzo: +q.prezzo || 0, sconto: +q.prezzo > 0 ? (valore - q.prezzo) / valore : null,
     offerta: +q.prezzo > 0 ? Math.min(+q.prezzo, valore) : valore * 0.97,
     margine: valDopo ? valDopo - (acquisto * (1 + IMPOSTAZIONI.costi_acquisto_pct) + lavori) : null };
@@ -254,7 +254,7 @@ function vForm(id, ctxHtml, q) {
         <input type="range" data-k="costoLavori" min="200" max="4000" step="10" value="${q.costoLavori || 1000}"></label>
       <label class="vlav" ${q.stato === "ristrutturare" ? "" : "hidden"}><span>Totale lavori (preventivo)</span><input type="number" data-x="lavTot" step="1000" min="0" value="${Math.round((q.costoLavori || 1000) * (q.mq || 0))}"><em>€</em></label>
       ${s("classe", "Classe energetica", { "?": "Non so", A: "A", B: "B", C: "C", D: "D", E: "E", F: "F", G: "G" })}
-      ${s("epoca", "Palazzo", V_EPOCA)}${n("anno", "Anno di costruzione")}${s("condominio", "Condominio", { buono: "Normale", rifatto: "Facciata rifatta", dafare: "Lavori in arrivo" })}
+      ${s("epoca", "Palazzo", V_EPOCA)}${n("anno", "Anno di costruzione")}${c("ante67", "Ante '67 (prima del 1967)")}${s("condominio", "Condominio", { buono: "Normale", rifatto: "Facciata rifatta", dafare: "Lavori in arrivo" })}
     </div></fieldset>
     <fieldset><legend>Posizione e comfort</legend><div class="vg">
       ${s("posizione", "Via", { media: "Normale", pregio: "Di pregio", rumorosa: "Trafficata" })}
@@ -356,7 +356,7 @@ function vDettaglio(x, ctx) {
     ["Piano", `${q.piano == 0 ? "terra" : q.piano + "°"}${q.ultimo ? " (ultimo)" : ""} · ascensore ${si(q.ascensore)}`],
     ["Stato", (V_STATO[q.stato] || [q.stato])[0] + (q.stato === "ristrutturare" ? ` · lavori ${eur(q.costoLavori)}/m² (${eur(q.costoLavori * q.mq)})` : "")],
     ["Spazi in più", [q.balcone && `balconi ${q.balcone} m²`, q.terrazzo && `terrazzo ${q.terrazzo} m²`, q.giardino && `giardino ${q.giardino} m²`, q.cantina && `cantina ${q.cantina} m²`, `box: ${box}`].filter(Boolean).join(" · ")],
-    ["Classe / epoca", `${q.classe === "?" ? "non indicata" : q.classe} · ${(V_EPOCA[q.epoca] || [q.epoca])[0]}`],
+    ["Classe / epoca", `${q.classe === "?" ? "non indicata" : q.classe} · ${(V_EPOCA[q.epoca] || [q.epoca])[0]}${q.ante67 ? " · ante '67 (prima del 1967)" : ""}`],
     ["Esposizione / vista", `${q.espo}${q.orient ? " " + q.orient : ""} · ${q.vista}`],
     ["Riscaldamento", q.risc + (q.portineria ? " · portineria" : "") + (q.arredato ? " · arredato" : "")],
     +q.fraz ? ["Frazionabile", `in ${q.fraz} unità`] : null,

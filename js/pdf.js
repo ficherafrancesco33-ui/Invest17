@@ -152,6 +152,8 @@ async function mmPdfFoto(arg) {
   return foto;
 }
 // la finestra va aperta subito al tocco (Safari blocca le finestre aperte dopo un'attesa); il PDF ci viene scritto dopo
+// nome del file: "Valutazione Via Ripamonti 166 Milano.pdf"
+function pdfNomeFile(nome) { return ("Valutazione " + String(nome || "immobile").replace(/[\\/:*?"<>|,]+/g, " ").replace(/\s+/g, " ").trim()).slice(0, 90) + ".pdf"; }
 function pdfFinestra() { const w = window.open("", "_blank"); if (w) try { w.document.write('<!doctype html><meta name="viewport" content="width=device-width"><body style="font:600 18px -apple-system,Arial;color:#6a1828;display:grid;place-items:center;height:90vh;background:#fbf7f0">Preparo il PDF…</body>'); } catch (e) {} return w; }
 function pdfApri(html, w0) {
   const w = w0 && !w0.closed ? w0 : window.open("", "_blank");
@@ -161,9 +163,14 @@ function pdfApri(html, w0) {
 // se le finestre sono bloccate lo apro dentro l'app, a tutto schermo, con Stampa / Salva PDF
 function pdfInApp(html) { document.getElementById("pdfapp")?.remove(); const d = document.createElement("div"); d.id = "pdfapp";
   d.style.cssText = "position:fixed;inset:0;z-index:5000;background:#e9e4dc;display:flex;flex-direction:column";
-  d.innerHTML = `<div style="display:flex;justify-content:space-between;gap:8px;padding:calc(env(safe-area-inset-top,0px) + 8px) 12px 8px;background:#fbf7f0;border-bottom:1px solid #c9a24b"><button class="btn sec" data-x style="height:44px">‹ Torna all'app</button><button class="btn pri" data-p style="height:44px">Stampa / Salva PDF</button></div><iframe style="flex:1;border:0;width:100%;background:#fff"></iframe>`;
+  d.innerHTML = `<div style="display:flex;justify-content:space-between;gap:8px;padding:calc(env(safe-area-inset-top,0px) + 8px) 12px 8px;background:#fbf7f0;border-bottom:1px solid #c9a24b"><button class="btn sec" data-x style="height:44px">‹ Torna all'app</button><button class="btn pri" data-p style="height:44px">Condividi PDF</button></div><iframe style="flex:1;border:0;width:100%;background:#fff"></iframe>`;
   document.body.appendChild(d); const f = d.querySelector("iframe"); f.srcdoc = html;
-  d.querySelector("[data-x]").onclick = () => d.remove(); d.querySelector("[data-p]").onclick = () => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch (e) {} }; }
+  d.querySelector("[data-x]").onclick = () => d.remove(); const b = d.querySelector("[data-p]");
+  b.onclick = async () => { const W = f.contentWindow; if (!W || !W.mcFa) return;
+    if (W.mcFile) { const file = new File([W.mcFile], W.mcFile.name, { type: "application/pdf" }); if (!(await W.mcInvia(file, navigator))) b.textContent = "Tocca per inviare"; else b.textContent = "Condividi PDF"; return; }
+    b.textContent = "Preparo il PDF…"; b.disabled = true;
+    try { await W.mcFa(); b.textContent = "Tocca per inviare"; } catch (e) { b.textContent = "Condividi PDF"; alert("Non riesco a preparare il PDF: controlla la connessione e riprova."); }
+    b.disabled = false; }; }
 async function mmPdf(arg) {
   if (window.__pdfHtml) return mmPdfHtml(arg, {});
   if (store.get("pdf_mappa", "piantina") === "piantina") { pdfApri(mmPdfHtml(arg, {})); return; }   // piantina: niente da disegnare, si apre subito
@@ -176,7 +183,7 @@ async function mmPdf(arg) {
   const foto = await mmPdfFoto(arg);
   if (annullato) return;
   const html = mmPdfHtml(arg, foto);
-  ov.querySelector(".pdfbox").innerHTML = `<b style="font-size:20px">Il PDF è pronto</b><span>${foto.cov ? "Con la mappa in copertina." : "La mappa non si è caricata: il PDF ha la cartina semplice."} Si apre in una nuova scheda: da lì "Salva PDF" e "Torna all'app".</span>
+  ov.querySelector(".pdfbox").innerHTML = `<b style="font-size:20px">Il PDF è pronto</b><span>${foto.cov ? "Con la mappa in copertina." : "La mappa non si è caricata: il PDF ha la cartina semplice."} Si apre in una nuova scheda: da lì "Condividi PDF" per mandarlo su WhatsApp o per email, e "Torna all'app".</span>
     <button class="btn pri" data-pdfgo>Apri il PDF</button><button class="btn sec" data-pdfx>Chiudi</button>`;
   ov.querySelector("[data-pdfgo]").addEventListener("click", () => { if (pdfApri(html)) ov.remove(); });
 }
@@ -275,7 +282,7 @@ function mmPdfHtml({ r, q, ctx }, foto = {}) {
   if (near.staz[0] && near.staz[0].d < 700) pro.push(`Metro ${near.staz[0].n} a ${mmin(near.staz[0].d)} minuti a piedi`);
   if (ctx.zona && ctx.zona.y > 0) pro.push(`Mercato della zona in crescita (+${num(ctx.zona.y, 1)}% annuo)`);
   if ("EFG".includes(q.classe) && q.classe !== "?") con.push(`Classe energetica ${q.classe}: consumi e futuri lavori di efficientamento da considerare`);
-  if (["anni50", "anni70"].includes(q.epoca) || (q.anno && q.anno < 1975)) con.push(`Edificio ${q.anno ? "del " + q.anno : "degli anni " + (q.epoca === "anni50" ? "'50-'60" : "'70-'80")}: impianti e parti comuni da verificare`);
+  if (["anni50", "anni70"].includes(q.epoca) || q.ante67 || (q.anno && q.anno < 1975)) con.push(`Edificio ${q.anno ? "del " + q.anno : q.ante67 ? "ante '67" : "degli anni " + (q.epoca === "anni50" ? "'50-'60" : "'70-'80")}: impianti e parti comuni da verificare`);
   if (q.condo && q.condo * 12 / q.mq > 30) con.push(`Spese condominiali elevate (${eur(q.condo * 12)}/anno): incidono su gestione e trattativa`);
   if (q.stato === "ristrutturare" || q.stato === "rinfrescare") con.push("Lavori da preventivare: incidono su prezzo e tempi di vendita");
   if (q.piano <= 0 && q.tipo !== "villetta") con.push("Piano terra: minore luce e privacy");
@@ -399,7 +406,8 @@ tr.hl td{background:#fbf5ea}tr.hl td:first-child{box-shadow:inset 2.5pt 0 0 ${C.
 .range .hd .big{font-size:26pt;color:${C.bx};font-weight:500}
 .bar{position:relative;height:10px;border-radius:6px;background:linear-gradient(90deg,#efe6d6,${C.oro2} 35%,${C.oro} 50%,${C.oro2} 65%,#efe6d6);margin:7mm 0 7mm}
 .bar i{position:absolute;top:-5px;width:2px;height:20px;background:${C.bx}}
-.bar em{position:absolute;top:-17px;transform:translateX(-50%);font-style:normal;font-size:6.6pt;color:${C.bx};font-weight:600;white-space:nowrap}
+.bar .liv{position:absolute;top:-7px;width:4px;height:24px;margin-left:-2px;border-radius:2px;background:${C.bx};box-shadow:0 0 0 1.5px #fff}
+.bar em{position:absolute;top:-22px;transform:translateX(-50%);font-style:normal;font-size:6.6pt;color:${C.bx};font-weight:600;white-space:nowrap}
 .bar u{position:absolute;top:15px;transform:translateX(-50%);text-decoration:none;font-size:6.3pt;color:${C.mut};white-space:nowrap}
 .meth{display:grid;grid-template-columns:1fr 1fr;gap:3mm}.meth div{border:.6pt solid ${C.line};padding:2.5mm 3mm;background:#fff}
 .meth small{display:block;letter-spacing:.14em;font-size:6pt;text-transform:uppercase;color:${C.oro}}.meth b{font-family:"Cormorant Garamond",serif;font-size:14pt;color:${C.bx};font-weight:500}
@@ -423,8 +431,10 @@ tr.hl td{background:#fbf5ea}tr.hl td:first-child{box-shadow:inset 2.5pt 0 0 ${C.
 .appbar .back{background:#fff;color:${C.bx};border:1.5px solid ${C.oro}}.appbar .go{background:${C.bx};color:#fff;border:1.5px solid ${C.oro2}}
 }
 @media print{.appbar{display:none}.wrap{padding:0}}
+.inapp .appbar{display:none}.inapp body{padding-top:20px}
+.mcpdf body{background:#fff;padding:0;min-width:0}.mcpdf .appbar{display:none}.mcpdf .wrap{width:184mm;padding:0;margin:0;box-shadow:none}
 </style></head><body>
-<div class="appbar"><button class="back" onclick="try{window.opener&&window.opener.focus()}catch(e){};window.close();setTimeout(function(){location.href='${esc(location.href.split("#")[0] + "#milano/cliente")}'},250)">‹ Torna all'app</button><button class="go" onclick="window.print()">Salva PDF / Stampa</button></div>
+<div class="appbar"><button class="back" onclick="try{window.opener&&window.opener.focus()}catch(e){};window.close();setTimeout(function(){location.href='${esc(location.href.split("#")[0] + "#milano/cliente")}'},250)">‹ Torna all'app</button><button class="go" id="mcshare" onclick="mcCondividi()">Condividi PDF</button></div>
 <div class="wrap">
 
 <div class="cover">
@@ -437,7 +447,7 @@ tr.hl td{background:#fbf5ea}tr.hl td:first-child{box-shadow:inset 2.5pt 0 0 ${C.
   ${mapCover}
   <div class="band">
     <div><small>Range di valore consigliato</small><div class="big">€ ${num(vMin)} – ${num(vMax)}</div>
-      <span style="font-size:7.5pt;color:rgba(255,255,255,.75)">valore centrale ${eur(vMid)} · ${eur(mqCasa)}/m² commerciale${r.affid ? ` · affidabilità ${r.affid.liv} (±${num(r.affid.incer * 100, 0)}%)` : ""}</span></div>
+      <span style="font-size:7.5pt;color:rgba(255,255,255,.75)">valore centrale ${eur(vMid)} · ${eur(mqCasa)}/m² commerciale${r.affid ? ` · affidabilità ${r.affid.liv}` : ""}</span></div>
     <div class="kv">
       ${ctx.mode === "cliente" ? `<div><span>Prezzo di pubblicazione</span><b>${eur(pubbl)}</b></div>` : ""}
       <div><span>Superficie commerciale</span><b>${num(r.sup, 0)} m²</b></div>
@@ -472,7 +482,7 @@ ${sec(1, "Immobile oggetto di valutazione", `
   <tr><td>Piano</td><td>${pianoT}</td></tr>
   <tr><td>Locali / bagni</td><td>${q.locali} locali, ${q.bagni} bagn${q.bagni == 1 ? "o" : "i"}</td></tr>
   <tr><td>Stato</td><td>${esc(statoT)}${r.lavori ? ` · lavori stimati ${eur(q.costoLavori)}/m² (circa ${eur(r.lavori)}); a lavori finiti vale circa ${eur(r.valDopo)}` : ""}</td></tr>
-  <tr><td>Edificio</td><td>${q.anno ? "Costruito nel " + q.anno + " · " : ""}${esc(V_EPOCA[q.epoca][0])} · condominio ${({ buono: "in condizioni normali", rifatto: "con facciata e parti comuni rifatte", dafare: "con lavori in arrivo" })[q.condominio]}</td></tr>
+  <tr><td>Edificio</td><td>${q.anno ? "Costruito nel " + q.anno + " · " : ""}${q.ante67 ? "Ante '67 (costruito prima del 1967) · " : ""}${esc(V_EPOCA[q.epoca][0])} · condominio ${({ buono: "in condizioni normali", rifatto: "con facciata e parti comuni rifatte", dafare: "con lavori in arrivo" })[q.condominio]}</td></tr>
   <tr><td>Classe energetica</td><td>${q.classe === "?" ? "Non indicata" : q.classe}</td></tr>
   <tr><td>Esposizione</td><td>${q.orient ? q.orient.split("/").map(x => ({ N: "Nord", S: "Sud", E: "Est", O: "Ovest" })[x]).join(" / ") + " · " : ""}${({ singola: "affaccio singolo", doppia: "doppia esposizione", buia: "affaccio interno" })[q.espo]}${q.vista !== "normale" ? " · vista " + q.vista : ""}</td></tr>
   <tr><td>Spazi esterni</td><td>${[q.balcone ? `balconi ${q.balcone} m²` : "", q.terrazzo ? `terrazzo ${q.terrazzo} m²` : "", q.giardino ? `giardino ${q.giardino} m²` : ""].filter(Boolean).join(" · ") || "—"}</td></tr>
@@ -514,16 +524,16 @@ ${sec(comps.length ? 5 : 4, "Range di valore stimato", `
 <div class="range">
   <div class="hd"><small>Range di valore consigliato</small><span class="big">€ ${num(vMin)} – € ${num(vMax)}</span></div>
   ${(() => { const a = Math.min(vMin, valDir || vMin, pubbl) * 0.96, b = Math.max(vMax, valDir || vMax, pubbl) * 1.03, P = v => ((v - a) / (b - a) * 100).toFixed(1);
-    return `<div class="bar"><i style="left:${P(vMin)}%"></i><i style="left:${P(vMax)}%"></i><em style="left:${P(vMid)}%">▼ ${eur(vMid)}</em>
-      <u style="left:${P(vMin)}%">min ${keur(vMin)}</u><u style="left:${P(vMax)}%">max ${keur(vMax)}</u>
-      ${ctx.mode === "cliente" ? `<u style="left:${P(pubbl)}%;top:-17px;color:${C.oro}">pubblicazione ${keur(pubbl)}</u>` : ""}</div>`; })()}
+    const ott = ctx.mode === "cliente" ? pubbl : vMid;
+    return `<div class="bar"><i style="left:${P(vMin)}%"></i><i style="left:${P(vMax)}%"></i><b class="liv" style="left:${P(ott)}%"></b><em style="left:${P(ott)}%">Ottimo prezzo ${eur(ott)}</em>
+      <u style="left:${P(vMin)}%;transform:translateX(-100%)">min ${keur(vMin)}</u><u style="left:${P(vMax)}%;transform:none">max ${keur(vMax)}</u></div>`; })()}
   <div class="meth">
     <div><small>Metodo 1 · comparabili (peso ${r.m2 ? "75" : "100"}%)</small><b>${r.cmp ? eur(Math.round(vStatoMq(r.cmp.vO * r.fP, q) * r.kTot * r.sup / 1000 + r.box / 1000) * 1000) : "—"}</b><br><span class="small">${r.cmp ? `${eur(r.cmp.vO)}/m² in stato ottimo da ${r.cmp.nNorm} annunci entro ${num(r.cmp.raggio)} m` : "comparabili insufficienti"}</span></div>
     <div><small>Metodo 2 · ${r.fonteBase === "omi" ? "base OMI" : "fascia di microzona"}${r.m2 ? " (peso 25%)" : ""}</small><b>${valDir ? eur(Math.round(valDir / 1000) * 1000) : "—"}</b><br><span class="small">${valDir ? `${baseNome} = ${eur(r.vObase)}/m² in stato ottimo, poi stessi piano, stato e rettifiche: ${eur(mDir)}/m²` : "Base OMI non disponibile per un secondo metodo indipendente"}</span></div>
   </div>
 </div>
 ${(() => { const Cc = window.mmConcorrenza ? mmConcorrenza(ctx, q, r, pubbl) : null; return Cc ? `<p style="margin-top:3mm"><b style="color:${C.bx};font-weight:600">Posizionamento.</b> A ${eur(pubbl)} l'immobile è più caro di ${Cc.sotto} annunci simili su ${Cc.n} oggi online entro ${num(Cc.raggio)} m, confrontati come se avessero le sue stesse caratteristiche: prezzo ${Cc.giudizio[0]} (${Cc.giudizio[1]}).</p>` : ""; })()}
-<p style="margin-top:3mm"><b style="color:${C.bx};font-weight:600">Motivazione.</b> ${valDir ? (Math.abs(valDir - r.valore) / r.valore < 0.08 ? "I due metodi indipendenti convergono" : valDir > r.valore ? "La base OMI dà un valore più alto: gli annunci più simili e vicini sono un po' più economici della zona" : "La base OMI dà un valore più prudente: gli annunci più simili e vicini all'immobile chiedono di più della media della zona") + ` (${eur((r.m1 ?? r.valCasa) + r.box)} e ${eur(valDir)}). ` : ""}Il range tiene conto dell'incertezza tipica della stima (±${pct((r.max - r.valore) / r.valore, 0)})${r.box ? `; il ${boxT} (${eur(r.box)}) è valutato a parte e già incluso` : ""}.${r.m2 ? ` Il valore centrale pesa per il 75% il metodo dei comparabili e per il 25% la fascia della microzona.` : ""}${r.fraz ? ` L'appartamento è frazionabile in ${r.fraz.n} unità da circa ${num(r.fraz.mqU)} m²: per un investitore vale fino a <b>${eur(r.fraz.valore)}</b> (tagli piccoli ristrutturati a ${eur(r.fraz.eurMq)}/m², meno ${eur(r.fraz.lavori)} di lavori e pratiche e il suo margine), e questo sostiene la parte alta del range.` : ""}${ctx.mode === "cliente" ? ` Per la pubblicazione consigliamo <b>${eur(pubbl)}</b>, in linea con le richieste di oggi.` : ""} Un sopralluogo è consigliato per confermare stato, dotazioni e spese.</p>`)}
+<p style="margin-top:3mm"><b style="color:${C.bx};font-weight:600">Motivazione.</b> ${valDir ? (Math.abs(valDir - r.valore) / r.valore < 0.08 ? "I due metodi indipendenti convergono" : valDir > r.valore ? "La base OMI dà un valore più alto: gli annunci più simili e vicini sono un po' più economici della zona" : "La base OMI dà un valore più prudente: gli annunci più simili e vicini all'immobile chiedono di più della media della zona") + ` (${eur((r.m1 ?? r.valCasa) + r.box)} e ${eur(valDir)}). ` : ""}Il range va dal margine di trattativa tipico della stima (−${pct((r.valore - r.min) / r.valore, 0)}) a poco sopra il valore centrale, che è l'ottimo prezzo${r.box ? `; il ${boxT} (${eur(r.box)}) è valutato a parte e già incluso` : ""}.${r.m2 ? ` Il valore centrale pesa per il 75% il metodo dei comparabili e per il 25% la fascia della microzona.` : ""}${r.fraz ? ` L'appartamento è frazionabile in ${r.fraz.n} unità da circa ${num(r.fraz.mqU)} m²: per un investitore vale fino a <b>${eur(r.fraz.valore)}</b> (tagli piccoli ristrutturati a ${eur(r.fraz.eurMq)}/m², meno ${eur(r.fraz.lavori)} di lavori e pratiche e il suo margine), e questo sostiene la parte alta del range.` : ""}${ctx.mode === "cliente" ? ` Per la pubblicazione consigliamo <b>${eur(pubbl)}</b>, in linea con le richieste di oggi.` : ""} Un sopralluogo è consigliato per confermare stato, dotazioni e spese.</p>`)}
 
 ${serv.length ? sec(comps.length ? 6 : 5, "Servizi e vita di quartiere", `
 <p class="lead">${near.staz[0] ? `La metropolitana più vicina è ${esc(near.staz[0].n)} (linea ${[...near.staz[0].ln].join(", ")}), a circa ${mmin(near.staz[0].d)} minuti a piedi.` : "La metropolitana non è raggiungibile a piedi: i collegamenti sono con tram e bus."} Tempi a piedi stimati in linea d'aria a 4,5 km/h dalle posizioni delle attività.</p>
@@ -580,9 +590,43 @@ ${(() => { const A = window.__RENDER_ALL; if (!A || !(A.p2 || A.p3 || A.p5)) ret
 <div class="endf"><img src="${logo}" alt=""><span>Maison Collection · Agenzia immobiliare · Milano<br>Relazione generata con Keystone il ${oggiL}</span></div>
 </div>
 <script>
-(async()=>{try{await document.fonts.ready}catch(e){}
- await Promise.all([...document.images].map(i=>i.complete?0:new Promise(r=>{i.onload=i.onerror=r;setTimeout(r,4000)})));
- })();
+var MC_NOME=${JSON.stringify(pdfNomeFile(ctx.nome)).replace(/</g, "\\u003c")}, MC_TIT=${JSON.stringify("Valutazione immobiliare · " + (ctx.nome || "")).replace(/</g, "\\u003c")};
+if (window.top !== window.self) document.documentElement.classList.add("inapp");
+/* PDF vero (A4) per WhatsApp / email: si prepara appena la pagina è pronta, così il tocco su "Condividi" apre subito il menu del telefono */
+function mcJs(u){return new Promise(function(ok,ko){var s=document.createElement("script");s.src=u;s.onload=ok;s.onerror=function(){ko(new Error("rete"))};document.head.appendChild(s)})}
+function mcLib(){return Promise.all([window.html2canvas?0:mcJs("https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"),(window.jspdf&&window.jspdf.jsPDF)?0:mcJs("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js")])}
+/* blocchi da impaginare: i figli di .wrap; le sezioni più lunghe di una pagina si aprono nei loro figli (il titolo resta col blocco dopo) */
+function mcBlocchi(){var wr=document.querySelector(".wrap"),pxmm=(wr.getBoundingClientRect().width-parseFloat(getComputedStyle(wr).paddingLeft)*2)/184,out=[];
+ [].slice.call(wr.children).forEach(function(el){if(el.tagName==="SCRIPT"||!el.offsetHeight)return;var pb=/always|page/.test(getComputedStyle(el).breakBefore+getComputedStyle(el).pageBreakBefore)||el.classList.contains("pb");
+  if(el.offsetHeight/pxmm>255&&el.children.length>1&&!el.classList.contains("cover")){[].slice.call(el.children).forEach(function(c,k){if(c.offsetHeight)out.push({el:c,pb:pb&&k===0,tit:/^H[1-3]$/.test(c.tagName)})})}
+  else out.push({el:el,pb:pb,cover:el.classList.contains("cover")})});return out}
+function mcFa(){if(window.mcProm)return window.mcProm;window.mcProm=(async function(){
+ try{await document.fonts.ready}catch(e){}
+ await Promise.all([].slice.call(document.images).map(function(i){return i.complete?0:new Promise(function(r){i.onload=i.onerror=r;setTimeout(r,6000)})}));
+ await mcLib();
+ var W=184,H=270,M=13,doc=new window.jspdf.jsPDF({unit:"mm",format:"a4",orientation:"portrait",compress:true}),y=0,primo=true,B=mcBlocchi(),i;
+ var imgs=[];
+ for(i=0;i<B.length;i++){var c=await html2canvas(B[i].el,{scale:2,useCORS:true,backgroundColor:"#ffffff",logging:false,windowWidth:760,onclone:function(d){d.documentElement.classList.add("mcpdf")}});
+  imgs.push({c:c,h:c.height*W/c.width})}
+ for(i=0;i<B.length;i++){var g=imgs[i],h=g.h,gap=B[i].cover?0:2.5;
+  var serve=h+(B[i].tit&&imgs[i+1]?Math.min(imgs[i+1].h,40):0);
+  if(!primo&&(B[i].pb||B[i].cover||(y>0&&y+serve>H))){doc.addPage();y=0}
+  if(h<=H-y){doc.addImage(g.c.toDataURL("image/jpeg",0.92),"JPEG",M,M+y,W,h);y+=h+gap}
+  else{var cv=g.c,pxmm=cv.width/W,off=0;while(off<cv.height-1){var resto=H-y,hp=Math.min(cv.height-off,Math.floor(resto*pxmm)),t=document.createElement("canvas");t.width=cv.width;t.height=hp;t.getContext("2d").drawImage(cv,0,off,cv.width,hp,0,0,cv.width,hp);
+   doc.addImage(t.toDataURL("image/jpeg",0.92),"JPEG",M,M+y,W,hp/pxmm);off+=hp;y+=hp/pxmm+gap;if(off<cv.height-1){doc.addPage();y=0}}}
+  primo=false;if(B[i].cover){doc.addPage();y=0;primo=true}}
+ var blob=doc.output("blob");
+ window.mcFile=new File([blob],MC_NOME,{type:"application/pdf"});return window.mcFile})();
+ window.mcProm.catch(function(){window.mcProm=null});return window.mcProm}
+function mcBtn(t,dis){var b=document.getElementById("mcshare");if(b){b.textContent=t;b.disabled=!!dis}}
+async function mcInvia(f,nav){nav=nav||navigator;
+ if(nav.canShare&&nav.canShare({files:[f]})){try{await nav.share({files:[f],title:MC_TIT})}catch(e){if(e&&e.name==="NotAllowedError")return false}return true}
+ var a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=f.name;document.body.appendChild(a);a.click();setTimeout(function(){a.remove()},1000);return true}
+async function mcCondividi(){
+ if(window.mcFile){if(!(await mcInvia(window.mcFile)))mcBtn("Tocca per inviare");else mcBtn("Condividi PDF");return}
+ mcBtn("Preparo il PDF…",true);
+ try{await mcFa();mcBtn("Tocca per inviare")}catch(e){mcBtn("Condividi PDF");alert("Non riesco a preparare il PDF: controlla la connessione e riprova.")}}
+(async function(){mcBtn("Preparo il PDF…",true);try{await mcFa();mcBtn("Condividi PDF")}catch(e){mcBtn("Condividi PDF")}})();
 <\/script>
 </body></html>`;
   if (window.__pdfHtml) window.__pdfHtml(html);   // per i test
@@ -617,7 +661,7 @@ async function afterAnteprima() {
     const foto = k === "piantina" ? {} : { cov: await pdfSnap({ lat: s.lat, lon: s.lon, zoom: 17, pitch: 58, bearing: -28, w: 600, h: 300, evidenzia: true, tema: k, selCol }) };
     if (pts.length && k !== "piantina") foto.cmp = await pdfSnap({ lat: s.lat, lon: s.lon, zoom: 15, w: 690, h: 270, pins: [...pts, { lat: s.lat, lon: s.lon, k: "me", t: "" }], evidenzia: true, tema: k === "sat" ? "mc" : k, selCol: k === "sat" ? "#7a1628" : selCol });
     const html = mmPdfHtml(E, foto); H[k] = html;
-    const fr = document.createElement("iframe"); fr.className = "antf"; fr.srcdoc = html.replace(/<script>\(async\(\)=>[\s\S]*?<\/script>/, "");
+    const fr = document.createElement("iframe"); fr.className = "antf"; fr.srcdoc = html.replace(/<script>\s*var MC_NOME[\s\S]*?<\/script>/, "");
     box.innerHTML = ""; box.appendChild(fr);
     const fit = () => { const sc = box.clientWidth / 794; fr.style.transform = `scale(${sc})`; box.style.height = (1123 * sc) + "px"; };
     fit(); addEventListener("resize", fit);
