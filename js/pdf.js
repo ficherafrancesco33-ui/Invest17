@@ -428,7 +428,7 @@ tr.hl td{background:#fbf5ea}tr.hl td:first-child{box-shadow:inset 2.5pt 0 0 ${C.
 .pb{break-before:page}
 .cover .dati{margin-top:3mm;padding-top:2mm;border-top:.5pt solid ${C.oro2};text-align:center;font-size:6.6pt;line-height:1.5;color:${C.mut}}
 .endf{margin-top:6mm;padding-top:3mm;border-top:.8pt solid ${C.oro};display:flex;justify-content:space-between;align-items:center;font-size:7pt;color:${C.mut}}.endf img{height:10mm}
-@media screen{body{background:#e9e4dc;min-width:840px;padding:64px 0 30px}.wrap{width:210mm;margin:0 auto;background:#fff;padding:12mm;box-shadow:0 6px 30px rgba(0,0,0,.18)}
+@media screen{body{background:#e9e4dc;min-width:840px;padding:64px 0 30px}.wrap{width:210mm;margin:0 auto;background:#fff;padding:12mm 13mm;box-shadow:0 6px 30px rgba(0,0,0,.18)}
 .appbar{position:fixed;left:0;right:0;top:0;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;background:rgba(251,247,240,.96);border-bottom:1px solid ${C.oro2};z-index:9;backdrop-filter:blur(6px)}
 .appbar button{border-radius:24px;padding:10px 18px;font:600 15px Montserrat,Arial;cursor:pointer}
 .appbar .back{background:#fff;color:${C.bx};border:1.5px solid ${C.oro}}.appbar .go{background:${C.bx};color:#fff;border:1.5px solid ${C.oro2}}
