@@ -177,7 +177,8 @@
    "tipo": "micro",
    "stato": "fatto",
    "nota": "slug sant-ambrogio e santambrogio danno 404: cercare il link giusto sulla pagina di Immobiliare",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Brera",
@@ -320,7 +321,8 @@
    "path": "/vendita-case/milano/vercelli-wagner/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Garibaldi - Corso Como",
@@ -343,7 +345,8 @@
    "path": "/vendita-case/milano/washington/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Centrale",
@@ -398,7 +401,8 @@
    "path": "/vendita-case/milano/sempione/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Piazzale Siena",
@@ -493,7 +497,8 @@
    "path": "/vendita-case/milano/zara/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Farini",
@@ -532,7 +537,8 @@
    "path": "/vendita-case/milano/udine/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Parco Trotter",
@@ -555,7 +561,8 @@
    "path": "/vendita-case/milano/turro/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Istria",
@@ -762,7 +769,8 @@
    "path": "/vendita-case/milano/villa-san-giovanni/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Cascina Gobba",
@@ -873,14 +881,16 @@
    "path": "/vendita-case/milano/vialba/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Trenno",
    "path": "/vendita-case/milano/trenno/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Roserio",
@@ -903,7 +913,8 @@
    "path": "/vendita-case/milano/uptown-mind-cascina-merlata/",
    "tipo": "micro",
    "stato": "fatto",
-   "data": "2026-11-22"
+   "data": "2026-11-22",
+   "riletta": "2026-11-30"
   },
   {
    "n": "Figino",

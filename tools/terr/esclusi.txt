@@ -6,6 +6,7 @@
 133177096;quota / comproprietà
 134389767;uso non abitativo
 134961547;nuda proprietà
+130587362;nuda proprietà
 98104068;progetto / nuova costruzione
 99954196;non residenziale
 99954200;non residenziale
@@ -603,7 +604,6 @@
 130569426;non residenziale
 130569428;non residenziale
 130569430;non residenziale
-130587362;nuda proprietà
 130671920;progetto / nuova costruzione
 130716488;uso non abitativo
 130720684;non residenziale
@@ -1638,3 +1638,7 @@
 135062797;asta
 135075659;non residenziale
 135137929;uso non abitativo
+135013759;nuda proprietà
+135064567;non residenziale
+135124467;nuda proprietà
+135133315;non residenziale

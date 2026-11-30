@@ -1,6 +1,6 @@
 # Osservatorio Keystone — aggiornato al 30/11/2026
 
-Dagli annunci letti su Immobiliare.it: 39.597 in vendita e 17.042 in affitto, affidabili (aste, quote, stanze, truffe e doppioni già tolti).
+Dagli annunci letti su Immobiliare.it: 39.737 in vendita e 17.042 in affitto, affidabili (aste, quote, stanze, truffe e doppioni già tolti).
 Prezzi e canoni sono quelli CHIESTI: si tratta di solito un 5–10% sotto la vendita e un 5–10% sotto l'affitto.
 
 Legenda: €/m² vendita (25°–mediana–75°), affitto €/m² al mese, resa = rendita lorda delle mediane, anni = prezzo/affitto annuo,
@@ -33,7 +33,7 @@ tensione = affitti offerti ogni 100 case in vendita (bassa = pochi affitti sul m
 | Milano · Brera | 15.200 | 36.9 | 2.9% | 1.070.000 € | 34.3 |
 | Milano · Missori | 11.317 | 28.2 | 3.0% | 760.000 € | 33.4 |
 | Milano · Vincenzo Monti | 11.400 | 28.9 | 3.0% | 720.000 € | 32.9 |
-| Milano · Duomo | 13.096 | 34.3 | 3.1% | 740.000 € | 31.8 |
+| Milano · Duomo | 13.125 | 34.3 | 3.1% | 740.000 € | 31.9 |
 | Milano · San Babila | 14.402 | 37.8 | 3.1% | 825.000 € | 31.8 |
 | Milano · City Life | 10.429 | 27.8 | 3.2% | 435.000 € | 31.3 |
 | Milano · Palestro | 12.032 | 32.0 | 3.2% | 797.500 € | 31.3 |
@@ -53,7 +53,7 @@ Possibili occasioni: verificare il perché (strada, palazzi, servizi) prima di f
 - **Milano · Bignami - Ponale**: vendita -11% rispetto a Bicocca, Niguarda, Prato Centenaro, Precotto; affitto +13%.
 - **Pantigliate**: vendita -18% rispetto a Bussero, Cassina de' Pecchi, Cernusco sul Naviglio, Cerro al Lambro; affitto +5%.
 - **Milano · Arena**: vendita -23% rispetto a Arco della Pace, Brera, Cadorna - Castello, Cenisio; affitto -1%.
-- **Milano · Navigli - Darsena**: vendita -23% rispetto a Barona, Bocconi, Carrobbio, Cermenate - Abbiategrasso; affitto -3%.
+- **Milano · Navigli - Darsena**: vendita -24% rispetto a Barona, Bocconi, Carrobbio, Cermenate - Abbiategrasso; affitto -3%.
 - **Pieve Emanuele**: vendita -10% rispetto a Assago, Basiglio, Binasco, Buccinasco; affitto +10%.
 - **Pioltello**: vendita -12% rispetto a Agrate Brianza, Bresso, Brugherio, Bussero; affitto +8%.
 - **Agrate Brianza**: vendita -11% rispetto a Arcore, Biassono, Brugherio, Bussero; affitto +8%.
@@ -79,28 +79,28 @@ Differenza tra ristrutturato e da ristrutturare, meno i lavori (1.100 €/m² a 
 ## Regole imparate (mediana delle zone)
 
 - Arredato, affitto in più: -10% (su 125 zone)
-- Terrazzo, prezzo in più: +15% (su 242 zone)
-- Box, prezzo in più: -1% (su 166 zone)
-- Giardino, prezzo in più: +6% (su 139 zone)
+- Terrazzo, prezzo in più: +14% (su 243 zone)
+- Box, prezzo in più: -1% (su 167 zone)
+- Giardino, prezzo in più: +6% (su 140 zone)
 - Piano alto (4°+) con ascensore: +6% (su 197 zone)
 - Piano terra: -2% (su 235 zone)
-- Resa dei piccoli (<50 m²) rispetto ai medi (50–85): +14% (su 133 zone)
+- Resa dei piccoli (<50 m²) rispetto ai medi (50–85): +15% (su 133 zone)
 - Resa dei grandi (≥85 m²) rispetto ai medi: -13% (su 156 zone)
 
 ## Cosa vale di più, in generale
 Ogni annuncio è confrontato con la mediana €/m² della sua zona: +10% vuol dire che quel tipo di casa chiede il 10% in più delle altre nello stesso quartiere. Tra parentesi quanti annunci.
 
-### Vendita · Milano (17.134 annunci)
+### Vendita · Milano (17.274 annunci)
 
-- **tipologia**: Attico +18% (520) · Villa unifamiliare +7% (125) · Monolocale +6% (1173) · Appartamento +4% (1554) · Villa a schiera +1% (69) · Mansarda +1% (51) · Bilocale 0% (6028)
-- **locali**: 1 locali +6% (1294) · 5+ locali +6% (613) · 5 locali +1% (751) · 2 locali +1% (6496) · 3 locali -2% (5843) · 4 locali -2% (2043)
-- **taglia**: sotto 50 m² +9% (2465) · 50–85 m² -1% (6898) · 85 m² e oltre -1% (7771)
-- **stato**: Nuovo / In costruzione +16% (2167) · Ottimo / Ristrutturato +4% (7929) · Buono / Abitabile -7% (5017) · Da ristrutturare -13% (1633)
-- **piano**: 3° e oltre con ascensore +5% (5876) · 1°–2° +1% (5830) · terra / rialzato -6% (3348) · 3° e oltre SENZA ascensore -10% (716)
-- **riscaldamento**: Assente +5% (447) · Autonomo 0% (5401) · Centralizzato 0% (11286)
-- **bagni**: 2+ bagni +3% (5694) · 1 bagno -1% (11259)
-- **venditore**: privato +8% (577) · agenzia 0% (16557)
-- **dotazioni** (chi ce l'ha rispetto a chi no): piscina +27% (315) · classe A +15% (175) · terrazzo +13% (3777) · arredato +4% (8398) · box / garage +2% (659) · giardino +2% (522) · fibra +2% (11268) · balcone 0% (9711) · portineria 0% (450) · esposizione interna 0% (3979) · posto auto -1% (223) · cantina -2% (9109) · doppia esposizione -3% (6563) · aria condizionata -5% (43)
+- **tipologia**: Attico +19% (524) · Villa unifamiliare +7% (125) · Monolocale +6% (1182) · Appartamento +4% (1571) · Villa a schiera +1% (69) · Mansarda +1% (51) · Bilocale 0% (6085)
+- **locali**: 1 locali +6% (1303) · 5+ locali +6% (618) · 5 locali +1% (759) · 2 locali +1% (6556) · 3 locali -2% (5882) · 4 locali -2% (2060)
+- **taglia**: sotto 50 m² +9% (2495) · 50–85 m² -1% (6946) · 85 m² e oltre -1% (7833)
+- **stato**: Nuovo / In costruzione +16% (2182) · Ottimo / Ristrutturato +4% (7999) · Buono / Abitabile -7% (5053) · Da ristrutturare -13% (1648)
+- **piano**: 3° e oltre con ascensore +5% (5935) · 1°–2° +1% (5872) · terra / rialzato -6% (3376) · 3° e oltre SENZA ascensore -11% (720)
+- **riscaldamento**: Assente +5% (449) · Autonomo 0% (5429) · Centralizzato 0% (11396)
+- **bagni**: 2+ bagni +3% (5746) · 1 bagno -1% (11346)
+- **venditore**: privato +8% (582) · agenzia 0% (16692)
+- **dotazioni** (chi ce l'ha rispetto a chi no): piscina +27% (325) · classe A +15% (175) · terrazzo +13% (3808) · arredato +4% (8564) · box / garage +3% (666) · giardino +2% (527) · fibra +2% (11363) · balcone 0% (9798) · esposizione interna 0% (4007) · posto auto -1% (224) · portineria -1% (454) · cantina -2% (9360) · doppia esposizione -3% (6772) · aria condizionata -4% (42)
 
 ### Affitto · Milano (13.236 annunci)
 
@@ -138,13 +138,13 @@ Ogni annuncio è confrontato con la mediana €/m² della sua zona: +10% vuol di
 - **venditore**: privato +7% (559) · agenzia 0% (3122)
 - **dotazioni** (chi ce l'ha rispetto a chi no): arredato +17% (3165) · esposizione interna +4% (328) · piscina +3% (95) · fibra +1% (1236) · giardino 0% (72) · terrazzo -2% (761) · posto auto -5% (48) · box / garage -6% (153) · cantina -6% (1115) · doppia esposizione -6% (748) · balcone -14% (1984)
 
-### Cosa va di più · vendita (22.720 annunci riletti)
+### Cosa va di più · vendita (23.774 annunci riletti)
 
-- **tipologia** (spariti tra una lettura e l'altra): Open space 12% · Bilocale 5% · Monolocale 5% · Loft 5% · Trilocale 4% · Appartamento 4% · Quadrilocale 4%
-- **taglia** (spariti tra una lettura e l'altra): sotto 50 m² 6% · 50–85 m² 5% · 85 m² e oltre 3%
-- **stato** (spariti tra una lettura e l'altra): Ottimo / Ristrutturato 5% · Da ristrutturare 4% · Nuovo / In costruzione 4% · Buono / Abitabile 4%
-- **piano** (spariti tra una lettura e l'altra): terra / rialzato 5% · 3° e oltre con ascensore 5% · 3° e oltre SENZA ascensore 4% · 1°–2° 4%
-- **locali** (spariti tra una lettura e l'altra): 2 locali 5% · 1 locali 5% · 3 locali 4% · 5 locali 3% · 4 locali 3% · 5+ locali 2%
+- **tipologia** (spariti tra una lettura e l'altra): Open space 11% · Bilocale 6% · Monolocale 6% · Loft 5% · Trilocale 4% · Quadrilocale 4% · Appartamento 4%
+- **taglia** (spariti tra una lettura e l'altra): sotto 50 m² 6% · 50–85 m² 6% · 85 m² e oltre 4%
+- **stato** (spariti tra una lettura e l'altra): Ottimo / Ristrutturato 5% · Da ristrutturare 5% · Nuovo / In costruzione 5% · Buono / Abitabile 4%
+- **piano** (spariti tra una lettura e l'altra): terra / rialzato 5% · 3° e oltre con ascensore 5% · 1°–2° 5% · 3° e oltre SENZA ascensore 4%
+- **locali** (spariti tra una lettura e l'altra): 2 locali 6% · 1 locali 5% · 3 locali 4% · 4 locali 3% · 5 locali 3% · 5+ locali 2%
 
 ### Cosa va di più · affitto (2.995 annunci riletti)
 
@@ -159,7 +159,7 @@ Ogni annuncio è confrontato con la mediana €/m² della sua zona: +10% vuol di
 | zona | vendite | affitti | vendita €/m² (25–50–75) | affitto €/m² | resa | tensione | priv. | nuovo | lavori |
 |---|---|---|---|---|---|---|---|---|---|
 | Milano · Affori | 266 | 121 | 3.484–4.094–4.722 | 20.0 | 5.9% | 45 | 5% | 19% | 399 € |
-| Milano · Amendola - Buonarroti | 91 | 102 | 6.750–7.870–8.631 | 24.1 | 3.7% | 112 | 3% | 5% | -350 € |
+| Milano · Amendola - Buonarroti | 92 | 102 | 6.750–7.899–8.613 | 24.1 | 3.7% | 111 | 3% | 5% | -350 € |
 | Milano · Arco della Pace | 84 | 78 | 8.436–9.814–10.688 | 27.4 | 3.4% | 93 | 10% | 0% | 300 € |
 | Milano · Arena | 71 | 92 | 7.258–7.885–9.683 | 28.0 | 4.3% | 130 | 6% | 24% | 80 € |
 | Milano · Argonne - Corsica | 50 | 124 | 5.065–5.640–6.136 | 20.7 | 4.4% | 248 | 2% | 4% | -24 € |
@@ -182,15 +182,15 @@ Ogni annuncio è confrontato con la mediana €/m² della sua zona: +10% vuol di
 | Milano · Cadore | 83 | 153 | 6.136–6.786–7.844 | 23.8 | 4.2% | 184 | 2% | 10% | -861 € |
 | Milano · Cadorna - Castello | 30 | 81 | 11.000–11.667–12.528 | 37.0 | 3.8% | 270 | 3% | 7% | -433 € |
 | Milano · Cantalupa - San Paolo | 12 | 62 | 4.000–4.450–4.855 | 17.0 | 4.6% | 517 | 0% | 0% | — |
-| Milano · Carrobbio | 124 | 258 | 8.708–10.019–12.341 | 28.9 | 3.5% | 208 | 3% | 3% | 296 € |
+| Milano · Carrobbio | 125 | 258 | 8.750–10.000–12.321 | 28.9 | 3.5% | 206 | 3% | 3% | 181 € |
 | Milano · Cascina dei Pomi | 192 | 86 | 4.507–5.102–6.039 | 20.0 | 4.7% | 45 | 4% | 23% | 30 € |
 | Milano · Casoretto | 191 | 124 | 4.746–5.382–6.177 | 21.8 | 4.9% | 65 | 4% | 23% | -87 € |
-| Milano · Cenisio | 252 | 200 | 5.551–6.227–6.986 | 21.7 | 4.2% | 79 | 4% | 20% | -4 € |
+| Milano · Cenisio | 254 | 200 | 5.557–6.227–6.981 | 21.7 | 4.2% | 79 | 4% | 20% | -4 € |
 | Milano · Centrale | 363 | 249 | 5.311–6.143–7.214 | 25.0 | 4.9% | 69 | 3% | 9% | 233 € |
 | Milano · Cermenate - Abbiategrasso | 49 | 3 | 3.861–4.500–4.952 | — | — | — | 4% | 0% | -709 € |
 | Milano · Certosa | 450 | 238 | 3.509–4.117–4.830 | 20.0 | 5.8% | 53 | 4% | 14% | -120 € |
 | Milano · Chiesa Rossa | 120 | 3 | 2.721–3.530–4.117 | — | — | — | 2% | 1% | 519 € |
-| Milano · Cimiano | 214 | 93 | 3.365–3.864–4.643 | 19.1 | 5.9% | 43 | 6% | 3% | -205 € |
+| Milano · Cimiano | 212 | 93 | 3.364–3.850–4.643 | 19.1 | 6.0% | 44 | 6% | 3% | -238 € |
 | Milano · Città Studi | 678 | 522 | 5.067–5.818–6.817 | 21.7 | 4.5% | 77 | 2% | 7% | -291 € |
 | Milano · City Life | 37 | 21 | 7.681–10.429–18.536 | 27.8 | 3.2% | 57 | 0% | 32% | — |
 | Milano · Comasina | 93 | 19 | 2.833–3.129–3.635 | 18.5 | 7.1% | 20 | 6% | 11% | -682 € |
@@ -198,20 +198,20 @@ Ogni annuncio è confrontato con la mediana €/m² della sua zona: +10% vuol di
 | Milano · Corso San Gottardo | 15 | 22 | 6.208–6.818–7.115 | 25.6 | 4.5% | 147 | 0% | 7% | — |
 | Milano · Corvetto | 428 | 0 | 3.662–4.383–5.106 | — | — | — | 3% | 8% | -278 € |
 | Milano · Crescenzago | 177 | 72 | 3.257–3.940–4.579 | 18.5 | 5.6% | 41 | 5% | 22% | 296 € |
-| Milano · De Angeli | 64 | 64 | 5.467–6.920–8.079 | 25.0 | 4.3% | 100 | 0% | 9% | -985 € |
-| Milano · Dergano | 419 | 259 | 3.958–4.571–5.340 | 21.2 | 5.6% | 62 | 4% | 26% | -368 € |
+| Milano · De Angeli | 65 | 64 | 5.483–6.923–8.101 | 25.0 | 4.3% | 98 | 0% | 9% | -982 € |
+| Milano · Dergano | 418 | 259 | 3.956–4.573–5.342 | 21.2 | 5.6% | 62 | 4% | 26% | -346 € |
 | Milano · Dezza | 63 | 85 | 6.246–7.944–9.057 | 24.0 | 3.6% | 135 | 3% | 6% | 1.100 € |
-| Milano · Duomo | 54 | 107 | 10.617–13.096–17.208 | 34.3 | 3.1% | 198 | 2% | 13% | — |
+| Milano · Duomo | 53 | 107 | 10.667–13.125–17.389 | 34.3 | 3.1% | 202 | 2% | 13% | — |
 | Milano · Famagosta | 26 | 95 | 3.799–4.362–5.423 | 21.0 | 5.8% | 365 | 0% | 12% | -2.378 € |
 | Milano · Farini | 160 | 161 | 4.843–5.371–6.382 | 22.0 | 4.9% | 101 | 5% | 16% | -272 € |
 | Milano · Figino | 61 | 2 | 2.723–3.490–4.188 | — | — | — | 0% | 43% | 1.835 € |
-| Milano · Frua | 73 | 57 | 6.150–6.875–7.681 | 23.1 | 4.0% | 78 | 3% | 5% | -1.112 € |
-| Milano · Gallaratese | 209 | 45 | 3.000–3.312–3.857 | 17.8 | 6.4% | 22 | 5% | 3% | -418 € |
+| Milano · Frua | 74 | 57 | 6.172–6.896–7.681 | 23.1 | 4.0% | 77 | 3% | 5% | -1.100 € |
+| Milano · Gallaratese | 210 | 45 | 3.000–3.312–3.851 | 17.8 | 6.4% | 21 | 5% | 3% | -418 € |
 | Milano · Gambara | 125 | 125 | 4.742–5.500–6.471 | 20.9 | 4.6% | 100 | 3% | 18% | 131 € |
 | Milano · Garibaldi - Corso Como | 116 | 121 | 7.723–8.809–10.000 | 31.5 | 4.3% | 104 | 3% | 3% | 533 € |
 | Milano · Ghisolfa - Mac Mahon | 151 | 97 | 4.221–5.208–6.195 | 20.4 | 4.7% | 64 | 1% | 28% | 64 € |
 | Milano · Giambellino | 268 | 200 | 4.131–4.817–5.437 | 20.0 | 5.0% | 75 | 3% | 20% | -39 € |
-| Milano · Gorla | 110 | 50 | 3.751–4.115–4.537 | 18.5 | 5.4% | 45 | 4% | 15% | -313 € |
+| Milano · Gorla | 111 | 50 | 3.753–4.118–4.556 | 18.5 | 5.4% | 45 | 4% | 14% | -293 € |
 | Milano · Gratosoglio | 0 | 8 | — | 22.2 | — | — | — | — | — |
 | Milano · Greco - Segnano | 137 | 53 | 3.725–4.500–5.179 | 19.2 | 5.1% | 39 | 9% | 12% | 466 € |
 | Milano · Guastalla | 51 | 84 | 8.762–9.983–11.102 | 33.1 | 4.0% | 165 | 2% | 12% | -1.727 € |
@@ -223,7 +223,7 @@ Ogni annuncio è confrontato con la mediana €/m² della sua zona: +10% vuol di
 | Milano · Lanza | 38 | 50 | 9.794–10.322–11.923 | 31.6 | 3.7% | 132 | 3% | 5% | -1.054 € |
 | Milano · Lodi - Brenta | 159 | 0 | 4.803–5.460–6.310 | — | — | — | 4% | 7% | -736 € |
 | Milano · Lorenteggio | 68 | 33 | 4.226–4.628–4.927 | 19.2 | 5.0% | 49 | 3% | 3% | -415 € |
-| Milano · Maggiolina | 227 | 177 | 5.063–5.679–6.461 | 22.5 | 4.8% | 78 | 4% | 14% | -268 € |
+| Milano · Maggiolina | 228 | 177 | 5.068–5.684–6.460 | 22.5 | 4.8% | 78 | 4% | 14% | -268 € |
 | Milano · Martini - Insubria | 142 | 22 | 4.628–5.434–6.079 | 26.9 | 5.9% | 15 | 1% | 6% | 20 € |
 | Milano · Melchiorre Gioia | 60 | 39 | 6.894–8.381–10.000 | 26.7 | 3.8% | 65 | 2% | 17% | 1.844 € |
 | Milano · Milano | 3 | 10 | — | 20.4 | — | — | — | — | — |
@@ -241,7 +241,7 @@ Ogni annuncio è confrontato con la mediana €/m² della sua zona: +10% vuol di
 | Milano · Ortica | 46 | 48 | 3.655–4.215–4.838 | 16.2 | 4.6% | 104 | 2% | 24% | -69 € |
 | Milano · Pagano | 56 | 99 | 8.688–10.304–11.901 | 29.2 | 3.4% | 177 | 0% | 9% | -744 € |
 | Milano · Palestro | 73 | 101 | 10.000–12.032–13.900 | 32.0 | 3.2% | 138 | 3% | 4% | -754 € |
-| Milano · Paolo Sarpi | 216 | 259 | 6.272–7.219–8.174 | 25.4 | 4.2% | 120 | 2% | 10% | -350 € |
+| Milano · Paolo Sarpi | 217 | 259 | 6.279–7.229–8.182 | 25.4 | 4.2% | 119 | 2% | 10% | -348 € |
 | Milano · Parco Lambro | 9 | 1 | 3.500–5.623–5.952 | — | — | — | 0% | 0% | — |
 | Milano · Parco Trotter | 139 | 101 | 3.908–4.459–5.269 | 22.8 | 6.1% | 73 | 4% | 9% | -600 € |
 | Milano · Pasteur | 265 | 206 | 4.580–5.231–5.956 | 22.6 | 5.2% | 78 | 5% | 6% | 42 € |
@@ -280,27 +280,27 @@ Ogni annuncio è confrontato con la mediana €/m² della sua zona: +10% vuol di
 | Milano · San Carlo | 82 | 36 | 3.113–3.522–4.156 | 17.7 | 6.0% | 44 | 4% | 10% | -713 € |
 | Milano · San Siro | 556 | 284 | 4.150–4.744–5.627 | 19.7 | 5.0% | 51 | 3% | 9% | 29 € |
 | Milano · San Vittore | 37 | 85 | 8.989–10.235–11.917 | 27.4 | 3.2% | 230 | 0% | 27% | 1.043 € |
-| Milano · Sant'Ambrogio | 41 | 49 | 8.727–10.455–12.000 | 33.3 | 3.8% | 120 | 0% | 12% | — |
+| Milano · Sant'Ambrogio | 42 | 49 | 8.557–10.424–11.995 | 33.3 | 3.8% | 117 | 0% | 12% | — |
 | Milano · Santa Giulia | 103 | 80 | 3.165–3.960–4.772 | 17.6 | 5.3% | 78 | 8% | 1% | 378 € |
 | Milano · Scala - Manzoni | 6 | 24 | 6.938–10.149–15.976 | 45.8 | 5.4% | 400 | 0% | 0% | — |
-| Milano · Sempione | 281 | 301 | 6.318–7.124–8.000 | 22.7 | 3.8% | 107 | 2% | 10% | -25 € |
+| Milano · Sempione | 317 | 301 | 6.278–7.110–8.000 | 22.7 | 3.8% | 95 | 2% | 9% | -11 € |
 | Milano · Solari | 64 | 271 | 5.410–6.129–7.340 | 24.6 | 4.8% | 423 | 2% | 5% | 220 € |
 | Milano · Ticinese | 25 | 154 | 7.784–8.558–9.375 | 26.7 | 3.7% | 616 | 8% | 24% | — |
 | Milano · Tre Castelli - Faenza | 204 | 116 | 3.584–4.063–4.619 | 20.0 | 5.9% | 57 | 2% | 4% | 77 € |
-| Milano · Trenno | 24 | 13 | 3.341–3.946–4.625 | 16.9 | 5.1% | 54 | 4% | 8% | — |
+| Milano · Trenno | 26 | 13 | 3.373–3.792–4.511 | 16.9 | 5.3% | 50 | 4% | 8% | — |
 | Milano · Tripoli - Soderini | 86 | 51 | 5.118–5.668–6.333 | 18.9 | 4.0% | 59 | 2% | 7% | 85 € |
 | Milano · Turati | 50 | 84 | 10.000–12.324–16.435 | 38.1 | 3.7% | 168 | 2% | 6% | -1.711 € |
-| Milano · Turro | 169 | 153 | 3.875–4.609–5.267 | 23.0 | 6.0% | 91 | 5% | 11% | -369 € |
-| Milano · Udine | 97 | 43 | 4.083–4.462–5.098 | 19.3 | 5.2% | 44 | 2% | 10% | -483 € |
-| Milano · Uptown - Mind - Cascina Merlata | 84 | 43 | 4.534–4.951–5.662 | 20.7 | 5.0% | 51 | 6% | 52% | — |
-| Milano · Vercelli - Wagner | 118 | 153 | 7.550–8.555–9.653 | 26.0 | 3.6% | 130 | 1% | 13% | 256 € |
-| Milano · Vialba | 100 | 8 | 2.496–2.859–3.254 | 16.3 | 6.8% | 8 | 5% | 7% | -212 € |
+| Milano · Turro | 192 | 153 | 3.863–4.619–5.296 | 23.0 | 6.0% | 80 | 4% | 11% | -219 € |
+| Milano · Udine | 111 | 43 | 4.087–4.512–5.098 | 19.3 | 5.1% | 39 | 3% | 9% | -172 € |
+| Milano · Uptown - Mind - Cascina Merlata | 92 | 43 | 4.534–4.951–5.662 | 20.7 | 5.0% | 47 | 5% | 53% | — |
+| Milano · Vercelli - Wagner | 132 | 153 | 7.533–8.444–9.692 | 26.0 | 3.7% | 116 | 1% | 11% | -44 € |
+| Milano · Vialba | 104 | 8 | 2.500–2.818–3.239 | 16.3 | 6.9% | 8 | 5% | 7% | -205 € |
 | Milano · Viale Ungheria - Mecenate | 210 | 54 | 3.400–3.913–4.813 | 16.8 | 5.2% | 26 | 5% | 18% | -183 € |
 | Milano · Vigentino - Fatima | 227 | 0 | 3.899–4.350–4.971 | — | — | — | 5% | 16% | -334 € |
-| Milano · Villa San Giovanni | 133 | 41 | 4.048–4.843–5.500 | 20.0 | 5.0% | 31 | 2% | 43% | -153 € |
+| Milano · Villa San Giovanni | 144 | 41 | 3.994–4.848–5.492 | 20.0 | 5.0% | 28 | 3% | 43% | -254 € |
 | Milano · Vincenzo Monti | 79 | 109 | 10.288–11.400–12.772 | 28.9 | 3.0% | 138 | 0% | 11% | -112 € |
-| Milano · Washington | 147 | 135 | 5.992–6.891–8.220 | 23.7 | 4.1% | 92 | 4% | 12% | -817 € |
-| Milano · Zara | 53 | 70 | 4.875–5.652–6.475 | 24.1 | 5.1% | 132 | 2% | 4% | -836 € |
+| Milano · Washington | 166 | 135 | 6.086–6.921–8.017 | 23.7 | 4.1% | 81 | 4% | 12% | -805 € |
+| Milano · Zara | 55 | 70 | 4.829–5.652–6.438 | 24.1 | 5.1% | 127 | 2% | 4% | -836 € |
 | Abbiategrasso | 456 | 14 | 1.667–2.007–2.402 | 11.6 | 6.9% | 3 | 2% | 16% | -92 € |
 | Agrate Brianza | 163 | 6 | 1.752–2.308–2.886 | 14.9 | 7.7% | 4 | 2% | 31% | -156 € |
 | Alessandria | 0 | 122 | — | 7.5 | — | — | — | — | — |
