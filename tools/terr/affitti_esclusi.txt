@@ -508,7 +508,6 @@
 133009472;senza canone o m²
 133117464;senza canone o m²
 133117538;senza canone o m²
-133119516;senza canone o m²
 133119530;senza canone o m²
 133119702;senza canone o m²
 133120104;senza canone o m²
@@ -1445,7 +1444,6 @@
 133126544;senza canone o m²
 133126568;senza canone o m²
 133131956;senza canone o m²
-133167788;senza canone o m²
 133167794;senza canone o m²
 133191948;privato: troppe poche foto
 133218160;senza canone o m²
@@ -1534,10 +1532,6 @@
 132847610;senza canone o m²
 132847724;senza canone o m²
 132847732;senza canone o m²
-132848118;senza canone o m²
-132848134;senza canone o m²
-132848136;senza canone o m²
-132848144;senza canone o m²
 132848276;senza canone o m²
 132848298;senza canone o m²
 132848548;senza canone o m²
@@ -1596,7 +1590,6 @@
 133117562;m² fuori scala
 133117564;senza canone o m²
 133117608;senza canone o m²
-133117646;senza canone o m²
 133117716;senza canone o m²
 133118426;senza canone o m²
 133119160;senza canone o m²
@@ -1773,7 +1766,6 @@
 132849290;senza canone o m²
 132849310;senza canone o m²
 132849342;senza canone o m²
-132849404;senza canone o m²
 132849412;senza canone o m²
 132849510;senza canone o m²
 132849634;senza canone o m²
@@ -1819,7 +1811,6 @@
 133117176;senza canone o m²
 133117810;senza canone o m²
 133117898;senza canone o m²
-133118866;senza canone o m²
 133119114;senza canone o m²
 133119670;senza canone o m²
 133119776;senza canone o m²
@@ -1856,7 +1847,6 @@
 133125602;senza canone o m²
 133125618;senza canone o m²
 133125624;senza canone o m²
-133125670;senza canone o m²
 133125708;senza canone o m²
 133125710;senza canone o m²
 133125712;senza canone o m²
@@ -2152,6 +2142,15 @@
 135089905;€/m² impossibile
 135090047;€/m² impossibile
 135090051;€/m² impossibile
+121110276;stanza / posto letto
+133126952;senza canone o m²
+135079239;m² fuori scala
+135175249;senza canone o m²
+135175251;senza canone o m²
+135175253;senza canone o m²
+135175257;senza canone o m²
+135175263;senza canone o m²
+135176929;€/m² impossibile
 114931621;doppione
 118471483;doppione
 123818193;doppione
@@ -2532,7 +2531,6 @@
 134884905;doppione
 134885149;doppione
 134885193;doppione
-134885319;doppione
 134885343;doppione
 134885559;doppione
 134885651;doppione
@@ -2874,7 +2872,6 @@
 133090958;doppione
 133116888;doppione
 133117144;doppione
-133118562;doppione
 133125124;doppione
 133244328;doppione
 133247960;doppione
@@ -2962,7 +2959,6 @@
 134883265;doppione
 134883479;doppione
 134883583;doppione
-134883637;doppione
 134883645;doppione
 134883689;doppione
 134883875;doppione
@@ -3217,6 +3213,7 @@
 133591908;doppione
 133652684;doppione
 133800494;doppione
+133856782;doppione
 133860074;doppione
 133860438;doppione
 133860976;doppione
@@ -3383,8 +3380,6 @@
 132988286;doppione
 132988302;doppione
 132988308;doppione
-133117394;doppione
-133117778;doppione
 133118046;doppione
 133120102;doppione
 133124760;doppione
@@ -3393,7 +3388,7 @@
 133150158;doppione
 133447936;doppione
 133482710;doppione
-133568892;doppione
+133549806;doppione
 133726196;doppione
 133769900;doppione
 133796236;doppione
@@ -3426,7 +3421,6 @@
 134861851;doppione
 134865169;doppione
 134869347;doppione
-134879045;doppione
 134879761;doppione
 134879909;doppione
 134880291;doppione
@@ -3663,6 +3657,53 @@
 135090261;doppione
 135090303;doppione
 135090305;doppione
+133129528;doppione
+134999813;doppione
+134999905;doppione
+135000037;doppione
+135000135;doppione
+135009833;doppione
+135029377;doppione
+135030735;doppione
+135030903;doppione
+135030909;doppione
+135041949;doppione
+135044905;doppione
+135064739;doppione
+135070021;doppione
+135075969;doppione
+135076785;doppione
+135090221;doppione
+135106871;doppione
+135107571;doppione
+135111957;doppione
+135120365;doppione
+135120507;doppione
+135120677;doppione
+135120687;doppione
+135120729;doppione
+135120741;doppione
+135120761;doppione
+135141433;doppione
+135149803;doppione
+135149965;doppione
+135164023;doppione
+135164293;doppione
+135164323;doppione
+135164373;doppione
+135164393;doppione
+135164415;doppione
+135164433;doppione
+135176709;doppione
+135176869;doppione
+135176891;doppione
+135176971;doppione
+135177035;doppione
+135177191;doppione
+135177203;doppione
+135182695;doppione
+135185345;doppione
+135186003;doppione
 98412190;doppione
 115749769;doppione
 117371577;doppione
@@ -3782,7 +3823,6 @@
 133913693;doppione
 134614379;doppione
 134797813;doppione
-134934537;doppione
 134980789;doppione
 64287632;doppione
 87767306;doppione
@@ -3798,6 +3838,7 @@
 133819380;doppione
 133870502;doppione
 134492719;doppione
+134996733;doppione
 86131296;privato: canone troppo basso per la zona
 90082527;privato: canone troppo basso per la zona
 100111866;privato: canone troppo basso per la zona
@@ -3838,7 +3879,6 @@
 134910383;privato: canone troppo basso per la zona
 86843854;privato: canone troppo basso per la zona
 113258193;privato: canone troppo basso per la zona
-129146038;privato: canone troppo basso per la zona
 132704988;privato: canone troppo basso per la zona
 133857448;privato: canone troppo basso per la zona
 134919537;privato: canone troppo basso per la zona
