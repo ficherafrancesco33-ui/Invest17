@@ -5,6 +5,8 @@
    rettifiche, range, servizi, profilo della zona, punti di forza e attenzione,
    investimento, nota metodologica.
    ========================================================================== */
+/* dati dell'agenzia a piè di pagina (confermati da Imma il 30/11/2026) */
+const PDF_AZ = { riga1: "Viale Isonzo 60, 20135 Milano · Tel. +39 349 498 1669 · www.maisoncollection.it", riga2: "P.IVA 14191470963 · Iscr. Registro Imprese MI-2776563" };
 const PDF_C = { bx: "#6e1423", bx2: "#4a0d17", oro: "#b08d57", oro2: "#d9bd84", oro3: "#f4ead8", ink: "#2a2124", mut: "#7d6f68", line: "#eadfcd", ok: "#2f7d55", ko: "#a3253a" };
 
 /* mosaico di tessere OpenStreetMap con segnaposti (in pixel, niente librerie) */
@@ -424,6 +426,7 @@ tr.hl td{background:#fbf5ea}tr.hl td:first-child{box-shadow:inset 2.5pt 0 0 ${C.
 .pc .f li:before{content:"✓";position:absolute;left:0;color:${C.ok};font-weight:700}.pc .a li:before{content:"!";position:absolute;left:1mm;color:${C.bx};font-weight:700}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:4mm;break-inside:avoid}
 .pb{break-before:page}
+.cover .dati{margin-top:3mm;padding-top:2mm;border-top:.5pt solid ${C.oro2};text-align:center;font-size:6.6pt;line-height:1.5;color:${C.mut}}
 .endf{margin-top:6mm;padding-top:3mm;border-top:.8pt solid ${C.oro};display:flex;justify-content:space-between;align-items:center;font-size:7pt;color:${C.mut}}.endf img{height:10mm}
 @media screen{body{background:#e9e4dc;min-width:840px;padding:64px 0 30px}.wrap{width:210mm;margin:0 auto;background:#fff;padding:12mm;box-shadow:0 6px 30px rgba(0,0,0,.18)}
 .appbar{position:fixed;left:0;right:0;top:0;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;background:rgba(251,247,240,.96);border-bottom:1px solid ${C.oro2};z-index:9;backdrop-filter:blur(6px)}
@@ -459,6 +462,7 @@ tr.hl td{background:#fbf5ea}tr.hl td:first-child{box-shadow:inset 2.5pt 0 0 ${C.
     <div class="for">${ctx.cliente ? `<small>Preparata per</small>${esc(ctx.cliente)}` : `<small>Maison Collection</small>Agenzia immobiliare · Milano`}</div>
     <div style="text-align:right">Maison Collection · Milano<br>${oggiL}</div>
   </div>
+  <div class="dati">Maison Collection · ${PDF_AZ.riga1}<br>${PDF_AZ.riga2}</div>
 </div>
 
 <div class="top"><img src="${logo}" alt=""><div><b>${esc(ctx.nome)}</b>Valutazione immobiliare · ${oggi}</div></div>
@@ -587,7 +591,7 @@ ${(() => { const A = window.__RENDER_ALL; if (!A || !(A.p2 || A.p3 || A.p5)) ret
     <div style="display:flex;gap:5mm;margin-top:4mm;align-items:flex-start">${A.p3 ? `<img src="${A.p3}" style="width:60%;border-radius:2mm;border:0.3mm solid #ead9c2">` : ""}
     <table style="flex:1;font-size:8.5pt;border-collapse:collapse">${(A.stanze || []).map(([n, m]) => `<tr><td style="padding:0.6mm 0">${esc(n)}</td><td style="text-align:right">${num(m, 1)} m²</td></tr>`).join("")}</table></div>
     ${A.p4 ? `<p class="small" style="margin-top:4mm"><b>Lavori previsti</b>: in giallo le demolizioni, in rosso le nuove costruzioni.</p><img src="${A.p4}" style="width:100%;max-height:90mm;object-fit:contain;border-radius:2mm;border:0.3mm solid #ead9c2;background:#fffdf9">` : ""}</section>${(A.p5 || []).length ? `<section style="page-break-before:always"><h2><i>✦</i>Gli ambienti</h2><p class="small">Viste 3D indicative dell'arredo proposto.</p>${A.p5.map(u => `<img src="${u}" style="width:100%;max-height:110mm;object-fit:cover;border-radius:2mm;margin-top:3mm">`).join("")}</section>` : ""}`; })()}
-<div class="endf"><img src="${logo}" alt=""><span>Maison Collection · Agenzia immobiliare · Milano<br>Relazione generata con Keystone il ${oggiL}</span></div>
+<div class="endf"><img src="${logo}" alt=""><span><b style="color:${C.bx};font-weight:600">Maison Collection</b> · ${PDF_AZ.riga1}<br>${PDF_AZ.riga2}<br>Relazione generata con Keystone il ${oggiL}</span></div>
 </div>
 <script>
 var MC_NOME=${JSON.stringify(pdfNomeFile(ctx.nome)).replace(/</g, "\\u003c")}, MC_TIT=${JSON.stringify("Valutazione immobiliare · " + (ctx.nome || "")).replace(/</g, "\\u003c")};
