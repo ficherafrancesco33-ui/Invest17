@@ -1986,6 +1986,7 @@
 129078700;non residenziale
 129469750;senza canone o m²
 129469876;€/m² impossibile
+129774642;senza canone o m²
 130351424;privato: troppe poche foto
 130527462;privato: troppe poche foto
 130725566;non residenziale
@@ -2000,6 +2001,7 @@
 131446248;senza canone o m²
 131507752;non residenziale
 131521804;senza canone o m²
+131548374;senza canone o m²
 132060728;non residenziale
 132087774;privato: troppe poche foto
 132211572;privato: troppe poche foto
@@ -2180,6 +2182,33 @@
 135176721;€/m² impossibile
 135176769;€/m² impossibile
 135208421;non residenziale
+133126980;senza canone o m²
+133126982;senza canone o m²
+133126984;senza canone o m²
+133127006;senza canone o m²
+133129030;senza canone o m²
+134519261;affitto breve / turistico
+135030755;€/m² impossibile
+135046805;privato: troppe poche foto
+135046979;non residenziale
+135055863;€/m² impossibile
+135055881;€/m² impossibile
+135061767;senza canone o m²
+135090065;€/m² impossibile
+135090257;€/m² impossibile
+135120641;€/m² impossibile
+135120657;€/m² impossibile
+135120825;€/m² impossibile
+135123395;senza canone o m²
+135142615;non residenziale
+135149441;€/m² impossibile
+135164351;€/m² impossibile
+135176711;€/m² impossibile
+135176975;€/m² impossibile
+135182473;non residenziale
+135199153;non residenziale
+135216025;€/m² impossibile
+135216085;€/m² impossibile
 114931621;doppione
 118471483;doppione
 123818193;doppione
@@ -3409,6 +3438,7 @@
 133447936;doppione
 133482710;doppione
 133549806;doppione
+133624398;doppione
 133726196;doppione
 133769900;doppione
 133796236;doppione
@@ -3801,6 +3831,39 @@
 135194751;doppione
 135200797;doppione
 135201709;doppione
+135009031;doppione
+135030567;doppione
+135030639;doppione
+135030651;doppione
+135030785;doppione
+135030795;doppione
+135038393;doppione
+135044779;doppione
+135069851;doppione
+135098493;doppione
+135112705;doppione
+135120597;doppione
+135120621;doppione
+135120699;doppione
+135120787;doppione
+135123895;doppione
+135128673;doppione
+135131905;doppione
+135149409;doppione
+135176635;doppione
+135176811;doppione
+135182593;doppione
+135189195;doppione
+135193103;doppione
+135198301;doppione
+135203563;doppione
+135205205;doppione
+135209331;doppione
+135216295;doppione
+135216343;doppione
+135216349;doppione
+135219341;doppione
+135223457;doppione
 98412190;doppione
 115749769;doppione
 117371577;doppione
@@ -3821,6 +3884,7 @@
 132659358;doppione
 133641236;doppione
 133796432;doppione
+122572816;doppione
 122599532;doppione
 127597428;doppione
 132382496;doppione
@@ -3994,3 +4058,5 @@
 134907351;privato: canone troppo basso per la zona
 135048941;privato: canone troppo basso per la zona
 135069975;privato: canone troppo basso per la zona
+135153689;privato: canone troppo basso per la zona
+135168121;privato: canone troppo basso per la zona

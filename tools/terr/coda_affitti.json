@@ -486,7 +486,8 @@
    "tipo": "micro",
    "gruppo": "milano",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:Turati",
@@ -1124,7 +1125,8 @@
    "tipo": "micro",
    "gruppo": "milano",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:San Siro",
@@ -1466,7 +1468,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:legnano",
@@ -1475,7 +1478,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:rho",
@@ -1484,7 +1488,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:cinisello-balsamo",
@@ -1493,7 +1498,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:san-donato-milanese",
@@ -1502,7 +1508,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:abbiategrasso",
@@ -1521,7 +1528,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:segrate",
@@ -1530,7 +1538,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:parabiago",
@@ -1539,7 +1548,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:rozzano",
@@ -1548,7 +1558,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:paderno-dugnano",
@@ -1557,7 +1568,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:cologno-monzese",
@@ -1566,7 +1578,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:garbagnate-milanese",
@@ -1575,7 +1588,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:pioltello",
@@ -1584,7 +1598,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:limbiate",
@@ -1593,7 +1608,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:peschiera-borromeo",
@@ -1602,7 +1618,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:magenta",
@@ -1611,7 +1628,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:corsico",
@@ -1620,7 +1638,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:cernusco-sul-naviglio",
@@ -1629,7 +1648,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:corbetta",
@@ -1638,7 +1658,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:melegnano",
@@ -1647,7 +1668,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:opera",
@@ -1656,7 +1678,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:bollate",
@@ -1675,7 +1698,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:sedriano",
@@ -1684,7 +1708,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:arese",
@@ -1703,7 +1728,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:pieve-emanuele",
@@ -1712,7 +1738,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:buccinasco",
@@ -1731,7 +1758,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:cusano-milanino",
@@ -1740,7 +1768,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:baranzate",
@@ -1769,7 +1798,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:paullo",
@@ -1778,7 +1808,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:bresso",
@@ -1797,7 +1828,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:assago",
@@ -1816,7 +1848,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:vignate",
@@ -1825,7 +1858,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:cornaredo",
@@ -1834,7 +1868,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:cesano-boscone",
@@ -1843,7 +1878,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:bareggio",
@@ -1862,7 +1898,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:cormano",
@@ -1871,7 +1908,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:vimodrone",
@@ -1880,7 +1918,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:lacchiarella",
@@ -1889,7 +1928,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:mediglia",
@@ -1898,7 +1938,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:pero",
@@ -1907,7 +1948,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:locate-di-triulzi",
@@ -1916,7 +1958,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:carugate",
@@ -1935,7 +1978,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:gaggiano",
@@ -1944,7 +1988,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:bussero",
@@ -1973,7 +2018,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:settala",
@@ -1982,7 +2028,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:carpiano",
@@ -2001,7 +2048,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:rosate",
@@ -2010,7 +2058,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:cusago",
@@ -2019,7 +2068,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:pantigliate",
@@ -2028,7 +2078,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:rodano",
@@ -2037,7 +2088,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:zibido-san-giacomo",
@@ -2046,7 +2098,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:cerro-al-lambro",
@@ -2055,7 +2108,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:casarile",
@@ -2064,7 +2118,8 @@
    "tipo": "comune",
    "gruppo": "hinterland",
    "stato": "fatto",
-   "data": "2026-11-23"
+   "data": "2026-11-23",
+   "riletta": "2026-12-01"
   },
   {
    "n": "A:C:vizzolo-predabissi",
