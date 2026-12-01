@@ -39909,10 +39909,10 @@
 135046581;490000;73;2;1;1;1;B;Bilocale;45.47580;9.21524;Via Francesco Hayez;Morgagni;Milano;0;ba;0|0|0
 135047865;1200000;90;3;1;2;1;O;Trilocale;45.46520;9.17790;Via Nirone;Sant'Ambrogio;Milano;0;capi;4|0|0
 135047987;820000;150;4;2;1;1;B;Quadrilocale;45.48150;9.21890;Via Giovanni Paisiello;Città Studi;Milano;0;btcad;0|0|0
-135058575;420000;65;2;1;2;1;O;Bilocale;45.48000;9.21110;Galleria Buenos Aires;Morgagni;Milano;0;bi;0|0|0
+135058575;420000;65;2;1;2;1;O;Bilocale;45.48000;9.21110;Galleria Buenos Aires;Morgagni;Milano;0;bi;5|0|0
 135059277;890000;118;3;2;4;1;O;Trilocale;45.46220;9.21670;Piazza Emilia;Cadore;Milano;0;bai;0|0|0
 135059287;890000;118;3;2;4;1;O;Trilocale;45.46230;9.21920;Corso 22 Marzo;Plebisciti - Susa;Milano;0;bai;0|0|0
-135061203;269000;45;1;1;R;1;;Monolocale;45.48040;9.21900;Via Donatello;Città Studi;Milano;0;ca;0|0|0
+135061203;269000;45;1;1;R;1;;Monolocale;45.48040;9.21900;Via Donatello;Città Studi;Milano;0;ca;5|0|0
 135061283;1290000;145;4;2;T;1;O;Quadrilocale;45.46580;9.21045;;Piave - Tricolore;Milano;0;i;0|0|0
 135061291;795000;100;3;1;T;1;;Loft;45.47530;9.21354;;Morgagni;Milano;0;d;0|0|0
 135061293;345000;60;2;1;5;1;B;Bilocale;45.46830;9.23216;;Argonne - Corsica;Milano;0;b;0|0|0
@@ -39928,47 +39928,47 @@
 135066433;315000;50;2;1;T;1;N;Bilocale;45.47630;9.21600;Via Achille Maiocchi;Morgagni;Milano;0;i;0|0|0
 135066437;990000;142;4;2;1;1;R;Quadrilocale;45.46550;9.21560;Via Archimede;Indipendenza;Milano;0;bd;0|0|0
 135066493;3600000;480;5+;3+;;0;B;Villa unifamiliare;45.47360;9.22415;Via Sandro Botticelli, 1;Città Studi;Milano;0;bt;0|0|0
-135067255;295000;60;2;2;T;1;B;Bilocale;45.47950;9.23526;Via Clericetti 40/A;Città Studi;Milano;0;ai;0|0|0
-135067373;870000;80;2;1;1;1;O;Bilocale;45.47160;9.19050;Via Borgonuovo;Brera;Milano;0;bci;0|0|0
-135067535;1150000;132;3;1;1;1;;Trilocale;45.46820;9.21310;Corso Indipendenza;Indipendenza;Milano;0;bcd;0|0|0
-135068867;785000;80;2;1;1;1;B;Bilocale;45.47850;9.18260;via Pinamonte da Vimercate  2;Moscova;Milano;0;bci;0|0|0
+135067255;295000;60;2;2;T;1;B;Bilocale;45.47950;9.23530;Via Clericetti 40/A;Città Studi;Milano;0;ai;5|0|0
+135067373;870000;80;2;1;1;1;O;Bilocale;45.47160;9.19050;Via Borgonuovo;Brera;Milano;0;bci;5|0|0
+135067535;1150000;132;3;1;1;1;;Trilocale;45.46820;9.21310;Corso Indipendenza;Indipendenza;Milano;0;bcd;5|0|0
+135068867;785000;80;2;1;1;1;B;Bilocale;45.47850;9.18260;via Pinamonte da Vimercate  2;Moscova;Milano;0;bci;5|0|0
 135069801;480000;97;2;1;T;0;R;Bilocale;45.47120;9.21120;Via Carlo Pisacane;Indipendenza;Milano;0;i;0|0|0
-135069893;959000;150;3;2;2 - 3;1;B;Trilocale;45.45830;9.16180;Via Vincenzo Foppa;Dezza;Milano;0;bcpi;0|0|0
+135069893;959000;150;3;2;2 - 3;1;B;Trilocale;45.45830;9.16180;Via Vincenzo Foppa;Dezza;Milano;0;bcpi;5|0|0
 135069907;315000;50;2;1;R;1;O;Bilocale;45.47840;9.21400;Via Plinio;Morgagni;Milano;0;ca;0|0|0
-135069967;6000000;400;5;3;T;1;O;Appartamento;45.47200;9.18760;Via Brera;Brera;Milano;0;cajd;0|0|0
+135069967;6000000;400;5;3;T;1;O;Appartamento;45.47200;9.18760;Via Brera;Brera;Milano;0;cajd;5|0|0
 135070069;419000;67;2;1;1;1;O;Bilocale;45.45690;9.15540;Via dei Grimani;Washington;Milano;0;ca;4|0|0
-135070301;430000;55;2;1;4;1;N;Bilocale;45.46320;9.21710;Viale Piceno;Indipendenza;Milano;0;ad;0|0|0
+135070301;430000;55;2;1;4;1;N;Bilocale;45.46320;9.21710;Viale Piceno;Indipendenza;Milano;0;ad;5|0|0
 135070893;2550000;220;5;3;4;1;O;Appartamento;45.48030;9.18672;;Moscova;Milano;0;tg;0|0|0
-135070895;850000;110;5;1;R;1;O;Appartamento;45.46790;9.21660;Piazzale Dateo;Indipendenza;Milano;0;bcd;0|0|0
-135071983;335000;50;2;1;1;1;O;Bilocale;45.47860;9.20920;Corso Buenos Aires;Buenos Aires;Milano;0;p;0|0|0
-135072093;1400000;190;5;3;T;1;O;Appartamento;45.46790;9.20620;Piazza del Tricolore;Piave - Tricolore;Milano;0;cad;0|0|0
-135072141;249000;40;2;1;T;1;O;Bilocale;45.46580;9.20947;Via Pasquale Sottocorno;Piave - Tricolore;Milano;0;a;0|0|0
-135072563;519000;100;3;1;1;1;O;Trilocale;45.46480;9.22390;Viale Campania;Plebisciti - Susa;Milano;0;bcd;0|0|0
-135072847;2400000;230;5;3;1;1;O;Appartamento;45.46740;9.20380;Corso Monforte;Palestro;Milano;0;bcapd;0|0|0
+135070895;850000;110;5;1;R;1;O;Appartamento;45.46790;9.21660;Piazzale Dateo;Indipendenza;Milano;0;bcd;5|0|0
+135071983;335000;50;2;1;1;1;O;Bilocale;45.47860;9.20920;Corso Buenos Aires;Buenos Aires;Milano;0;p;5|0|0
+135072093;1400000;190;5;3;T;1;O;Appartamento;45.46790;9.20620;Piazza del Tricolore;Piave - Tricolore;Milano;0;cad;5|0|0
+135072141;249000;35;2;1;T;1;O;Bilocale;45.46580;9.20950;Via Pasquale Sottocorno;Piave - Tricolore;Milano;0;ai;5|0|0
+135072563;519000;100;3;1;1;1;O;Trilocale;45.46480;9.22390;Viale Campania;Plebisciti - Susa;Milano;0;bcd;5|0|0
+135072847;2400000;230;5;3;1;1;O;Appartamento;45.46740;9.20380;Corso Monforte;Palestro;Milano;0;bcapd;5|0|0
 135073039;565000;81;3;1;1;1;N;Trilocale;45.48490;9.21670;Viale Abruzzi;Buenos Aires;Milano;0;bcd;0|0|0
 135073047;565000;81;3;1;1;1;O;Trilocale;45.48490;9.21670;Viale Abruzzi;Buenos Aires;Milano;0;bcd;0|0|0
-135073053;995000;100;2;2;3;1;B;Bilocale;45.47920;9.19250;Corso di Porta Nuova;Porta Nuova;Milano;0;bca;0|0|0
+135073053;995000;100;2;2;3;1;B;Bilocale;45.47920;9.19250;Corso di Porta Nuova;Porta Nuova;Milano;0;bca;5|0|0
 135073077;535000;102;3;1;R;1;O;Trilocale;45.47840;9.21060;Via Francesco Redi;Morgagni;Milano;0;btcd;0|0|0
 135073089;535000;102;3;1;R;1;O;Trilocale;45.47840;9.21060;Via Francesco Redi;Morgagni;Milano;0;btcd;0|0|0
-135073139;371000;75;2;1;R;1;O;Bilocale;45.47790;9.17590;Via Cesare Cesariano;Arena;Milano;0;ai;0|0|0
-135073197;69000;28;2;1;8;1;R;Mansarda;45.46720;9.22541;Via Francesco dall'Ongaro, 27, 20133 Milano MI, Italia;Plebisciti - Susa;Milano;0;i;0|0|0
+135073139;371000;75;2;1;R;1;O;Bilocale;45.47790;9.17590;Via Cesare Cesariano;Arena;Milano;0;ai;5|0|0
+135073197;69000;28;2;1;8;1;R;Mansarda;45.46720;9.22540;Via Francesco dall'Ongaro, 27, 20133 Milano MI, Italia;Plebisciti - Susa;Milano;0;i;5|0|0
 135073469;378000;56;2;1;1;1;N;Bilocale;45.47080;9.23280;Via Giovanni Antonio Amadeo;Città Studi;Milano;0;bpd;0|0|0
 135073483;378000;56;2;1;1;1;O;Bilocale;45.47080;9.23280;Via Giovanni Antonio Amadeo;Città Studi;Milano;0;bpd;0|0|0
 135073621;995000;100;3;2;3;1;B;Trilocale;45.47920;9.19250;Corso di Porta Nuova;Porta Nuova;Milano;0;bca;0|0|0
-135073953;469000;70;2;1;1;1;B;Bilocale;45.47890;9.18060;Viale Montello 18/B;Arena;Milano;0;bcai;0|0|0
-135074099;359000;42;2;1;3;1;O;Bilocale;45.48000;9.21733;Viale Abruzzi, 46/a;Città Studi;Milano;0;a;0|0|0
-135074259;325000;44;1;1;6;1;O;Monolocale;45.46210;9.21940;Corso XXII Marzo , 40;Porta Vittoria;Milano;0;bapi;0|0|0
+135073953;469000;70;2;1;1;1;B;Bilocale;45.47890;9.18060;Viale Montello 18/B;Arena;Milano;0;bcai;5|0|0
+135074099;359000;42;2;1;3;1;O;Bilocale;45.48000;9.21733;Viale Abruzzi, 46/a;Città Studi;Milano;0;a;5|0|0
+135074259;325000;44;1;1;6;1;O;Monolocale;45.46210;9.21940;Corso XXII Marzo , 40;Porta Vittoria;Milano;0;bapi;5|0|0
 135074421;369000;44;2;1;3;1;O;Bilocale;45.48000;9.21733;Viale Abruzzi, 46/a;Città Studi;Milano;0;ba;0|0|0
-135074933;1270000;145;3;2;3;1;O;Trilocale;45.46730;9.20730;Viale Premuda;Piave - Tricolore;Milano;0;ai;0|0|0
-135075335;405000;71;3;1;1;0;O;Trilocale;45.48040;9.21620;Via Paracelso;Buenos Aires;Milano;0;bi;0|0|0
-135075345;310000;54;2;1;1;1;B;Bilocale;45.48040;9.21620;Via Paracelso;Buenos Aires;Milano;0;bi;0|0|0
-135075351;870000;128;5;1;2;1;O;Appartamento;45.48040;9.21620;Via Paracelso;Buenos Aires;Milano;0;bd;0|0|0
-135075353;1300000;188;5;2;1;1;O;Appartamento;45.48040;9.21620;Via Paracelso;Buenos Aires;Milano;0;btd;0|0|0
-135075355;610000;84;3;2;2;1;O;Trilocale;45.48040;9.21620;Via Paracelso;Buenos Aires;Milano;0;bd;0|0|0
-135076343;2250000;200;4;3;1;1;O;Quadrilocale;45.47030;9.20540;Viale Luigi Majno;Palestro;Milano;0;bci;0|0|0
+135074933;1270000;145;3;2;3;1;O;Trilocale;45.46730;9.20730;Viale Premuda;Piave - Tricolore;Milano;0;ai;5|0|0
+135075335;405000;71;3;1;2;0;O;Trilocale;45.48040;9.21620;Via Paracelso;Buenos Aires;Milano;0;bi;5|0|0
+135075345;310000;54;2;1;1;0;B;Bilocale;45.48040;9.21620;Via Paracelso;Buenos Aires;Milano;0;bi;5|0|0
+135075351;870000;128;5;1;2;1;O;Appartamento;45.48040;9.21620;Via Paracelso;Buenos Aires;Milano;0;bd;5|0|0
+135075353;1300000;188;5;2;1;1;O;Appartamento;45.48040;9.21620;Via Paracelso;Buenos Aires;Milano;0;btd;5|0|0
+135075355;610000;84;3;2;2;1;O;Trilocale;45.48040;9.21620;Via Paracelso;Buenos Aires;Milano;0;bd;5|0|0
+135076343;2250000;200;4;3;1;1;O;Quadrilocale;45.47030;9.20540;Viale Luigi Majno;Palestro;Milano;0;bci;5|0|0
 135076369;549000;90;3;1;2;1;B;Trilocale;45.48150;9.23530;Via Cesare Beruto;Città Studi;Milano;0;bci;0|0|0
-135076623;269000;50;2;1;R;1;B;Bilocale;45.47350;9.22980;Piazzale Paolo Gorini;Città Studi;Milano;0;i;0|0|0
-135076797;730000;133;3;2;R;0;B;Trilocale;45.47060;9.21740;Viale dei Mille;Plebisciti - Susa;Milano;0;bcad;0|0|0
+135076623;269000;50;2;1;R;1;B;Bilocale;45.47350;9.22980;Piazzale Paolo Gorini;Città Studi;Milano;0;i;5|0|0
+135076797;730000;133;3;2;R;0;B;Trilocale;45.47060;9.21740;Viale dei Mille;Plebisciti - Susa;Milano;0;bcad;5|0|0
 135077331;750000;110;4;;T;1;;Quadrilocale;45.45700;9.15781;via Foppa;Dezza;Milano;0;bc;0|0|0
 135077757;799000;120;3;2;5;1;B;Trilocale;45.46830;9.15500;Via Michelangelo Buonarroti;Vercelli - Wagner;Milano;0;bd;4|2.4|0
 135079871;990000;180;5;2;5;1;B;Appartamento;45.47050;9.22630;Piazza Guardi;Città Studi;Milano;0;bcad;0|0|0
@@ -39998,12 +39998,12 @@
 135042941;1990000;166;3;1;7;1;O;Attico;45.47240;9.16731;largo quinto alpini ;Vincenzo Monti;Milano;0;btc;0|0|0
 135043543;1580000;165;3;3;T;1;O;Trilocale;45.48050;9.19434;Via Marco Polo, 11;Porta Nuova;Milano;0;bji;0|0|0
 135058961;2000000;100;3;2;4;1;B;Trilocale;45.47010;9.19420;Via Borgospesso;Quadrilatero della Moda;Milano;0;btai;0|0|0
-135061581;2200000;130;4;2;2;1;O;Quadrilocale;45.47020;9.19410;Via borgospesso;Quadrilatero della Moda;Milano;0;bcad;0|0|0
+135061581;2200000;130;4;2;2;1;O;Quadrilocale;45.47020;9.19410;Via borgospesso;Quadrilatero della Moda;Milano;0;bcad;5|0|0
 135061865;1090000;160;4;2;2;1;B;Quadrilocale;45.47860;9.19859;;Repubblica;Milano;0;bc;0|0|0
-135070043;1480000;150;5;2;R;1;O;Appartamento;45.47210;9.16690;Largo Quinto Alpini;Vincenzo Monti;Milano;0;cad;0|0|0
+135070043;1480000;150;5;2;R;1;O;Appartamento;45.47210;9.16690;Largo Quinto Alpini;Vincenzo Monti;Milano;0;cad;5|0|0
 135073127;475000;90;3;2;T;1;O;Trilocale;45.47590;9.20500;Via Panfilo Castaldi;Porta Venezia;Milano;0;ai;0|0|0
 135073145;475000;90;3;2;T;1;O;Trilocale;45.47590;9.20500;Via Panfilo Castaldi;Porta Venezia;Milano;0;ai;0|0|0
-135076679;300000;61;2;2;T;1;R;Bilocale;45.47710;9.20440;Via Lecco;Porta Venezia;Milano;0;;0|0|0
+135076679;290000;61;2;2;T;1;R;Bilocale;45.47710;9.20440;Via Lecco;Porta Venezia;Milano;0;;5|3.3|0
 129388742;790000;160;5;2;6;1;R;Attico;45.51810;9.17110;Via Alessandro Astesani;Affori;Milano;0;btd;0|0|0
 129477008;589000;156;4;2;R;0;B;Quadrilocale;45.51220;9.17600;Via Luigi Pastro;Affori;Milano;0;tcai;0|0|0
 129578626;299000;90;3;1;3;1;B;Trilocale;45.51130;9.17560;Via Pellegrino Rossi;Affori;Milano;0;bcad;0|0|0
@@ -40050,13 +40050,13 @@
 135044359;389000;85;3;2;5;1;N;Trilocale;45.51940;9.17190;Via privata Publio Rutilio Rufo 18;Affori;Milano;0;bi;0|0|0
 135047933;315000;48;1;1;1;1;B;Monolocale;45.47760;9.17220;Via Domenico Cirillo;Arco della Pace;Milano;0;ai;0|0|0
 135059595;2390000;222;5+;3+;1;1;B;Appartamento;45.47650;9.16549;Via Andrea Massena;Sempione;Milano;0;bc;4|0|0
-135060773;229000;80;2;1;2;0;B;Bilocale;45.51050;9.17590;Via Pellegrino Rossi;Affori;Milano;0;cd;0|0|0
+135060773;229000;80;2;1;2;0;B;Bilocale;45.51050;9.17590;Via Pellegrino Rossi;Affori;Milano;0;cd;5|0|0
 135061873;998000;105;3;2;5;1;O;Trilocale;45.46810;9.15159;;De Angeli;Milano;0;bc;0|0|0
 135064941;1390000;140;3;2;3;1;O;Trilocale;45.47720;9.17052;;Arco della Pace;Milano;0;c;0|0|0
-135072293;650000;56;2;2;6;1;O;Attico;45.47090;9.15580;Piazza Michelangelo Buonarroti;Pagano;Milano;0;ti;0|0|0
-135073247;1200000;120;5;2;3;1;O;Appartamento;45.47610;9.17280;Piazza Sempione;Arco della Pace;Milano;0;cad;0|0|0
-135076275;179000;41;2;1;S;0;O;Bilocale;45.51380;9.17349;Via Pellegrino Rossi;Affori;Milano;0;ap;0|0|0
-135078579;395000;40;2;1;4;1;O;Bilocale;45.47050;9.15130;Via Correggio;Amendola - Buonarroti;Milano;0;ad;0|0|0
+135072293;650000;56;2;2;6;1;O;Attico;45.47090;9.15580;Piazza Michelangelo Buonarroti;Pagano;Milano;0;ti;5|0|0
+135073247;1200000;120;5;2;3;1;O;Appartamento;45.47610;9.17280;Piazza Sempione;Arco della Pace;Milano;0;cad;5|0|0
+135076275;179000;41;2;1;S;0;O;Bilocale;45.51380;9.17349;Via Pellegrino Rossi;Affori;Milano;0;ap;5|0|0
+135078579;395000;40;2;1;4;1;O;Bilocale;45.47050;9.15130;Via Correggio;Amendola - Buonarroti;Milano;0;ad;5|0|0
 121829608;299000;110;4;2;13;1;O;Quadrilocale;45.45910;9.11080;Via Val Devero 19;Bisceglie;Milano;0;bcsd;0|0|0
 125916497;245000;154;3;2;1 - 2;0;O;Trilocale;45.55790;9.13940;Via Evangelista Torricelli;Bollate;Bollate;0;btcad;0|0|0
 132432342;210000;57;2;1;1;1;O;Bilocale;45.50020;9.15193;Via Giorgio castelli;Bovisa;Milano;0;b;0|0|0
@@ -40133,8 +40133,8 @@
 135047847;429000;109;3;2;12;1;B;Trilocale;45.51290;9.20472;Viale Fulvio Testi;Bicocca;Milano;0;btca;0|0|0
 135048659;427000;90;3;1;9;1;O;Trilocale;45.52320;9.17540;Via Vincenzo Da Seregno;Niguarda;Milano;0;btcgd;0|0|0
 135051053;372000;100;3;1;5;1;R;Trilocale;45.49960;9.16940;VIA IMBRIANI;Bovisa;Milano;0;btd;0|0|0
-135051297;299000;80;3;1;R;0;B;Trilocale;45.49760;9.17020;Via degli Imbriani;Bovisa;Milano;0;tcai;0|0|0
-135058329;105000;56;2;1;S/ R;0;B;Bilocale;45.52990;9.17150;Via Pesaro;Bruzzano;Milano;0;ca;0|0|0
+135051297;299000;80;3;1;R;0;B;Trilocale;45.49760;9.17020;Via degli Imbriani;Bovisa;Milano;0;tcai;5|0|0
+135058329;105000;56;2;1;S/ R;0;B;Bilocale;45.52990;9.17150;Via Pesaro;Bruzzano;Milano;0;ca;5|0|0
 135058751;228000;68;2;1;1;1;R;Bilocale;45.51420;9.20700;Via Luigi Pulci;Bicocca;Milano;0;bci;0|0|0
 135059579;465000;156;4;3;;0;B;Villa bifamiliare;45.55041;9.08256;Via Monte Bianco;Arese;Arese;1;b;0|0|0
 135060431;345000;60;2;1;6;1;O;Bilocale;45.51610;9.21410;Viale dell'Innovazione;Bicocca;Milano;0;tca;0|0|0
@@ -40145,26 +40145,26 @@
 135062131;370000;127;4;2;2;1;N;Attico;45.56120;9.05180;Strada Provinciale Garbagnate-Nova Milanese;Arese;Arese;0;bt;0|0|0
 135062603;250000;180;4;3;4 - 5;1;O;Attico;45.53640;9.11470;Via Nazario Sauro;Bollate;Bollate;0;bca;0|0|0
 135063809;590000;135;4;2;5;1;B;Quadrilocale;45.51120;9.21666;Via Rucellai, 49;Precotto;Milano;0;bca;5|0|0
-135064139;285000;60;2;1;1;1;R;Bilocale;45.45990;9.13320;Via Giuseppe Canella;Bande Nere;Milano;0;bcd;0|0|0
+135064139;285000;60;2;1;1;1;R;Bilocale;45.45990;9.13320;Via Giuseppe Canella;Bande Nere;Milano;0;bcd;5|0|0
 135064295;240000;96;3;;R;0;;Trilocale;45.52680;9.17650;Via Carlotta Marchionni;Bruzzano;Milano;0;bd;0|0|0
 135064337;365000;115;3;2;2;1;N;Attico;45.56120;9.05200;Strada Provinciale Garbagnate-Nova Milanese;Arese;Arese;0;bt;0|0|0
-135066541;299000;96;3;1;R;1;R;Trilocale;45.49720;9.16960;Viale Luigi Bodio;Bovisa;Milano;0;bci;0|0|0
+135066541;299000;96;3;1;R;1;R;Trilocale;45.49720;9.16960;Viale Luigi Bodio;Bovisa;Milano;0;bci;5|0|0
 135067061;136000;50;2;1;2;1;B;Bilocale;45.52450;9.12130;Via Erto, 5;Baranzate;Baranzate;0;b;0|0|0
-135067639;395000;76;3;1;4;1;B;Trilocale;45.50230;9.16610;Via Antonio Carnevali;Bovisa;Milano;0;b;0|0|0
+135067639;395000;76;3;1;4;1;B;Trilocale;45.50230;9.16610;Via Antonio Carnevali;Bovisa;Milano;0;bd;5|0|0
 135071507;498000;122;3;2;7;1;R;Trilocale;45.49950;9.16510;Piazza Schiavone;Bovisa;Milano;0;bcd;0|0|0
 135071521;335000;105;3;2;2;1;R;Trilocale;45.45990;9.10460;Via delle Forze Armate;Baggio;Milano;0;bci;0|0|0
 135073401;149000;80;3;1;2;0;B;Trilocale;45.39430;8.91570;Via Palestro;Abbiategrasso;Abbiategrasso;0;bcd;0|0|0
-135073885;145000;54;2;1;3;0;B;Bilocale;45.52560;9.17496;Viale rapisardi;Bruzzano;Milano;0;ba;0|0|0
-135074031;122000;30;1;1;2;0;R;Monolocale;45.49910;9.16565;P.le Lugano;Bovisa;Milano;0;;0|0|0
+135073885;145000;54;2;1;3;0;B;Bilocale;45.52560;9.17496;Viale rapisardi;Bruzzano;Milano;0;ba;5|0|0
+135074031;122000;30;1;1;2;0;R;Monolocale;45.49910;9.16565;P.le Lugano;Bovisa;Milano;0;;5|0|0
 135074163;550000;120;3;2;2;1;N;Trilocale;45.41000;9.14590;Via Bazzana Inferiore;Assago;Assago;0;btc;0|0|0
-135074323;310000;59;2;1;1;0;O;Bilocale;45.50180;9.16429;Via Luigi Mercantini;Bovisa;Milano;0;bca;0|0|0
+135074323;310000;59;2;1;1;0;O;Bilocale;45.50180;9.16429;Via Luigi Mercantini;Bovisa;Milano;0;bca;5|0|0
 135074527;345000;115;3;2;R;0;O;Trilocale;45.45870;9.08660;Via Antonio Mosca;Baggio;Milano;0;b;0|0|0
 135074559;335000;72;2;1;2;1;N;Bilocale;45.40980;9.14750;Via Bazzana Inferiore;Assago;Assago;0;btc;0|0|0
 135074695;225000;80;3;1;3;0;B;Trilocale;45.52660;9.17800;Via Giuditta e Giulia Grisi;Bruzzano;Milano;0;btcd;0|0|0
 135074819;392000;119;3;2;2;1;N;Trilocale;45.54000;9.10790;Via Gian Domenico Romagnosi;Bollate;Bollate;0;btcd;0|0|0
 135076499;317000;96;3;2;2;1;N;Trilocale;45.54000;9.10790;Via Gian Domenico Romagnosi;Bollate;Bollate;0;btcd;0|0|0
 135076601;590000;200;5;3;;0;B;Villa bifamiliare;45.46990;9.08140;Via Quinto Romano;Baggio;Milano;0;btcd;0|0|0
-135076719;299000;110;4;2;2;1;O;Quadrilocale;45.45950;9.10870;Via Sella Nuova;Bisceglie;Milano;0;bcai;0|0|0
+135076719;299000;110;4;2;2;1;O;Quadrilocale;45.45950;9.10870;Via Sella Nuova;Bisceglie;Milano;0;bcai;5|0|0
 135077571;309000;93;3;2;2;1;N;Trilocale;45.54000;9.10790;Via Gian Domenico Romagnosi;Bollate;Bollate;0;btcd;0|0|0
 135078111;380000;118;3;2;1;1;N;Trilocale;45.54000;9.10790;Via Gian Domenico Romagnosi;Bollate;Bollate;0;btcd;0|0|0
 135078433;395000;131;4;2;1;1;B;Quadrilocale;45.55090;9.07790;VIA DEI TIGLI;Arese;Arese;0;bcd;0|0|0
@@ -40172,7 +40172,7 @@
 135079049;359000;100;3;1;3;1;B;Trilocale;45.52760;9.20922;Viale Giovanni Suzzani;Bignami - Ponale;Milano;0;bca;0|0|0
 135079747;339000;86;3;1;4;1;O;Trilocale;45.52660;9.20524;Via Arezzo;Bignami - Ponale;Milano;0;bca;0|0|0
 135079929;835000;217;5+;3;;0;O;Villa unifamiliare;45.35090;9.16460;Via Roma;Basiglio;Basiglio;0;btcd;0|0|0
-135080763;198000;56;2;1;S/ R/ 5;0;R;Bilocale;45.49640;9.15440;Via Mac Mahon;Certosa;Milano;0;c;0|0|0
+135080763;198000;56;2;1;S/ R/ 5;0;R;Bilocale;45.49640;9.15440;Via Mac Mahon;Certosa;Milano;0;c;5|0|0
 135093603;215000;130;4;2;2;0;O;Quadrilocale;45.52850;9.11720;Via Achille Grandi;Baranzate;Baranzate;0;bcd;0|0|0
 123889323;440000;135;3;2;T;1;N;Trilocale;45.43270;9.10680;Via Alzaia Trieste;Corsico;Corsico;0;d;0|0|0
 123889771;460000;128;3;2;T;1;N;Trilocale;45.43270;9.10680;Via Alzaia Trieste;Corsico;Corsico;0;d;0|0|0
@@ -40548,7 +40548,7 @@
 135049207;440000;110;3;2;4;1;N;Trilocale;45.54870;9.23707;Viale Casiraghi;Sesto San Giovanni;Sesto San Giovanni;0;btd;0|0|0
 135050785;545000;130;4;2;2;1;N;Quadrilocale;45.54870;9.23707;Viale Casiraghi;Sesto San Giovanni;Sesto San Giovanni;0;btd;0|0|0
 135050801;590000;130;4;2;4;1;N;Quadrilocale;45.54870;9.23707;Viale Casiraghi;Sesto San Giovanni;Sesto San Giovanni;0;btd;0|0|0
-135057619;290000;45;2;1;1;1;O;Bilocale;45.49400;9.20660;Via Melchiorre Gioia;Cascina dei Pomi;Milano;0;bcad;0|0|0
+135057619;290000;45;2;1;1;1;O;Bilocale;45.49400;9.20660;Via Melchiorre Gioia;Cascina dei Pomi;Milano;0;bcad;5|0|0
 135059685;149000;49;2;1;T;0;O;Bilocale;45.52650;9.25390;Via Giuseppe Di Vittorio, 33;Sesto San Giovanni;Sesto San Giovanni;0;;0|0|0
 135060613;299000;75;3;1;1;1;O;Trilocale;45.51170;9.29670;Via Achille Grandi;Vimodrone;Vimodrone;0;c;0|0|0
 135060643;401000;96;3;1;S/ 5/ 6;1;B;Trilocale;45.49520;9.21050;Via Cristoforo Gluck;Cascina dei Pomi;Milano;0;bcd;0|0|0
@@ -40568,11 +40568,11 @@
 135073111;349000;129;4;;1;1;R;Quadrilocale;45.47430;9.30882;Strada Anulare;Segrate;Segrate;0;cgd;0|0|0
 135073241;159000;45;2;1;T;0;O;Appartamento;45.51517;9.28642;Via Giacomo Matteotti;Vimodrone;Vimodrone;1;a;0|0|0
 135074241;160000;57;2;1;3;0;B;Bilocale;45.55380;9.26050;Via San Maurizio al Lambro;Sesto San Giovanni;Sesto San Giovanni;0;bcd;0|0|0
-135075577;240000;42;2;1;4;0;O;Bilocale;45.48900;9.22620;Piazza San Materno;Casoretto;Milano;0;bad;0|0|0
+135075577;240000;42;2;1;4;0;O;Bilocale;45.48900;9.22620;Piazza San Materno;Casoretto;Milano;0;bad;5|0|0
 135075629;357000;81;3;1;5;1;N;Trilocale;45.52640;9.22590;Via Eugenio Villoresi;Sesto San Giovanni;Sesto San Giovanni;0;tcd;0|0|0
 135075691;238000;55;2;1;1;0;O;Bilocale;45.49970;9.21180;Viale delle Rimembranze di Greco;Cascina dei Pomi;Milano;0;cd;0|0|0
 135076287;260640;72;2;1;3;1;N;Bilocale;45.53900;9.24230;Via Giuseppe Mazzini;Sesto San Giovanni;Sesto San Giovanni;0;bc;0|0|0
-135076889;215000;38;1;1;2;1;B;Monolocale;45.48850;9.22250;Piazza Francesco Durante;Casoretto;Milano;0;bcai;0|0|0
+135076889;215000;38;1;1;2;1;B;Monolocale;45.48850;9.22250;Piazza Francesco Durante;Casoretto;Milano;0;bcai;5|0|0
 135077191;375000;127;4;2;2;1;B;Quadrilocale;45.49130;9.29417;Via Roma;Segrate;Segrate;0;bc;0|0|0
 135078643;599000;180;3;2;;0;O;Villa a schiera;45.49570;9.28940;Via Volturno;Segrate;Segrate;0;bcd;0|0|0
 135078915;189000;70;2;1;2;1;R;Bilocale;45.49700;9.29951;Via Cassanese;Segrate;Segrate;0;bcd;0|0|0
@@ -40580,7 +40580,7 @@
 135081047;365000;160;4;3;;0;O;Villa unifamiliare;45.45590;9.38810;;Settala;Settala;0;bcj;0|0|0
 135084159;350000;130;4;2;2;1;O;Quadrilocale;45.53110;9.23360;Via Tino Savi;Sesto San Giovanni;Sesto San Giovanni;0;bcd;0|0|0
 135088497;209000;106;3;2;2;0;B;Trilocale;45.36360;9.10786;Via Puccini;Zibido San Giacomo;Zibido San Giacomo;0;bd;0|0|0
-135093111;294000;47;1;1;R;0;N;Monolocale;45.48690;9.22380;Viale Lombardia;Casoretto;Milano;0;ci;0|0|0
+135093111;294000;47;1;1;R;0;N;Monolocale;45.48690;9.22380;Viale Lombardia;Casoretto;Milano;0;ci;5|0|0
 135093471;246600;82;3;1;2;1;N;Trilocale;45.31960;9.20020;Via Roma;Siziano;Siziano;0;td;0|0|0
 135093905;416000;140;4;2;;0;B;Villa a schiera;45.48000;9.27264;Via Gaetano Donizetti;Segrate;Segrate;0;c;0|0|0
 120669688;388000;90;3;2;;1;N;Villa a schiera;45.50280;9.23630;Via Democrito;Cimiano;Milano;0;c;0|0|0
@@ -40723,20 +40723,20 @@
 135051123;275000;65;2;1;R;1;O;Bilocale;45.49730;9.17950;Viale Edoardo Jenner;Dergano;Milano;0;ad;0|0|0
 135058297;690000;125;4;2;4;1;B;Quadrilocale;45.50090;9.19049;Via Cufra;Istria;Milano;0;bd;0|0|0
 135058729;630000;91;2;1;1;1;O;Bilocale;45.49980;9.18780;Via Valassina;Dergano;Milano;0;btd;0|0|0
-135058945;243000;67;3;1;1;0;;Trilocale;45.49530;9.15130;Via Jacopino da Tradate;Certosa;Milano;0;bcad;0|0|0
+135058945;243000;67;3;1;1;0;;Trilocale;45.49530;9.15130;Via Jacopino da Tradate;Certosa;Milano;0;bcad;5|0|0
 135059465;299000;82;3;2;R;0;O;Trilocale;45.49660;9.14450;Via Battista De Rolandi;Certosa;Milano;0;as;0|0|0
-135059553;1680000;200;5+;3;1;1;O;Appartamento;45.47520;9.15070;Via Monte Leone;Monte Rosa - Lotto;Milano;0;bcd;0|0|0
-135060371;315000;80;3;1;1;1;O;Trilocale;45.49650;9.15210;Via Giovanni Ambrogio De Predis;Certosa;Milano;0;bcai;0|0|0
+135059553;1680000;220;5+;3;1;1;O;Appartamento;45.47520;9.15070;Via Monte Leone;Monte Rosa - Lotto;Milano;0;bcd;5|0|0
+135060371;315000;80;3;1;1;1;O;Trilocale;45.49650;9.15210;Via Giovanni Ambrogio De Predis;Certosa;Milano;0;bcai;5|0|0
 135061949;299000;90;3;1;3;1;B;Trilocale;45.50790;9.17857;Via Pellegrino Rossi;Dergano;Milano;0;bcad;0|0|0
-135062141;154000;45;2;1;1;1;O;Bilocale;45.50520;9.13650;Via Varesina;Certosa;Milano;0;cad;0|0|0
+135062141;154000;45;2;1;1;1;O;Bilocale;45.50520;9.13650;Via Varesina;Certosa;Milano;0;cad;5|0|0
 135062489;995000;135;4;2;7;1;O;Quadrilocale;45.46670;9.14967;Piazza de Angeli Ernesto;De Angeli;Milano;0;btc;0|0|0
 135062705;720000;107;3;2;T;1;O;Trilocale;45.47520;9.15070;Via Monte Leone;Monte Rosa - Lotto;Milano;0;cd;0|0|0
-135062917;1990000;220;5;3;2;1;;Appartamento;45.46630;9.15390;Via Seprio;Frua;Milano;0;btcgi;0|0|0
-135063367;229000;85;3;1;3;0;B;Trilocale;45.49650;9.15210;Via Giovanni Ambrogio De Predis;Certosa;Milano;0;bapd;0|0|0
-135063759;775000;123;4;2;7;1;R;Quadrilocale;45.48810;9.15876;Via cenisio;Cenisio;Milano;0;b;4|0|0
-135063917;318000;70;2;1;1;1;O;Bilocale;45.49390;9.15210;Via Masolino da Panicale;Certosa;Milano;0;bcgd;0|0|0
+135062917;1990000;220;5;3;2;1;;Appartamento;45.46630;9.15390;Via Seprio;Frua;Milano;0;btcgi;5|0|0
+135063367;229000;85;3;1;3;0;B;Trilocale;45.49650;9.15210;Via Giovanni Ambrogio De Predis;Certosa;Milano;0;bapd;5|0|0
+135063759;775000;123;4;2;7;1;R;Quadrilocale;45.48810;9.15876;Via cenisio;Cenisio;Milano;0;b;5|0|0
+135063917;318000;70;2;1;1;1;O;Bilocale;45.49390;9.15210;Via Masolino da Panicale;Certosa;Milano;0;bcgd;5|0|0
 135063975;226000;83;3;1;3;0;O;Attico;45.48230;9.09280;Via Novara;Figino;Milano;0;ca;4|0|0
-135064515;240000;50;2;1;2;1;O;Bilocale;45.50340;9.23740;Via Giulio Perticari;Cimiano;Milano;0;bad;0|0|0
+135064515;240000;50;2;1;2;1;O;Bilocale;45.50340;9.23740;Via Giulio Perticari;Cimiano;Milano;0;bad;5|0|0
 135065727;278000;68;3;2;T;1;O;Trilocale;45.46170;9.14920;Viale Ergisto Bezzi;Frua;Milano;0;a;0|0|0
 135065761;156750;50;2;1;S;0;N;Bilocale;45.50490;9.24030;Via Paolo Paruta;Crescenzago;Milano;0;;0|0|0
 135065811;142500;45;2;1;S;0;N;Bilocale;45.50510;9.24040;Via Paolo Paruta;Crescenzago;Milano;0;;0|0|0
@@ -40746,32 +40746,32 @@
 135066217;209000;65;2;1;S;0;N;Bilocale;45.50490;9.24030;Via Paolo Paruta;Crescenzago;Milano;0;;0|0|0
 135066345;114000;45;1;1;S;0;N;Monolocale;45.50490;9.24030;Via Paolo Paruta;Crescenzago;Milano;0;;0|0|0
 135066647;278000;68;3;2;T;1;O;Loft;45.46170;9.14920;Viale Ergisto Bezzi;Frua;Milano;0;a;0|0|0
-135067125;1090000;120;3;2;3;1;O;Trilocale;45.48690;9.20140;Via Giulio Tarra;Centrale;Milano;0;bcad;0|0|0
+135067125;1090000;120;3;2;3;1;O;Trilocale;45.48690;9.20140;Via Giulio Tarra;Centrale;Milano;0;bcad;5|0|0
 135067177;220000;60;2;1;2;0;B;Bilocale;45.50380;9.23870;Via Paolo Paruta;Cimiano;Milano;0;ba;0|0|0
-135069481;330000;62;2;1;2;1;O;Bilocale;45.48640;9.12890;Via Carlo Osma;Gallaratese;Milano;0;bca;0|0|0
+135069481;330000;62;2;1;2;1;O;Bilocale;45.48640;9.12890;Via Carlo Osma;Gallaratese;Milano;0;bca;5|0|0
 135069515;299000;55;2;1;1;1;O;Bilocale;45.50380;9.17900;Via Conte Verde;Dergano;Milano;0;tcagi;0|0|0
 135069863;329000;65;3;1;R;1;O;Trilocale;45.46650;9.14960;Piazza Ernesto De Angeli;De Angeli;Milano;0;ad;0|0|0
-135070003;432000;84;3;2;4;1;O;Trilocale;45.50620;9.24570;Via Rovigo;Crescenzago;Milano;0;tcd;0|0|0
+135070003;432000;84;3;2;4;1;O;Trilocale;45.50620;9.24570;Via Rovigo;Crescenzago;Milano;0;tcd;5|0|0
 135071005;675000;140;5;3;4;1;O;Appartamento;45.50470;9.24500;Via Flumendosa;Crescenzago;Milano;0;bti;0|0|0
 135071111;550000;119;4;2;2;1;O;Quadrilocale;45.50470;9.24500;Via Flumendosa;Crescenzago;Milano;0;ti;0|0|0
 135071137;333000;71;2;1;3;1;O;Bilocale;45.50470;9.24500;Via Flumendosa;Crescenzago;Milano;0;i;0|0|0
-135071185;600000;100;3;1;6;1;N;Trilocale;45.48720;9.16930;Via Nicolò Tartaglia 27;Cenisio;Milano;0;bcd;0|0|0
+135071185;600000;100;3;1;6;1;N;Trilocale;45.48720;9.16930;Via Nicolò Tartaglia 27;Cenisio;Milano;0;bcd;5|0|0
 135071489;385000;60;2;1;2;1;O;Appartamento;45.49878;9.17982;Via Camillo Prampolini;Dergano;Milano;1;ba;0|0|0
-135072347;89000;14;1;1;8;1;B;Monolocale;45.49440;9.14660;Via Dario Niccodemi;Certosa;Milano;0;a;0|0|0
-135072611;430000;70;2;1;4;1;B;Bilocale;45.48730;9.16920;Via Nicolò Tartaglia;Cenisio;Milano;0;bcad;0|0|0
+135072347;89000;14;1;1;8;1;B;Monolocale;45.49440;9.14660;Via Dario Niccodemi;Certosa;Milano;0;a;5|0|0
+135072611;430000;70;2;1;4;1;B;Bilocale;45.48730;9.16920;Via Nicolò Tartaglia;Cenisio;Milano;0;bcad;5|0|0
 135072659;850000;91;3;1;3;1;O;Trilocale;45.46100;9.15050;Via Sardegna;Washington;Milano;0;bc;4|0|0
 135073205;468000;75;3;1;3;1;O;Trilocale;45.49050;9.23010;Via Teodosio;Casoretto;Milano;0;bcd;0|0|0
 135073213;185000;35;2;1;2;1;O;Bilocale;45.49960;9.23645;Via Derna, 15;Cimiano;Milano;0;a;0|0|0
 135073223;468000;75;3;1;3;1;N;Trilocale;45.49050;9.23010;Via Teodosio;Casoretto;Milano;0;bcd;0|0|0
-135074959;700000;122;3;2;S2/ 2;1;O;Trilocale;45.48580;9.12870;Via Carlo Osma;Gallaratese;Milano;0;btcd;0|0|0
+135074959;700000;122;3;2;S2/ 2;1;O;Trilocale;45.48580;9.12870;Via Carlo Osma;Gallaratese;Milano;0;btcpd;5|0|0
 135076961;735000;129;3;2;T;0;N;Trilocale;45.50120;9.18110;Via Legnone, 46;Dergano;Milano;0;bt;0|0|0
 135079103;269000;55;2;1;3;1;O;Bilocale;45.49690;9.23814;Via Giorgio Marazzani, 1, 20132 Milano MI, Italia;Cimiano;Milano;0;bcad;0|0|0
-135079547;279000;90;4;1;R;0;O;Quadrilocale;45.49620;9.13150;Via Civenna;Certosa;Milano;0;cd;0|0|0
+135079547;279000;90;4;1;R;0;O;Quadrilocale;45.49620;9.13150;Via Civenna;Certosa;Milano;0;cd;5|0|0
 135080747;829000;100;3;1;4;1;O;Trilocale;45.47900;9.16040;Viale Severino Boezio;Sempione;Milano;0;bc;4|0|0
 135080979;249000;57;2;1;T;0;O;Bilocale;45.49010;9.20350;Via Niccolò Copernico;Centrale;Milano;0;c;0|0|0
-135088081;175000;42;2;1;5;1;B;Bilocale;45.49880;9.17353;Via Angelo Masina, 1;Dergano;Milano;0;bcp;0|0|0
-135092997;330000;107;4;1;S/ 8;1;B;Quadrilocale;45.49560;9.11160;Via Ugo Ojetti;Gallaratese;Milano;0;bcd;0|0|0
-135093211;498000;114;4;2;2;1;B;Quadrilocale;45.49920;9.24010;Via Palmanova;Cimiano;Milano;0;bcd;0|0|0
+135088081;175000;42;2;1;5;1;B;Bilocale;45.49880;9.17353;Via Angelo Masina, 1;Dergano;Milano;0;bcp;5|0|0
+135092997;330000;107;4;1;S/ 8;1;B;Quadrilocale;45.49560;9.11160;Via Ugo Ojetti;Gallaratese;Milano;0;bcd;5|0|0
+135093211;498000;114;4;2;2;1;B;Quadrilocale;45.49920;9.24010;Via Palmanova;Cimiano;Milano;0;bcd;5|0|0
 135093695;330000;68;3;1;5;0;;Trilocale;45.50870;9.25186;Via Palmanova , 211/A;Crescenzago;Milano;0;;0|0|0
 127030825;255000;52;2;1;2;1;R;Bilocale;45.46610;9.13660;Viale Aretusa;Piazzale Siena;Milano;0;bd;5|0|0
 130592766;249000;45;2;1;T;1;O;Bilocale;45.48190;9.14570;Via Sebastiano Veniero;Monte Rosa - Lotto;Milano;0;ai;0|0|0
@@ -40914,52 +40914,52 @@
 135050959;535000;68;2;1;1;1;N;Bilocale;45.49830;9.20430;Via Tarvisio;Maggiolina;Milano;0;td;0|0|0
 135051033;539000;96;4;2;T;1;O;Quadrilocale;45.49010;9.21636;Via Giulio E Corrado Venini;Pasteur;Milano;0;bc;0|0|0
 135051119;395000;53;2;1;2;1;N;Bilocale;45.49830;9.20430;Via Tarvisio;Maggiolina;Milano;0;b;0|0|0
-135056927;279000;80;3;2;1;1;N;Trilocale;45.49580;9.22930;Via Padova;Turro;Milano;0;bcjpi;4|0|0
+135056927;279000;80;3;2;1;1;N;Trilocale;45.49580;9.22930;Via Padova;Turro;Milano;0;bcjpi;5|0|0
 135057773;179000;75;2;1;1;0;O;Bilocale;45.50190;9.12430;Via Giovanni Battista Giorgini;Musocco;Milano;0;bcd;0|0|0
-135058371;238000;45;2;1;1;0;O;Bilocale;45.49460;9.22760;Via Bassano del Grappa;Parco Trotter;Milano;0;bad;0|0|0
+135058371;238000;45;2;1;1;0;O;Bilocale;45.49460;9.22760;Via Bassano del Grappa;Parco Trotter;Milano;0;bad;5|0|0
 135058431;365000;97;3;1;2;1;B;Trilocale;45.45420;9.12073;Via del Cardellino;Inganni;Milano;0;bc;0|0|0
-135059047;485000;70;2;1;3;1;R;Bilocale;45.48330;9.17010;Via Giulio Cesare Procaccini;Sempione;Milano;0;bc;4|0|0
+135059047;485000;70;2;1;3;1;R;Bilocale;45.48330;9.17010;Via Giulio Cesare Procaccini;Sempione;Milano;0;bc;5|0|0
 135059113;365000;97;3;1;2;1;B;Trilocale;45.45430;9.12073;Via Dell'Usignolo;Inganni;Milano;0;bc;0|0|0
 135060891;260000;52;2;1;2;1;O;Bilocale;45.50360;9.20960;Via Giuseppe Bottelli;Greco - Segnano;Milano;0;btci;0|0|0
 135061623;350000;48;2;1;4;1;O;Bilocale;45.49170;9.21320;Via Guido Cavalcanti;Pasteur;Milano;0;a;0|0|0
-135062009;185000;45;2;1;;1;O;Bilocale;45.49020;9.21389;Via Natale Battaglia;Pasteur;Milano;0;a;0|0|0
+135062009;185000;45;2;1;;1;O;Bilocale;45.49020;9.21389;Via Natale Battaglia;Pasteur;Milano;0;a;5|0|0
 135062353;220000;55;3;2;T;0;O;Trilocale;45.51410;9.19106;Via Graziano, 39, 20162 Milano MI, Italia;Niguarda;Milano;0;a;0|0|0
 135063131;247500;45;2;1;S;0;O;Bilocale;45.49590;9.22330;Via Felicita Morandi;Rovereto;Milano;0;c;4|0|0
-135063481;800000;190;4;2;T;1;B;Quadrilocale;45.48910;9.21770;Viale Monza;Pasteur;Milano;0;btcai;0|0|0
+135063481;800000;190;4;2;T;1;B;Quadrilocale;45.48910;9.21770;Viale Monza;Pasteur;Milano;0;btcai;5|0|0
 135063923;495000;90;;;S;0;O;Appartamento;45.49590;9.22330;Via Felicita Morandi;Rovereto;Milano;0;ci;4|0|0
-135064317;390000;51;2;1;1;1;O;Bilocale;45.47540;9.14500;Via Jacopo della Quercia;Monte Rosa - Lotto;Milano;0;bca;0|0|0
+135064317;390000;51;2;1;1;1;O;Bilocale;45.47540;9.14500;Via Jacopo della Quercia;Monte Rosa - Lotto;Milano;0;bca;5|0|0
 135065897;400000;60;2;1;4;1;N;Bilocale;45.48590;9.25193;;Lambrate;Milano;0;t;0|0|0
-135066231;267000;72;3;1;2;0;O;Trilocale;45.49450;9.22800;Via Padova;Parco Trotter;Milano;0;bcad;4|0|0
-135066625;395000;60;2;1;2;1;O;Bilocale;45.48270;9.14610;Via Meloria;Monte Rosa - Lotto;Milano;0;bcad;0|0|0
+135066231;267000;72;3;1;2;0;O;Trilocale;45.49450;9.22800;Via Padova;Parco Trotter;Milano;0;bcad;5|0|0
+135066625;395000;60;2;1;2;1;O;Bilocale;45.48270;9.14610;Via Meloria;Monte Rosa - Lotto;Milano;0;bcad;5|0|0
 135067675;398000;53;2;1;1;1;R;Bilocale;45.48560;9.19150;Via Gaetano de Castillia, 20;Isola;Milano;0;i;0|0|0
 135067677;570000;72;3;2;1;1;O;Trilocale;45.48140;9.16660;Via Giulio Cesare Procaccini, 66;Sempione;Milano;0;b;4|0|0
-135067681;570000;74;3;2;1;1;O;Trilocale;45.48140;9.16660;Via Giulio Cesare Procaccini, 66;Sempione;Milano;0;td;4|0|0
-135068001;810000;125;3;2;1;1;R;Trilocale;45.48340;9.18750;Corso Como;Garibaldi - Corso Como;Milano;0;d;0|0|0
-135068263;185000;42;2;1;2;0;O;Bilocale;45.47250;9.24904;Via Riccardo Pitteri;Lambrate;Milano;0;ba;0|0|0
+135067681;570000;74;3;2;1;1;O;Trilocale;45.48140;9.16660;Via Giulio Cesare Procaccini, 66;Sempione;Milano;0;td;5|0|0
+135068001;810000;125;3;2;1;1;R;Trilocale;45.48340;9.18750;Corso Como;Garibaldi - Corso Como;Milano;0;d;5|0|0
+135068263;185000;42;2;1;2;0;O;Bilocale;45.47250;9.24904;Via Riccardo Pitteri;Lambrate;Milano;0;ba;5|0|0
 135069809;300000;55;2;1;2;1;O;Bilocale;45.49090;9.21570;Via Giulio e Corrado Venini;Pasteur;Milano;0;bcapi;0|0|0
-135070529;950000;100;5;2;4;1;O;Appartamento;45.47020;9.16410;Via Mario Pagano;Pagano;Milano;0;bcad;0|0|0
+135070529;950000;100;5;2;4;1;O;Appartamento;45.47020;9.16410;Via Mario Pagano;Pagano;Milano;0;bcad;5|0|0
 135071479;465000;112;3;1;3;1;R;Trilocale;45.48950;9.15230;Viale Certosa;Portello - Parco Vittoria;Milano;0;bd;5|0|0
 135073537;519000;84;3;2;T;1;O;Loft;45.47380;9.14820;Via Giuseppe Pellizza da Volpedo;Monte Rosa - Lotto;Milano;0;i;0|0|0
-135074047;420000;90;3;1;1;1;B;Trilocale;45.46280;9.13920;Via Sofonisba Anguissola, 23, 20146 Milano MI, Italia;Gambara;Milano;0;bcd;0|0|0
-135074057;185000;45;2;1;S;1;O;Bilocale;45.49010;9.21370;Via Natale Battaglia;Pasteur;Milano;0;a;0|0|0
+135074047;420000;90;3;1;1;1;B;Trilocale;45.46280;9.13920;Via Sofonisba Anguissola, 23, 20146 Milano MI, Italia;Gambara;Milano;0;bcd;5|0|0
+135074057;185000;45;2;1;S;1;O;Bilocale;45.49010;9.21370;Via Natale Battaglia;Pasteur;Milano;0;a;5|0|0
 135074257;265000;40;1;1;T;1;O;Loft;45.47380;9.14820;Via Giuseppe Pellizza da Volpedo;Monte Rosa - Lotto;Milano;0;i;0|0|0
 135074795;335000;97;3;1;2;1;B;Trilocale;45.45430;9.12073;Via dell'Usignolo;Inganni;Milano;0;bc;0|0|0
 135074929;238000;55;2;1;1;0;O;Bilocale;45.50210;9.21050;Via Emilio De Marchi;Greco - Segnano;Milano;0;cd;0|0|0
 135075265;345000;60;2;1;1;0;O;Bilocale;45.48170;9.17720;Via Giovanni Battista Niccolini;Paolo Sarpi;Milano;0;d;0|0|0
-135075641;650000;170;5;2;R;1;B;Appartamento;45.46510;9.14050;Via Jacopo Palma;Gambara;Milano;0;capd;0|0|0
+135075641;650000;170;5;2;R;1;B;Appartamento;45.46510;9.14050;Via Jacopo Palma;Gambara;Milano;0;cad;5|0|0
 135076039;150000;60;3;1;1;0;B;Trilocale;45.47090;9.26040;Via Arcangelo Corelli;Ortica;Milano;0;bc;0|0|0
-135076295;355000;40;1;1;3;0;O;Monolocale;45.48310;9.18310;Via Pietro Maroncelli;Garibaldi - Corso Como;Milano;0;btad;0|0|0
-135076341;245000;41;2;1;4;1;O;Bilocale;45.49170;9.22420;Via Padova;Parco Trotter;Milano;0;bad;0|0|0
+135076295;355000;40;1;1;3;0;O;Monolocale;45.48310;9.18310;Via Pietro Maroncelli;Garibaldi - Corso Como;Milano;0;btad;5|0|0
+135076341;245000;41;2;1;4;1;O;Bilocale;45.49170;9.22420;Via Padova;Parco Trotter;Milano;0;bad;5|0|0
 135076515;215000;38;1;1;2;1;B;Monolocale;45.48990;9.21900;Via Louis Pasteur;Pasteur;Milano;0;bcai;0|0|0
 135076771;355000;62;2;1;7;1;B;Bilocale;45.48140;9.14680;Viale Paolo Onorato Vigliani;Monte Rosa - Lotto;Milano;0;bc;0|0|0
-135077437;169000;40;2;1;1;0;O;Bilocale;45.51770;9.19160;Via Luigi Ornato;Niguarda;Milano;0;bad;0|0|0
+135077437;169000;40;2;1;1;0;O;Bilocale;45.51770;9.19160;Via Luigi Ornato;Niguarda;Milano;0;bad;5|0|0
 135077603;440000;100;3;2;3;1;B;Trilocale;45.51540;9.19440;Via Monte Rotondo;Niguarda;Milano;0;bc;0|0|0
 135078907;359000;95;4;1;T;0;O;Quadrilocale;45.49430;9.22680;Via Angelo Mosso;Parco Trotter;Milano;0;cad;0|0|0
 135080171;648000;195;3;2;9;1;O;Trilocale;45.47490;9.14940;Via Monte Rosa;Monte Rosa - Lotto;Milano;0;btcad;0|0|0
-135080749;350000;56;2;1;3;0;;Bilocale;45.48370;9.23924;Via Carlo Bertolazzi 6;Lambrate;Milano;0;t;0|0|0
+135080749;350000;56;2;1;3;1;;Bilocale;45.48370;9.23920;Via Carlo Bertolazzi 6;Lambrate;Milano;0;t;5|0|0
 135080969;420000;75;3;2;R;1;O;Trilocale;45.49900;9.19820;Via Arbe;Maggiolina;Milano;0;ca;0|0|0
-135081013;895000;71;2;2;7;1;O;Bilocale;45.48220;9.18470;Via Nino Bonnet;Garibaldi - Corso Como;Milano;0;ba;0|0|0
-135094153;490000;86;3;2;S/ 6;1;O;Trilocale;45.49830;9.19450;Via Budua;Istria;Milano;0;bcd;0|0|0
+135081013;895000;75;2;2;7;1;O;Bilocale;45.48220;9.18470;Via Nino Bonnet;Garibaldi - Corso Como;Milano;0;bap;5|0|0
+135094153;490000;86;3;2;S/ 6;1;O;Trilocale;45.49830;9.19450;Via Budua;Istria;Milano;0;bcd;5|0|0
 112347031;1111000;172;4;2;S2/ 4;1;N;Quadrilocale;45.47450;9.13140;Via Guglielmo Ciardi;San Siro;Milano;0;tca;0|0|0
 112493061;511000;71;2;1;S2/ 6;1;N;Bilocale;45.47450;9.13140;Via Guglielmo Ciardi;San Siro;Milano;0;tca;0|0|0
 124179605;477000;74;2;1;S2/ 3;1;N;Bilocale;45.47450;9.13140;Via Guglielmo Ciardi;San Siro;Milano;0;ca;0|0|0
@@ -41046,7 +41046,7 @@
 135057549;698000;115;3;2;7;1;O;Appartamento;45.46785;9.13370;Via Rembrandt;San Siro;Milano;1;t;1|0|0
 135058241;278397;62;2;1;2;1;O;Bilocale;45.50870;9.24260;Via Antonio Meucci;Ponte Nuovo;Milano;0;i;1|0|0
 135058661;387497;82;3;1;2;1;O;Trilocale;45.50870;9.24260;Via Antonio Meucci;Ponte Nuovo;Milano;0;d;1|0|0
-135058807;279000;113;2;2;S/ T/ 6;1;B;Bilocale;45.51360;9.24940;Via Trasimeno;Quartiere Adriano;Milano;0;btca;0|0|0
+135058807;279000;113;2;2;S/ T/ 6;1;B;Bilocale;45.51360;9.24940;Via Trasimeno;Quartiere Adriano;Milano;0;btca;1|0|0
 135060507;340000;65;2;1;1;0;N;Bilocale;45.51130;9.22470;Viale Monza;Precotto;Milano;0;;1|0|0
 135061961;209000;70;2;1;4;1;O;Bilocale;45.51330;9.14411;Via Arturo Graf;Vialba;Milano;0;bcad;0|0|0
 135062405;392000;73;2;1;3;0;B;Attico;45.46360;9.13500;Via Giuseppe Padulli;Piazzale Siena;Milano;0;ba;1|0|0
@@ -41074,98 +41074,98 @@
 135075767;395172;89;2;1;2;1;O;Bilocale;45.50870;9.24260;Via Antonio Meucci;Ponte Nuovo;Milano;0;bi;1|0|0
 135075981;323096;72;2;1;2;1;O;Bilocale;45.50870;9.24260;Via Antonio Meucci;Ponte Nuovo;Milano;0;bi;1|0|0
 135076899;330000;150;5;2;1;1;B;Appartamento;45.47230;9.11184;via Carlo Marx  18;Quarto Cagnino;Milano;0;bjd;0|0|0
-135077347;297000;50;2;1;5;1;N;Bilocale;45.45430;9.13110;Via delle Gardenie;Primaticcio;Milano;0;ba;0|0|0
-135077695;209000;60;2;1;3;1;B;Bilocale;45.47310;9.13160;Via Matteo Civitali;San Siro;Milano;0;bci;0|0|0
+135077347;297000;50;2;1;5;1;N;Bilocale;45.45430;9.13110;Via delle Gardenie;Primaticcio;Milano;0;ba;1|0|0
+135077695;209000;60;2;1;3;1;B;Bilocale;45.47310;9.13160;Via Matteo Civitali;San Siro;Milano;0;bci;1|0|0
 135078039;640000;130;4;2;R;1;O;Quadrilocale;45.51340;9.22780;Via Don Roberto Bigiogera 11;Precotto;Milano;0;tcd;1|0|0
-135078147;287000;50;2;1;5;1;N;Bilocale;45.45430;9.13110;Via delle Gardenie;Primaticcio;Milano;0;bai;0|0|0
+135078147;287000;50;2;1;5;1;N;Bilocale;45.45430;9.13110;Via delle Gardenie;Primaticcio;Milano;0;bai;1|0|0
 135079453;255000;110;3;1;3;1;B;Trilocale;45.45310;9.08250;Via delle Betulle;Quartiere Olmi;Milano;0;bd;0|0|0
 135080225;349000;55;2;1;S/ 3;1;N;Bilocale;45.51250;9.22160;Via Bernardo Rucellai;Precotto;Milano;0;btad;1|0|0
 135092831;445000;97;3;2;T/ 3;1;O;Trilocale;45.47130;9.10760;Via Pompeo Marchesi;Quarto Cagnino;Milano;0;bcad;0|0|0
 135092973;690000;162;4;2;3 - 4;1;O;Quadrilocale;45.47700;9.24320;Via Leonardo Bistolfi;Rubattino;Milano;0;btd;0|0|0
-135093099;380000;86;4;1;1;0;B;Quadrilocale;45.48130;9.24250;Via Pietro Andrea Saccardo;Lambrate;Milano;0;d;0|0|0
+135093099;380000;86;4;1;1;0;B;Quadrilocale;45.48130;9.24250;Via Pietro Andrea Saccardo;Lambrate;Milano;0;d;1|0|0
 135094721;310000;80;3;1;7;1;R;Trilocale;45.46760;9.13570;Via Rembrandt;San Siro;Milano;0;btd;1|0|0
 135095367;450000;93;3;2;5;1;B;Trilocale;45.47000;9.13380;Via Mario Morgantini;San Siro;Milano;0;tcai;0|0|0
-135096025;37000;15;1;1;S;0;N;Appartamento;45.49549;9.22177;Via Felicita Morandi;Rovereto;Milano;1;;0|0|0
-135096453;330000;85;3;1;3;1;R;Trilocale;45.45700;9.12750;Via dei Ciclamini 11;Primaticcio;Milano;0;bcd;0|0|0
+135096025;37000;15;1;1;S;0;N;Appartamento;45.49549;9.22177;Via Felicita Morandi;Rovereto;Milano;1;;1|0|0
+135096453;330000;85;3;1;3;1;R;Trilocale;45.45700;9.12750;Via dei Ciclamini 11;Primaticcio;Milano;0;bcd;1|0|0
 135096885;279000;47;2;1;2;1;O;Bilocale;45.45740;9.12200;Via zurigo;Inganni;Milano;0;bca;0|0|0
-135097043;660000;103;3;2;2;1;O;Trilocale;45.48350;9.13640;Via Levanto;QT8;Milano;0;btad;0|0|0
-135097129;360000;100;3;2;4;1;O;Trilocale;45.51060;9.14417;Via Carlo Perini;Quarto Oggiaro;Milano;0;tca;0|0|0
+135097043;660000;103;3;2;2;1;O;Trilocale;45.48350;9.13640;Via Levanto;QT8;Milano;0;btad;1|0|0
+135097129;360000;100;3;2;4;1;O;Trilocale;45.51060;9.14417;Via Carlo Perini;Quarto Oggiaro;Milano;0;tca;1|0|0
 135097627;1900000;440;5;3;3;1;O;Appartamento;45.44730;9.15431;Lodovico Il Moro;Barona;Milano;0;bt;1|0|0
 135098653;303298;62;2;1;4;1;N;Bilocale;45.50870;9.24260;Via Antonio Meucci;Ponte Nuovo;Milano;0;i;1|0|0
 135099291;302063;62;2;1;4;1;O;Bilocale;45.50870;9.24260;Via Antonio Meucci;Ponte Nuovo;Milano;0;i;1|0|0
 135099807;255000;50;2;1;4;1;O;Bilocale;45.48140;9.24490;Via Riccardo Pitteri;Rubattino;Milano;0;ad;0|0|0
-135099843;235000;73;2;1;1;0;O;Bilocale;45.47150;9.26660;Via SALESINA 3;Quartiere Forlanini;Milano;0;ad;0|0|0
-135099877;269000;50;2;1;2;0;O;Bilocale;45.49270;9.22110;Via Marco Aurelio;Parco Trotter;Milano;0;bcad;0|0|0
+135099843;235000;73;2;1;1;0;O;Bilocale;45.47150;9.26660;Via SALESINA 3;Quartiere Forlanini;Milano;0;ad;1|0|0
+135099877;269000;50;2;1;2;0;O;Bilocale;45.49270;9.22110;Via Marco Aurelio;Parco Trotter;Milano;0;bcad;1|0|0
 135101079;648000;195;3;2;9;1;O;Trilocale;45.49000;9.14870;Via Marcantonio Colonna;Certosa;Milano;0;btcad;1|0|0
 135101501;290000;60;2;1;6;1;B;Bilocale;45.49000;9.14930;Via Alessandro Arnaboldi;Certosa;Milano;0;ba;1|0|0
-135102173;335000;63;2;1;2;1;B;Bilocale;45.49470;9.21959;Viale Monza, 70;Rovereto;Milano;0;b;0|0|0
+135102173;335000;63;2;1;2;1;B;Bilocale;45.49470;9.21959;Viale Monza, 70;Rovereto;Milano;0;b;1|0|0
 135102393;340000;72;3;2;2;0;N;Trilocale;45.50840;9.23359;via TREVIGLIO 28;Ponte Nuovo;Milano;0;ad;1|0|0
 135102455;3135000;365;5;3+;4;1;N;Appartamento;45.44900;9.15500;Via San Cristoforo;Piazza Napoli;Milano;0;btd;1|0|0
 135102499;175000;60;2;1;S;0;O;Bilocale;45.48940;9.15310;Viale Certosa;Ghisolfa - Mac Mahon;Milano;0;;1|0|0
 135103369;670000;100;3;2;S/ 1;1;O;Trilocale;45.48550;9.15290;Viale Teodorico;Sempione;Milano;0;bca;1|0|0
 135105925;848000;145;3;2;6;1;O;Attico;45.45500;9.15270;Piazza Simone Bolivar;Piazza Napoli;Milano;0;btca;1|0|0
-135106125;250000;55;2;1;R;0;O;Bilocale;45.47680;9.24150;Via San Faustino;Rubattino;Milano;0;bcai;0|0|0
-135106139;119000;30;1;1;T;0;O;Monolocale;45.47590;9.08880;Piazza Giosia Monti;Quinto Romano;Milano;0;;0|0|0
-135106145;420000;55;2;1;T;1;O;Bilocale;45.46750;9.14360;Via Pietro Rubens, 20;San Siro;Milano;0;cjpi;0|0|0
+135106125;250000;55;2;1;R;0;O;Bilocale;45.47680;9.24150;Via San Faustino;Rubattino;Milano;0;bcai;1|0|0
+135106139;119000;30;1;1;T;0;O;Monolocale;45.47590;9.08880;Piazza Giosia Monti;Quinto Romano;Milano;0;;1|0|0
+135106145;420000;55;2;1;T;1;O;Bilocale;45.46750;9.14360;Via Pietro Rubens, 20;San Siro;Milano;0;cjpi;1|0|0
 135106781;860000;165;4;2;5;1;O;Quadrilocale;45.45100;9.15090;Via Leone Tolstoj;Giambellino;Milano;0;bd;1|0|0
 135107021;860000;165;4;2;5;1;O;Quadrilocale;45.45070;9.15150;Via Leone Tolstoj;Piazza Napoli;Milano;0;bd;1|0|0
-135107145;187000;55;3;1;4;0;O;Appartamento;45.46032;9.11066;Via delle Forze Armate;Bisceglie;Milano;1;ba;0|0|0
+135107145;187000;55;3;1;4;0;O;Appartamento;45.46032;9.11066;Via delle Forze Armate;Bisceglie;Milano;1;ba;1|0|0
 135107315;860000;165;4;2;5;1;O;Quadrilocale;45.45270;9.15550;Piazza Napoli;Solari;Milano;0;b;1|0|0
 135107519;690000;90;3;3;T;0;O;Trilocale;45.44910;9.15190;Via Leone Tolstoj;Giambellino;Milano;0;cjd;1|0|0
 135107899;690000;90;3;3;T;0;O;Trilocale;45.44920;9.15220;Piazza Enrico Berlinguer;Piazza Napoli;Milano;0;cjd;1|0|0
 135108041;218000;76;1;1;6;1;B;Monolocale;45.50840;9.23636;Via ponte nuovo;Ponte Nuovo;Milano;0;b;1|0|0
-135108277;225000;65;3;1;1;0;O;Trilocale;45.47590;9.08880;Piazza Giosia Monti;Quinto Romano;Milano;0;bi;0|0|0
-135108625;210000;60;3;1;1;0;O;Trilocale;45.47590;9.08880;Piazza Giosia Monti;Quinto Romano;Milano;0;;0|0|0
+135108277;225000;65;3;1;1;0;O;Trilocale;45.47590;9.08880;Piazza Giosia Monti;Quinto Romano;Milano;0;bi;1|0|0
+135108625;210000;60;3;1;1;0;O;Trilocale;45.47590;9.08880;Piazza Giosia Monti;Quinto Romano;Milano;0;;1|0|0
 135108869;269000;64;2;1;2;0;O;Bilocale;45.49380;9.21922;Viale Monza;Rovereto;Milano;0;ci;0|0|0
 135108963;325000;88;3;1;1;1;R;Trilocale;45.50990;9.19990;Viale Giovanni Suzzani;Prato Centenaro;Milano;0;bcpd;1|0|0
 135109239;630000;130;4;2;7;1;R;Quadrilocale;45.45480;9.15250;Piazza Simone Bolivar;Piazza Napoli;Milano;0;bcp;1|0|0
 135109523;149000;35;1;1;1;1;B;Monolocale;45.50960;9.23009;Via Val Gardena;Precotto;Milano;0;c;1|0|0
-135110975;825000;160;5;2;8;1;B;Attico;45.46860;9.14540;Viale Daniele Ranzoni;San Siro;Milano;0;btcd;0|0|0
+135110975;825000;160;5;2;8;1;B;Attico;45.46860;9.14540;Viale Daniele Ranzoni;San Siro;Milano;0;btcd;1|0|0
 135113387;695000;135;4;2;6;1;O;Quadrilocale;45.46040;9.10870;Via delle Forze Armate;San Carlo;Milano;0;btc;0|0|0
 135113401;240000;45;2;1;S;1;O;Bilocale;45.48470;9.14560;Viale Lodovico Scarampo;Monte Rosa - Lotto;Milano;0;;1|0|0
 135124061;370000;120;4;2;R;1;O;Quadrilocale;45.45810;9.12430;Via Berna;Primaticcio;Milano;0;bcd;0|0|0
 135124189;220000;45;1;1;5;1;B;Monolocale;45.46340;9.13680;Viale Pisa;Piazzale Siena;Milano;0;b;1|0|0
 135124353;345000;67;2;1;3;1;B;Bilocale;45.46670;9.13408;Via Privata Piero Martinetti;Piazzale Siena;Milano;0;bd;1|0|0
-135124615;1300000;200;4;3;7;1;B;Quadrilocale;45.47230;9.12240;Via Passo di Brizio;San Siro;Milano;0;btcd;0|0|0
+135124615;1300000;200;4;3;7;1;B;Quadrilocale;45.47230;9.12240;Via Passo di Brizio;San Siro;Milano;0;btcd;1|0|0
 135124669;581000;95;3;2;3;1;N;Trilocale;45.44820;9.15840;Viale Giulio Richard;Navigli - Darsena;Milano;0;tc;1|0|0
 135125909;235000;65;2;1;5;1;B;Bilocale;45.50870;9.23710;Via Federico Bellazzi;Ponte Nuovo;Milano;0;bca;1|0|0
 135127187;335000;85;3;1;6;1;R;Trilocale;45.51020;9.20100;Via Guglielmo Koerner;Prato Centenaro;Milano;0;bcd;1|0|0
 135127293;409000;66;2;1;8;1;B;Bilocale;45.45240;9.15420;Piazza Napoli;Piazza Napoli;Milano;0;t;1|0|0
-135127881;355000;103;3;1;3;1;O;Trilocale;45.47000;9.13380;Via Mario Morgantini;San Siro;Milano;0;btc;0|0|0
+135127881;355000;103;3;1;3;1;O;Trilocale;45.47000;9.13380;Via Mario Morgantini;San Siro;Milano;0;btc;1|0|0
 135128335;570000;127;3;2;2;0;B;Trilocale;45.45330;9.15151;Via Vespri Siciliani;Piazza Napoli;Milano;0;bca;1|0|0
-135128573;149000;34;1;1;R;1;B;Monolocale;45.48700;9.24230;Via Crescenzago;Quartiere Feltre;Milano;0;cai;0|0|0
+135128573;149000;34;1;1;R;1;B;Monolocale;45.48700;9.24230;Via Crescenzago;Quartiere Feltre;Milano;0;cai;1|0|0
 135128821;239000;46;2;1;R;1;O;Bilocale;45.46520;9.13210;Via Tommaso Gulli;Piazzale Siena;Milano;0;ci;1|0|0
 135128857;270000;92;3;1;1;0;O;Trilocale;45.51120;9.19810;Via Demonte;Prato Centenaro;Milano;0;bci;1|0|0
-135129695;189000;53;2;1;3;1;B;Appartamento;45.46942;9.13858;Via Daniele Ricciarelli;San Siro;Milano;1;b;0|0|0
+135129695;189000;53;2;1;3;1;B;Appartamento;45.46942;9.13858;Via Daniele Ricciarelli;San Siro;Milano;1;b;1|0|0
 135129985;450000;85;3;1;3;1;O;Trilocale;45.48920;9.15269;Viale Certosa 21;Portello - Parco Vittoria;Milano;0;bc;1|0|0
-135130075;330000;79;3;1;3;1;B;Trilocale;45.46000;9.24370;Via Ermanno Barigozzi;Quartiere Forlanini;Milano;0;bcad;0|0|0
+135130075;330000;79;3;1;3;1;B;Trilocale;45.46000;9.24370;Via Ermanno Barigozzi;Quartiere Forlanini;Milano;0;bcad;1|0|0
 135130327;335000;85;3;1;5;1;R;Trilocale;45.48490;9.15159;Via teodorico 26;Portello - Parco Vittoria;Milano;0;bci;1|0|0
 135130483;499000;75;2;1;1;1;B;Bilocale;45.48620;9.15096;Via TRAIANO 33;Portello - Parco Vittoria;Milano;0;tcg;1|0|0
-135130641;220000;50;2;1;3;1;O;Bilocale;45.51490;9.25100;Via Privata Trasimeno, 22, 20128 Milano MI, Italia;Quartiere Adriano;Milano;0;bca;0|0|0
+135130641;220000;50;2;1;3;1;O;Bilocale;45.51490;9.25100;Via Privata Trasimeno, 22, 20128 Milano MI, Italia;Quartiere Adriano;Milano;0;bca;1|0|0
 135131273;650000;280;5;3;;0;B;Villa unifamiliare;45.48240;9.09170;Via Novara;Quinto Romano;Milano;0;btcgjd;0|0|0
-135131641;2480000;440;5+;3;;0;O;Villa unifamiliare;45.48430;9.13090;Via Diomede;San Siro;Milano;0;btcajd;0|0|0
+135131641;2480000;440;5+;3;;0;O;Villa unifamiliare;45.48430;9.13090;Via Diomede;San Siro;Milano;0;btcajd;1|0|0
 135132585;269000;53;2;1;2;1;N;Bilocale;45.47580;9.11759;via Monte Baldo 21;San Siro;Milano;0;ci;0|0|0
 135132587;319000;60;2;1;2;1;N;Bilocale;45.47580;9.11759;via Monte Baldo 21;San Siro;Milano;0;bci;0|0|0
 135132855;258000;75;2;1;4;0;O;Bilocale;45.49320;9.22090;Via Pietro Crespi;Rovereto;Milano;0;;0|0|0
-135133467;155000;62;1;1;S;0;O;Monolocale;45.50840;9.13140;Via Giorgio Stephenson;Quarto Oggiaro;Milano;0;;0|0|0
+135133467;155000;62;1;1;S;0;O;Monolocale;45.50840;9.13140;Via Giorgio Stephenson;Quarto Oggiaro;Milano;0;;1|0|0
 135133515;385000;95;3;2;6;1;B;Trilocale;45.47920;9.25030;Via Caduti in Missione di Pace;Rubattino;Milano;0;btcai;0|0|0
-135134137;199000;57;2;1;R;0;R;Bilocale;45.48530;9.13330;Via Giuseppe Terragni;QT8;Milano;0;bc;0|0|0
-135135029;285000;62;2;1;S;0;O;Bilocale;45.47080;9.14420;Piazzale Brescia;San Siro;Milano;0;j;0|0|0
-135135221;249000;70;2;1;2;1;B;Bilocale;45.50830;9.13980;Via Don Francesco Beniamino Della Torre;Quarto Oggiaro;Milano;0;tca;0|0|0
-135135447;315000;62;2;1;S;0;O;Bilocale;45.47080;9.14420;Piazzale Brescia;San Siro;Milano;0;j;0|0|0
+135134137;199000;57;2;1;R;0;R;Bilocale;45.48530;9.13330;Via Giuseppe Terragni;QT8;Milano;0;bc;1|0|0
+135135029;285000;62;2;1;S;0;O;Bilocale;45.47080;9.14420;Piazzale Brescia;San Siro;Milano;0;j;1|0|0
+135135221;249000;70;2;1;2;1;B;Bilocale;45.50830;9.13980;Via Don Francesco Beniamino Della Torre;Quarto Oggiaro;Milano;0;tca;1|0|0
+135135447;315000;62;2;1;S;0;O;Bilocale;45.47080;9.14420;Piazzale Brescia;San Siro;Milano;0;j;1|0|0
 135135601;559000;92;3;2;2;1;O;Trilocale;45.49310;9.21519;Via Luigi Varanini, 24;Pasteur;Milano;0;bc;0|0|0
 135135631;535000;70;2;1;1;0;O;Bilocale;45.45500;9.15400;Via Sirte;Solari;Milano;0;bcad;1|0|0
-135136527;149000;36;2;1;R;1;B;Bilocale;45.46160;9.10862;Via Cascina Barocco, 10;San Carlo;Milano;0;c;0|0|0
+135136527;149000;36;2;1;R;1;B;Bilocale;45.46160;9.10862;Via Cascina Barocco, 10;San Carlo;Milano;0;c;1|0|0
 135137575;295000;66;2;1;6;1;R;Bilocale;45.45430;9.13312;VIA PRIMATICCIO , 96;Bande Nere;Milano;0;ba;0|0|0
-135137737;550000;100;3;2;T;0;O;Loft;45.49360;9.22030;Via Termopili 38;Rovereto;Milano;0;asi;0|0|0
+135137737;550000;100;3;2;T;0;O;Loft;45.49360;9.22030;Via Termopili 38;Rovereto;Milano;0;asi;1|0|0
 135138043;339000;85;3;2;4;1;O;Trilocale;45.49820;9.22003;Viale Monza;Rovereto;Milano;0;cad;0|0|0
 135138155;175000;35;1;1;1;0;O;Monolocale;45.46760;9.13570;Via Rembrandt;San Siro;Milano;0;bai;1|0|0
 135138191;290000;70;3;1;6;1;B;Trilocale;45.46810;9.13420;Via Alfonso Capecelatro;San Siro;Milano;0;btc;1|0|0
 135138397;299000;80;3;1;2;0;B;Trilocale;45.50970;9.24622;Via Meucci;Ponte Nuovo;Milano;0;bad;1|0|0
 135138913;300000;140;3;1;T;0;B;Trilocale;45.48240;9.09170;Via Novara;Quinto Romano;Milano;0;tcjd;0|0|0
 135139201;350000;118;4;1;1/ 9;1;B;Quadrilocale;45.47560;9.11310;Via Antonio Bezzola;Quarto Cagnino;Milano;0;bd;0|0|0
-135139393;265000;60;2;1;4;1;O;Bilocale;45.48120;9.24200;Via Pietro Andrea Saccardo;Lambrate;Milano;0;ta;0|0|0
-135139449;329000;80;3;1;3;1;O;Trilocale;45.47260;9.10700;Via Milly 10;Quarto Cagnino;Milano;0;bci;0|0|0
+135139393;265000;60;2;1;4;1;O;Bilocale;45.48120;9.24200;Via Pietro Andrea Saccardo;Lambrate;Milano;0;ta;1|0|0
+135139449;329000;80;3;1;3;1;O;Trilocale;45.47260;9.10700;Via Milly 10;Quarto Cagnino;Milano;0;bci;1|0|0
 135139741;290000;50;2;1;2;0;O;Bilocale;45.47440;9.12940;Via Matteo Civitali;San Siro;Milano;0;bcad;0|0|0
 135139743;270000;47;2;1;2;0;O;Bilocale;45.47440;9.12940;Via Matteo Civitali;San Siro;Milano;0;bcad;0|0|0
 135139815;345000;80;2;2;4;1;O;Bilocale;45.47000;9.13460;Via Mario Morgantini;San Siro;Milano;0;bcd;0|0|0
@@ -41173,18 +41173,18 @@
 135139935;595000;110;4;2;1;1;;Quadrilocale;45.45580;9.12790;Via Dei Ciclamini;Primaticcio;Milano;0;tad;0|0|0
 135139943;398000;86;3;1;4;1;B;Trilocale;45.45370;9.13360;Via Luigi Soderini;Lorenteggio;Milano;0;bcad;0|0|0
 135139969;165000;35;1;1;S;0;O;Monolocale;45.46890;9.13470;Via Roald Engelbert Amundsen;San Siro;Milano;0;ad;0|0|0
-135140433;460000;111;3;1;3;1;B;Trilocale;45.47530;9.14200;Via Vodice;San Siro;Milano;0;bcad;0|0|0
-135140991;510000;108;3;1;2;1;B;Trilocale;45.49310;9.21580;Via Luigi Varanini 20;Pasteur;Milano;0;bcd;0|0|0
+135140433;460000;111;3;1;3;1;B;Trilocale;45.47530;9.14200;Via Vodice;San Siro;Milano;0;bcad;1|0|0
+135140991;510000;108;3;1;2;1;B;Trilocale;45.49310;9.21580;Via Luigi Varanini 20;Pasteur;Milano;0;bcd;1|0|0
 135141009;367000;106;3;1;3;1;B;Trilocale;45.50800;9.19550;Via Valfurva;Prato Centenaro;Milano;0;btcd;1|0|0
 135141085;515000;90;3;1;1;0;O;Trilocale;45.49340;9.21740;Via Luigi Varanini ;Rovereto;Milano;0;bcd;0|0|0
-135141827;178000;70;2;1;4;1;R;Bilocale;45.45160;9.07940;Via Dei Salici;Quartiere Olmi;Milano;0;bcd;0|0|0
-135142549;367000;80;3;1;3;1;O;Trilocale;45.46990;9.13440;Via Mario Morgantini;San Siro;Milano;0;c;0|0|0
-135153471;289000;71;2;1;R;1;B;Bilocale;45.51510;9.23600;Via Vittorio Gassman 3;Quartiere Adriano;Milano;0;btcji;0|0|0
+135141827;178000;70;2;1;4;1;R;Bilocale;45.45160;9.07940;Via Dei Salici;Quartiere Olmi;Milano;0;bcd;1|0|0
+135142549;367000;80;3;1;3;1;O;Trilocale;45.46990;9.13440;Via Mario Morgantini;San Siro;Milano;0;c;1|0|0
+135153471;289000;71;2;1;R;1;B;Bilocale;45.51510;9.23600;Via Vittorio Gassman 3;Quartiere Adriano;Milano;0;btcji;1|0|0
 135154531;329000;80;3;1;5;1;R;Trilocale;45.47460;9.14290;Via Martiri Triestini;San Siro;Milano;0;bcd;0|0|0
 135154813;350000;90;3;1;2;1;B;Trilocale;45.50970;9.20290;Viale Fulvio Testi;Prato Centenaro;Milano;0;bcad;1|0|0
 135158665;650000;61;2;1;6;1;O;Appartamento;45.48670;9.15056;Via Marco Ulpio Traiano;Portello - Parco Vittoria;Milano;1;ta;1|0|0
 135158667;289000;80;2;1;5;1;B;Bilocale;45.50840;9.19624;Via Val Maira;Prato Centenaro;Milano;0;bc;1|0|0
-135166589;920000;206;5;2;S/ 7;1;;Appartamento;45.47210;9.12530;Via Don Carlo Gnocchi;San Siro;Milano;0;btcai;0|0|0
+135166589;920000;206;5;2;S/ 7;1;;Appartamento;45.47210;9.12530;Via Don Carlo Gnocchi;San Siro;Milano;0;btcai;1|0|0
 135167101;250000;55;2;1;1;1;B;Bilocale;45.49460;9.13970;Via Gallarate;Certosa;Milano;0;bcap;1|0|0
 135167493;310000;63;2;1;4;1;B;Bilocale;45.45130;9.15480;Viale Carlo Troya;Piazza Napoli;Milano;0;bcd;1|0|0
 135169307;200000;40;2;1;S;1;O;Bilocale;45.48470;9.14560;Viale Lodovico Scarampo;Monte Rosa - Lotto;Milano;0;ai;1|0|0
@@ -41195,37 +41195,37 @@
 135180427;560000;126;3;2;5;1;O;Trilocale;45.47090;9.12877;via Paravia 15;San Siro;Milano;0;btcd;0|0|0
 135181065;565000;143;3;2;3;1;N;Trilocale;45.51240;9.25360;Via San Mamete;Quartiere Adriano;Milano;0;t;0|0|0
 135181793;360000;101;3;1;2;1;N;Trilocale;45.51240;9.25360;Via San Mamete;Quartiere Adriano;Milano;0;btd;0|0|0
-135182057;340000;70;2;1;3;0;R;Bilocale;45.49600;9.21890;Via Popoli Uniti;Rovereto;Milano;0;tcd;0|0|0
+135182057;340000;70;2;1;3;0;R;Bilocale;45.49600;9.21890;Via Popoli Uniti;Rovereto;Milano;0;tcd;1|0|0
 135182105;160000;51;1;1;T;1;N;Monolocale;45.51240;9.25360;Via San Mamete;Quartiere Adriano;Milano;0;i;0|0|0
-135182217;348000;65;3;1;2;0;O;Trilocale;45.49570;9.22290;Via Feicità Morandi, 13;Rovereto;Milano;0;b;0|0|0
-135182419;348000;65;2;1;2;0;O;Bilocale;45.49570;9.22290;Via Felicita Morandi, 13;Rovereto;Milano;0;b;0|0|0
-135182839;395000;94;3;1;7;1;B;Trilocale;45.48900;9.24810;Via Passo Rolle;Quartiere Feltre;Milano;0;bcd;0|0|0
+135182217;348000;65;3;1;2;0;O;Trilocale;45.49570;9.22290;Via Feicità Morandi, 13;Rovereto;Milano;0;b;1|0|0
+135182419;348000;65;2;1;2;0;O;Bilocale;45.49570;9.22290;Via Felicita Morandi, 13;Rovereto;Milano;0;b;1|0|0
+135182839;395000;94;3;1;7;1;B;Trilocale;45.48900;9.24810;Via Passo Rolle;Quartiere Feltre;Milano;0;bcd;1|0|0
 135183141;460000;104;3;1;S2/ S/ 6;1;R;Trilocale;45.46880;9.14050;Via Saverio Altamura;San Siro;Milano;0;bcgi;0|0|0
 135183165;238000;51;2;1;R/ 1;1;N;Bilocale;45.50700;9.24000;Via Giovanni Battista Prandina;Ponte Nuovo;Milano;0;ba;1|0|0
 135183261;198000;49;2;1;T;1;N;Bilocale;45.50700;9.24000;Via Giovanni Battista Prandina;Ponte Nuovo;Milano;0;bjd;1|0|0
 135183315;220000;49;2;1;T;1;N;Bilocale;45.50700;9.24000;Via Giovanni Battista Prandina;Ponte Nuovo;Milano;0;bajd;1|0|0
 135183477;268000;66;3;1;R/ 1;1;N;Trilocale;45.50700;9.24000;Via Giovanni Battista Prandina;Ponte Nuovo;Milano;0;bad;1|0|0
-135184191;265000;50;2;1;1;1;N;Bilocale;45.48900;9.24804;Via Passo Rolle;Quartiere Feltre;Milano;0;;0|0|0
+135184191;265000;50;2;1;1;1;N;Bilocale;45.48900;9.24804;Via Passo Rolle;Quartiere Feltre;Milano;0;;1|0|0
 135184307;499000;162;4;2;8;1;B;Quadrilocale;45.50880;9.24660;Via Padova;Crescenzago;Milano;0;bc;1|0|0
 135184359;299000;93;3;1;3;0;B;Trilocale;45.45830;9.13070;Via Francesco Primaticcio;Bande Nere;Milano;0;b;0|0|0
 135184921;315000;62;3;1;T;0;O;Trilocale;45.47120;9.14130;Via Daniele Ricciarelli;San Siro;Milano;0;ji;0|0|0
 135184953;285000;62;3;1;T;0;O;Trilocale;45.47080;9.14420;Piazzale Brescia;San Siro;Milano;0;ji;0|0|0
-135185741;410000;70;3;1;4;1;O;Trilocale;45.45400;9.13190;Via delle Camelie;Primaticcio;Milano;0;bcai;0|0|0
-135185779;195000;90;3;1;1;1;O;Trilocale;45.51980;9.13050;Via Val Lagarina;Roserio;Milano;0;btcd;0|0|0
-135190571;299000;50;2;1;3;1;;Bilocale;45.47680;9.13980;Via Gavirate;San Siro;Milano;0;bcai;0|0|0
-135190843;210000;57;2;1;2;0;R;Bilocale;45.47420;9.13984;Piazza Monte Falterona;San Siro;Milano;0;b;0|0|0
-135191323;250000;47;2;1;2;1;B;Bilocale;45.45950;9.23940;Via Marco Bruto, 13;Quartiere Forlanini;Milano;0;btca;0|0|0
-135191427;1300000;213;5+;3;3;1;B;Attico;45.47770;9.11550;Via Pinerolo;San Siro;Milano;0;bcad;0|0|0
-135191457;295000;51;2;1;S/ 1;1;O;Bilocale;45.47410;9.11500;Via Bernabò Visconti;San Carlo;Milano;0;btcad;0|0|0
-135194317;389000;94;3;1;5;1;R;Trilocale;45.48890;9.24500;Via Passo Sella;Quartiere Feltre;Milano;0;bca;0|0|0
+135185741;410000;70;3;1;4;1;O;Trilocale;45.45400;9.13190;Via delle Camelie;Primaticcio;Milano;0;bcai;1|0|0
+135185779;195000;90;3;1;1;1;O;Trilocale;45.51980;9.13050;Via Val Lagarina;Roserio;Milano;0;btcd;1|0|0
+135190571;299000;50;2;1;3;1;;Bilocale;45.47680;9.13980;Via Gavirate;San Siro;Milano;0;bcai;1|0|0
+135190843;210000;57;2;1;2;0;R;Bilocale;45.47420;9.13984;Piazza Monte Falterona;San Siro;Milano;0;b;1|0|0
+135191323;250000;47;2;1;2;1;B;Bilocale;45.45950;9.23940;Via Marco Bruto, 13;Quartiere Forlanini;Milano;0;btca;1|0|0
+135191427;1300000;213;5+;3;3;1;B;Attico;45.47770;9.11550;Via Pinerolo;San Siro;Milano;0;bcad;1|0|0
+135191457;295000;51;2;1;S/ 1;1;O;Bilocale;45.47410;9.11500;Via Bernabò Visconti;San Carlo;Milano;0;btcad;1|0|0
+135194317;389000;94;3;1;5;1;R;Trilocale;45.48890;9.24500;Via Passo Sella;Quartiere Feltre;Milano;0;bca;1|0|0
 135196879;128000;40;2;1;1;0;B;Bilocale;45.51080;9.24740;Via San Mamete;Quartiere Adriano;Milano;0;ai;1|0|0
-135197371;325000;81;3;1;S2/ 3;1;B;Trilocale;45.47920;9.25030;Via Caduti in Missione di Pace;Rubattino;Milano;0;bcag;0|0|0
+135197371;325000;81;3;1;S2/ 3;1;B;Trilocale;45.47920;9.25030;Via Caduti in Missione di Pace;Rubattino;Milano;0;bcag;1|0|0
 135197697;325000;56;2;1;1;1;O;Bilocale;45.45110;9.15120;Via Leone Tolstoj;Piazza Napoli;Milano;0;bai;1|0|0
 135198663;295000;55;2;1;1;1;B;Bilocale;45.46990;9.13192;Via Alfonso Capecelatro;San Siro;Milano;0;ta;0|0|0
-135199223;249000;71;2;1;6;1;B;Bilocale;45.45320;9.12750;Via delle Genziane;Primaticcio;Milano;0;bc;0|0|0
+135199223;249000;71;2;1;6;1;B;Bilocale;45.45320;9.12750;Via delle Genziane;Primaticcio;Milano;0;bcjpd;1|0|0
 135200993;830000;145;4;2;4;1;B;Quadrilocale;45.48840;9.15470;Viale Certosa;Portello - Parco Vittoria;Milano;0;bai;1|0|0
 135201523;229000;50;2;1;3;1;O;Bilocale;45.50980;9.22345;Viale Monza, 237, 20126 Milano MI, Italia;Precotto;Milano;0;bad;1|0|0
-135201539;790000;160;5;3;2;1;B;Appartamento;45.46910;9.14500;Viale Daniele Ranzoni;San Siro;Milano;0;bcd;0|0|0
+135201539;790000;160;5;3;2;1;B;Appartamento;45.46910;9.14500;Viale Daniele Ranzoni;San Siro;Milano;0;bcd;1|0|0
 135203633;500000;90;2;1;6;1;O;Bilocale;45.47040;9.10320;Via Pompeo Marchesi;Quarto Cagnino;Milano;0;tc;0|0|0
 135203875;207000;40;1;1;4;1;O;Monolocale;45.50900;9.22310;Via Erodoto;Precotto;Milano;0;a;1|0|0
 135207149;385000;107;3;1;1;1;O;Trilocale;45.50820;9.19495;Via Valfurva;Prato Centenaro;Milano;0;btca;1|0|0
@@ -41274,103 +41274,103 @@
 135040247;252700;47;2;1;T;1;N;Bilocale;45.51800;9.22240;Via Fortezza, 1;Villa San Giovanni;Milano;0;a;0|0|0
 135040287;295000;57;2;1;T;1;N;Bilocale;45.51800;9.22240;Via Fortezza, 1;Villa San Giovanni;Milano;0;a;0|0|0
 135042505;1388000;140;4;2;3;1;O;Quadrilocale;45.48320;9.16496;Via Poliziano;Sempione;Milano;0;ba;0|0|0
-135051739;499000;77;2;1;T;0;O;Bilocale;45.46740;9.15550;Via Michelangelo Buonarroti;Vercelli - Wagner;Milano;0;d;0|0|0
+135051739;499000;77;2;1;T;0;O;Bilocale;45.46740;9.15550;Via Michelangelo Buonarroti;Vercelli - Wagner;Milano;0;d;1|0|0
 135053749;199000;40;2;1;2;0;R;Bilocale;45.49980;9.22340;Via Matteo Maria Boiardo, 20;Turro;Milano;0;bci;0|0|0
 135058991;400000;75;3;1;1;1;O;Trilocale;45.50000;9.22570;Via Adelaide Bono Cairoli, 27;Turro;Milano;0;bcd;0|0|0
 135059037;329000;90;2;1;4;1;R;Bilocale;45.49990;9.22250;Via Matteo Maria Boiardo;Turro;Milano;0;bci;0|0|0
 135060173;309000;61;2;1;1;1;O;Bilocale;45.50230;9.22130;Viale Monza;Turro;Milano;0;bca;0|0|0
 135064183;545000;63;2;1;4;1;O;Bilocale;45.46230;9.15400;Via Volterra;Washington;Milano;0;tcad;0|0|0
 135065379;290000;40;2;1;4;1;B;Bilocale;45.48730;9.15740;;Sempione;Milano;0;b;0|0|0
-135066803;1240000;200;5+;2;1;1;R;Appartamento;45.48240;9.16640;Via Giuseppe Mussi;Sempione;Milano;0;bjpd;0|0|0
-135066853;820000;110;3;2;5;1;O;Trilocale;45.46830;9.15500;Via Buonarroti, 11;Vercelli - Wagner;Milano;0;bc;0|0|0
+135066803;1240000;200;5+;2;1;1;R;Appartamento;45.48240;9.16640;Via Giuseppe Mussi;Sempione;Milano;0;bjpd;1|0|0
+135066853;820000;110;3;2;5;1;O;Trilocale;45.46830;9.15500;Via Buonarroti, 11;Vercelli - Wagner;Milano;0;bc;1|0|0
 135067833;243000;41;2;1;R;1;O;Bilocale;45.50160;9.22510;Via Ilarione Rancati;Turro;Milano;0;ai;0|0|0
 135068097;650000;90;3;2;3;1;O;Appartamento;45.45796;9.15310;Via Romolo Gessi;Washington;Milano;1;;0|0|0
-135069073;930000;120;5;1;1;1;R;Appartamento;45.46340;9.15820;Via Domenico Cimarosa;Vercelli - Wagner;Milano;0;td;0|0|0
-135075367;315000;45;2;1;1;1;O;Bilocale;45.48070;9.16040;Via Domodossola;Sempione;Milano;0;b;0|0|0
+135069073;930000;120;5;1;1;1;R;Appartamento;45.46340;9.15820;Via Domenico Cimarosa;Vercelli - Wagner;Milano;0;td;1|0|0
+135075367;315000;45;2;1;1;1;O;Bilocale;45.48070;9.16040;Via Domodossola;Sempione;Milano;0;b;1|0|0
 135076581;364000;114;4;1;4;1;O;Attico;45.48260;9.16340;Corso Sempione;Sempione;Milano;0;btcag;0|0|0
-135092993;229000;43;2;1;3;1;B;Bilocale;45.50320;9.21940;Via Tofane;Turro;Milano;0;bta;0|0|0
-135093689;420000;60;2;1;1;1;;Bilocale;45.46140;9.15200;Via del Fusaro;Washington;Milano;0;bcapd;0|0|0
+135092993;229000;43;2;1;3;1;B;Bilocale;45.50320;9.21940;Via Tofane;Turro;Milano;0;bta;1|0|0
+135093689;420000;60;2;1;1;1;;Bilocale;45.46140;9.15200;Via del Fusaro;Washington;Milano;0;bcapd;1|0|0
 135094653;299000;60;2;1;3;1;N;Bilocale;45.51040;9.10522;Via Pier Paolo Pasolini;Uptown - Mind - Cascina Merlata;Milano;0;bca;0|0|0
-135094953;490000;55;2;1;1;1;O;Bilocale;45.46700;9.15280;Via Marghera;Frua;Milano;0;bapd;0|0|0
+135094953;490000;55;2;1;1;1;O;Bilocale;45.46700;9.15280;Via Marghera;Frua;Milano;0;bapd;1|0|0
 135095355;450000;75;2;1;4;1;B;Bilocale;45.48620;9.16434;Via Losanna;Cenisio;Milano;0;ba;0|0|0
 135095543;649000;105;3;1;2;0;R;Trilocale;45.48440;9.16370;Via Lodovico Castelvetro;Sempione;Milano;0;bcad;0|0|0
-135096397;260000;56;2;1;6;1;O;Bilocale;45.49520;9.23610;Via Boves;Udine;Milano;0;bcai;0|0|0
-135096499;1480000;165;4;2;5;1;O;Quadrilocale;45.47550;9.15987;CASSIODORO;Sempione;Milano;0;bcad;0|0|0
-135096503;1480000;165;4;2;5;1;O;Quadrilocale;45.47550;9.15987;CASSIODORO;Sempione;Milano;0;bcad;0|0|0
+135096397;260000;56;2;1;6;1;O;Bilocale;45.49520;9.23610;Via Boves;Udine;Milano;0;bcai;1|0|0
+135096499;1480000;165;4;2;5;1;O;Quadrilocale;45.47550;9.15987;CASSIODORO;Sempione;Milano;0;bcad;1|0|0
+135096503;1480000;165;4;2;5;1;O;Quadrilocale;45.47550;9.15987;CASSIODORO;Sempione;Milano;0;bcad;1|0|0
 135096947;1450000;152;4;2;2;1;O;Quadrilocale;45.48260;9.16340;Corso Sempione;Sempione;Milano;0;bd;0|0|0
 135096991;265000;45;2;1;4;1;O;Bilocale;45.49340;9.23290;Via Palmanova;Udine;Milano;0;ca;0|0|0
 135097033;295000;55;2;1;4;1;O;Bilocale;45.49080;9.23700;Piazzale Udine;Udine;Milano;0;bcai;0|0|0
 135097081;260000;43;2;1;4;1;O;Bilocale;45.49340;9.23290;Via Palmanova;Udine;Milano;0;ca;0|0|0
 135097089;260000;43;2;1;4;1;O;Bilocale;45.49080;9.23700;Piazzale Udine;Udine;Milano;0;ca;0|0|0
-135097167;325000;73;2;1;S/ 1;1;B;Bilocale;45.50060;9.22480;Via della Torre;Turro;Milano;0;bcad;0|0|0
+135097167;325000;73;2;1;S/ 1;1;B;Bilocale;45.50060;9.22480;Via della Torre;Turro;Milano;0;bcad;1|0|0
 135098085;380000;45;2;1;1;1;O;Bilocale;45.46150;9.15770;Piazza Po;Vercelli - Wagner;Milano;0;bi;0|0|0
 135098151;670000;85;3;2;1;1;O;Trilocale;45.46170;9.15780;Piazza Po;Vercelli - Wagner;Milano;0;bd;0|0|0
-135099093;113000;31;1;1;T;0;O;Monolocale;45.49110;9.09960;Via Luigi Ratti;Trenno;Milano;0;d;0|0|0
+135099093;113000;31;1;1;T;0;O;Monolocale;45.49110;9.09960;Via Luigi Ratti;Trenno;Milano;0;d;1|0|0
 135099233;1890000;170;4;2;4;1;O;Quadrilocale;45.48280;9.16935;;Paolo Sarpi;Milano;0;t;0|0|0
 135099369;525000;80;2;1;2;0;O;Bilocale;45.47950;9.16720;Corso Sempione;Sempione;Milano;0;bcai;0|0|0
-135100169;590000;100;3;2;9;1;O;Trilocale;45.51090;9.10501;Via Pasolini;Uptown - Mind - Cascina Merlata;Milano;0;tca;0|0|0
-135100399;1270000;150;4;3;1;1;;Quadrilocale;45.45980;9.15510;Via George Washington;Washington;Milano;0;bcad;0|0|0
+135100169;590000;100;3;2;9;1;O;Trilocale;45.51090;9.10501;Via Pasolini;Uptown - Mind - Cascina Merlata;Milano;0;tca;1|0|0
+135100399;1270000;150;4;3;1;1;;Quadrilocale;45.45980;9.15510;Via George Washington;Washington;Milano;0;bcad;1|0|0
 135101025;648000;195;3;2;9;1;O;Trilocale;45.47870;9.16010;Viale Severino Boezio;Sempione;Milano;0;btcad;0|0|0
-135103073;670000;84;2;1;T;0;N;Bilocale;45.45990;9.15300;Via Costanza;Washington;Milano;0;d;0|0|0
-135103707;1090000;160;5;2;7;1;R;Appartamento;45.45950;9.15510;Via George Washington;Washington;Milano;0;bcd;0|0|0
-135104759;550000;70;2;1;T;0;N;Bilocale;45.45990;9.15300;Via Costanza;Washington;Milano;0;d;0|0|0
+135103073;670000;84;2;1;T;0;N;Bilocale;45.45990;9.15300;Via Costanza;Washington;Milano;0;d;1|0|0
+135103707;1090000;160;5;2;7;1;R;Appartamento;45.45950;9.15510;Via George Washington;Washington;Milano;0;bcd;1|0|0
+135104759;550000;70;2;1;T;0;N;Bilocale;45.45990;9.15300;Via Costanza;Washington;Milano;0;d;1|0|0
 135104883;219000;78;2;1;1;1;B;Bilocale;45.49760;9.10020;Via Francesco Cilea;Gallaratese;Milano;0;ci;0|0|0
-135105133;335000;48;2;1;4;1;O;Bilocale;45.48300;9.16840;Via Andrea Mantegna;Sempione;Milano;0;a;0|0|0
-135105871;685000;98;3;2;3;1;O;Appartamento;45.48115;9.15912;Via Fra' Gerolamo Savonarola;Sempione;Milano;1;ba;0|0|0
-135106481;640000;80;2;1;T;0;N;Bilocale;45.45990;9.15300;Via Costanza;Washington;Milano;0;d;0|0|0
-135106643;281990;62;2;1;5;1;N;Bilocale;45.50830;9.10100;Via Pier Paolo Pasolini;Uptown - Mind - Cascina Merlata;Milano;0;ta;0|0|0
-135106727;970000;150;4;2;1;1;O;Quadrilocale;45.48940;9.19080;Piazzale Lagosta;Isola;Milano;0;bcd;0|0|0
-135107325;476337;110;3;2;4;1;N;Trilocale;45.50690;9.10070;Via Gottlieb Wilhelm Daimler;Uptown - Mind - Cascina Merlata;Milano;0;ta;0|0|0
+135105133;335000;48;2;1;4;1;O;Bilocale;45.48300;9.16840;Via Andrea Mantegna;Sempione;Milano;0;a;1|0|0
+135105871;685000;98;3;2;3;1;O;Appartamento;45.48115;9.15912;Via Fra' Gerolamo Savonarola;Sempione;Milano;1;ba;1|0|0
+135106481;640000;80;2;1;T;0;N;Bilocale;45.45990;9.15300;Via Costanza;Washington;Milano;0;d;1|0|0
+135106643;281990;62;2;1;5;1;N;Bilocale;45.50830;9.10100;Via Pier Paolo Pasolini;Uptown - Mind - Cascina Merlata;Milano;0;ta;1|0|0
+135106727;970000;150;4;2;1;1;O;Quadrilocale;45.48940;9.19080;Piazzale Lagosta;Isola;Milano;0;bcd;1|0|0
+135107325;476337;110;3;2;4;1;N;Trilocale;45.50690;9.10070;Via Gottlieb Wilhelm Daimler;Uptown - Mind - Cascina Merlata;Milano;0;ta;1|0|0
 135108349;290000;62;3;1;T;1;O;Trilocale;45.45900;9.15213;Via Roncaglia;Washington;Milano;0;i;0|0|0
-135108713;259000;41;;1;5;1;B;Appartamento;45.48460;9.16535;Via Giovanni Battista Fauchè, 9;Sempione;Milano;0;ad;0|0|0
+135108713;259000;41;;1;5;1;B;Appartamento;45.48460;9.16535;Via Giovanni Battista Fauchè, 9;Sempione;Milano;0;ad;1|0|0
 135109589;266595;63;2;1;2;1;N;Bilocale;45.50710;9.10080;Via Gottlieb Wilhelm Daimler;Uptown - Mind - Cascina Merlata;Milano;0;ta;0|0|0
-135110145;1295000;135;4;2;1;1;O;Quadrilocale;45.46070;9.17680;Via Lanzone;Sant'Ambrogio;Milano;0;bcgd;0|0|0
+135110145;1295000;135;4;2;1;1;O;Quadrilocale;45.46070;9.17680;Via Lanzone;Sant'Ambrogio;Milano;0;bcgd;1|0|0
 135113267;1069000;125;3;2;2;1;O;Trilocale;45.47020;9.15560;Piazza Michelangelo Buonarroti;Amendola - Buonarroti;Milano;0;bcad;0|0|0
-135123553;650000;74;2;1;3;1;O;Bilocale;45.48050;9.16330;Via Francesco Filelfo;Sempione;Milano;0;btcad;0|0|0
+135123553;650000;74;2;1;3;1;O;Bilocale;45.48050;9.16330;Via Francesco Filelfo;Sempione;Milano;0;btcad;1|0|0
 135124271;790000;80;3;1;1;1;O;Trilocale;45.46720;9.15310;Via Marghera;Vercelli - Wagner;Milano;0;cad;0|0|0
-135124687;695000;88;3;1;7;1;O;Trilocale;45.45780;9.15450;Via George Washington;Washington;Milano;0;bcd;0|0|0
-135126295;220000;56;2;1;2;1;R;Bilocale;45.48920;9.23690;Via Ronchi;Udine;Milano;0;cd;0|0|0
-135126837;325000;55;2;1;2;1;N;Bilocale;45.50970;9.10430;Via Pier Paolo Pasolini;Uptown - Mind - Cascina Merlata;Milano;0;tc;0|0|0
-135127369;540000;85;3;1;2;1;B;Trilocale;45.45570;9.15270;Via Romolo Gessi, 72, 20146 Milano MI, Italy;Washington;Milano;0;pd;0|0|0
-135128221;560000;124;3;2;2;1;B;Trilocale;45.48980;9.23690;Via Ronchi;Udine;Milano;0;bad;0|0|0
+135124687;695000;88;3;1;7;1;O;Trilocale;45.45780;9.15450;Via George Washington;Washington;Milano;0;bcd;1|0|0
+135126295;220000;56;2;1;2;1;R;Bilocale;45.48920;9.23690;Via Ronchi;Udine;Milano;0;cd;1|0|0
+135126837;325000;55;2;1;2;1;N;Bilocale;45.50970;9.10430;Via Pier Paolo Pasolini;Uptown - Mind - Cascina Merlata;Milano;0;tc;1|0|0
+135127369;540000;85;3;1;2;1;B;Trilocale;45.45570;9.15270;Via Romolo Gessi, 72, 20146 Milano MI, Italy;Washington;Milano;0;pd;1|0|0
+135128221;560000;124;3;2;2;1;B;Trilocale;45.48980;9.23690;Via Ronchi;Udine;Milano;0;bad;1|0|0
 135128547;998000;105;3;2;5;1;O;Trilocale;45.46810;9.15159;;De Angeli;Milano;0;bc;0|0|0
-135129013;3000000;267;5+;3;5;1;O;Attico;45.46820;9.15240;Via Raffaello Sanzio;Vercelli - Wagner;Milano;0;btcad;0|0|0
+135129013;3000000;267;5+;3;5;1;O;Attico;45.46820;9.15240;Via Raffaello Sanzio;Vercelli - Wagner;Milano;0;btcad;1|0|0
 135129371;125000;32;;1;R;1;O;Appartamento;45.51420;9.13578;Via Carolina Invernizio;Vialba;Milano;0;ai;0|0|0
-135132109;380000;50;2;1;R;1;O;Bilocale;45.46580;9.15810;Via Domenico Cimarosa;Washington;Milano;0;casi;0|0|0
-135132423;395000;65;2;1;1;1;O;Bilocale;45.48540;9.15370;Viale Teodorico;Sempione;Milano;0;bi;0|0|0
-135133321;559000;86;3;1;5;1;B;Trilocale;45.46160;9.15130;Via Pietro Cavalcabò;Washington;Milano;0;bd;0|0|0
-135133347;559000;86;2;1;5;1;B;Bilocale;45.46170;9.15190;Via Pietro Cavalcabò;Washington;Milano;0;bi;0|0|0
-135133523;1800000;185;4;3;8;1;B;Attico;45.48720;9.16060;Via Ezio Biondi;Sempione;Milano;0;btcad;0|0|0
-135135369;515000;134;5+;2;1;1;B;Appartamento;45.49073;9.23294;Piazzale Udine;Udine;Milano;1;;0|0|0
+135132109;380000;50;2;1;R;1;O;Bilocale;45.46580;9.15810;Via Domenico Cimarosa;Washington;Milano;0;casi;1|0|0
+135132423;395000;65;2;1;1;1;O;Bilocale;45.48540;9.15370;Viale Teodorico;Sempione;Milano;0;bi;1|0|0
+135133321;559000;86;3;1;5;1;B;Trilocale;45.46160;9.15130;Via Pietro Cavalcabò;Washington;Milano;0;bd;1|0|0
+135133347;559000;86;2;1;5;1;B;Bilocale;45.46170;9.15190;Via Pietro Cavalcabò;Washington;Milano;0;bi;1|0|0
+135133523;1800000;185;4;3;8;1;B;Attico;45.48720;9.16060;Via Ezio Biondi;Sempione;Milano;0;btcad;1|0|0
+135135369;515000;134;5+;2;1;1;B;Appartamento;45.49073;9.23294;Piazzale Udine;Udine;Milano;1;;1|0|0
 135137409;795000;110;3;2;S/ 6;1;O;Trilocale;45.48680;9.15940;Via Piero della Francesca;Sempione;Milano;0;bcajd;0|0|0
 135138465;1100000;162;5;2;3;1;B;Appartamento;45.48520;9.16500;Via Lodovico Castelvetro;Cenisio;Milano;0;bd;0|0|0
 135139047;715000;93;3;2;T/ 1;1;O;Trilocale;45.50050;9.22590;Via Adelaide Bono Cairoli;Turro;Milano;0;agji;0|0|0
-135139479;250000;45;2;1;R;1;R;Bilocale;45.46050;9.15170;Via Antonio Cecchi;Washington;Milano;0;i;0|0|0
+135139479;250000;45;2;1;R;1;R;Bilocale;45.46050;9.15170;Via Antonio Cecchi;Washington;Milano;0;i;1|0|0
 135139779;250000;40;2;1;T;1;O;Bilocale;45.45930;9.15170;Via Giunio Pomponio Leto;Washington;Milano;0;ad;0|0|0
-135139819;269000;55;2;1;2;1;O;Bilocale;45.49110;9.23660;P.le Udine, Milano MI, Italia;Udine;Milano;0;bcad;0|0|0
-135142209;1580000;150;4;2;5;1;O;Quadrilocale;45.46790;9.15220;Via Carlo Ravizza;Vercelli - Wagner;Milano;0;bca;0|0|0
-135155125;175000;70;3;1;2;1;;Trilocale;45.51340;9.13647;Via Michele Lessona 5;Vialba;Milano;0;bci;0|0|0
-135155127;175000;70;2;1;2;1;B;Bilocale;45.51340;9.13647;Via Michele Lessona 5;Vialba;Milano;0;bci;0|0|0
-135157999;364000;75;2;1;12;1;O;Appartamento;45.52219;9.22368;Via Fortezza;Villa San Giovanni;Milano;1;t;0|0|0
-135168643;550000;96;3;1;6;1;B;Appartamento;45.48697;9.16227;Via Giovanni Battista Fauchè;Sempione;Milano;1;a;0|0|0
-135169837;840000;120;3;2;5;1;O;Trilocale;45.48240;9.16620;Via Giuseppe Mussi;Sempione;Milano;0;bcad;0|0|0
+135139819;269000;55;2;1;2;1;O;Bilocale;45.49110;9.23660;P.le Udine, Milano MI, Italia;Udine;Milano;0;bcad;1|0|0
+135142209;1580000;150;4;2;5;1;O;Quadrilocale;45.46790;9.15220;Via Carlo Ravizza;Vercelli - Wagner;Milano;0;bca;1|0|0
+135155125;175000;70;3;1;2;1;;Trilocale;45.51340;9.13647;Via Michele Lessona 5;Vialba;Milano;0;bci;1|0|0
+135155127;175000;70;2;1;2;1;B;Bilocale;45.51340;9.13647;Via Michele Lessona 5;Vialba;Milano;0;bci;1|0|0
+135157999;364000;75;2;1;12;1;O;Appartamento;45.52219;9.22368;Via Fortezza;Villa San Giovanni;Milano;1;t;1|0|0
+135168643;550000;96;3;1;6;1;B;Appartamento;45.48697;9.16227;Via Giovanni Battista Fauchè;Sempione;Milano;1;a;1|0|0
+135169837;840000;120;3;2;5;1;O;Trilocale;45.48240;9.16620;Via Giuseppe Mussi;Sempione;Milano;0;bcad;1|0|0
 135180273;229000;45;2;1;R;1;B;Bilocale;45.49260;9.23350;Via Tolmezzo;Udine;Milano;0;ci;0|0|0
 135180431;630000;118;4;2;10;1;O;Quadrilocale;45.51240;9.09951;via Pier Paolo Pasolini 19;Uptown - Mind - Cascina Merlata;Milano;0;tcasd;0|0|0
-135182867;349000;71;2;1;22;1;O;Bilocale;45.51280;9.09840;Via Gottlieb Wilhelm Daimler;Uptown - Mind - Cascina Merlata;Milano;0;bcag;0|0|0
+135182867;349000;71;2;1;22;1;O;Bilocale;45.51280;9.09840;Via Gottlieb Wilhelm Daimler;Uptown - Mind - Cascina Merlata;Milano;0;bcag;1|0|0
 135182919;575000;95;2;1;T/ 1;0;O;Loft;45.48650;9.16180;Via Bullona;Sempione;Milano;0;ca;0|0|0
 135184331;310000;75;2;1;3;1;O;Bilocale;45.51710;9.22360;Via Bolama;Villa San Giovanni;Milano;0;bcad;0|0|0
-135184579;610000;100;3;1;2;1;B;Trilocale;45.48430;9.16710;Piazza Gerusalemme;Sempione;Milano;0;bcd;0|0|0
+135184579;610000;100;3;1;2;1;B;Trilocale;45.48430;9.16710;Piazza Gerusalemme;Sempione;Milano;0;bcd;1|0|0
 135185017;690000;90;3;2;T;0;O;Trilocale;45.48640;9.16180;Via Bullona;Sempione;Milano;0;cji;0|0|0
 135187727;280000;103;3;1;2;1;;Trilocale;45.51410;9.13614;Via Carolina Invernizio 1;Vialba;Milano;0;bcg;0|0|0
-135187807;320000;75;3;1;2;1;B;Trilocale;45.50070;9.22340;Via della Torre;Turro;Milano;0;bcad;0|0|0
-135196953;650000;74;3;2;3;1;O;Trilocale;45.48470;9.16130;Corso Sempione;Sempione;Milano;0;ba;0|0|0
-135200103;65000;20;1;1;5;0;O;Monolocale;45.49660;9.22963;Via Francesco Cavezzali;Turro;Milano;0;;0|0|0
+135187807;320000;75;3;1;2;1;B;Trilocale;45.50070;9.22340;Via della Torre;Turro;Milano;0;bcad;1|0|0
+135196953;650000;74;3;2;3;1;O;Trilocale;45.48470;9.16130;Corso Sempione;Sempione;Milano;0;ba;1|0|0
+135200103;65000;20;1;1;5;0;O;Monolocale;45.49660;9.22963;Via Francesco Cavezzali;Turro;Milano;0;;1|0|0
 135200765;288000;70;2;;5;1;B;Bilocale;45.50280;9.22500;Via Policarpo Petrocchi;Turro;Milano;0;bcad;0|0|0
 135202013;469000;75;3;2;1;1;O;Trilocale;45.48520;9.15530;Via Luigi Giuseppe Faravelli;Sempione;Milano;0;btcai;0|0|0
-135202417;72000;30;1;1;7;0;O;Monolocale;45.49660;9.22963;Via Francesco Cavezzali;Turro;Milano;0;;0|0|0
-135203613;89000;30;1;1;7;0;B;Monolocale;45.49660;9.22963;Via Francesco Cavezzali;Turro;Milano;0;;0|0|0
-135203985;89000;30;1;1;4;0;R;Monolocale;45.49660;9.22963;Via Francesco Cavezzali;Turro;Milano;0;a;0|0|0
-135204757;180000;48;2;1;T;0;O;Bilocale;45.51990;9.22330;Via Fortezza;Villa San Giovanni;Milano;0;bcai;0|0|0
+135202417;72000;30;1;1;7;0;O;Monolocale;45.49660;9.22963;Via Francesco Cavezzali;Turro;Milano;0;;1|0|0
+135203613;89000;30;1;1;7;0;B;Monolocale;45.49660;9.22963;Via Francesco Cavezzali;Turro;Milano;0;;1|0|0
+135203985;89000;30;1;1;4;0;R;Monolocale;45.49660;9.22963;Via Francesco Cavezzali;Turro;Milano;0;a;1|0|0
+135204757;180000;48;2;1;T;0;O;Bilocale;45.51990;9.22330;Via Fortezza;Villa San Giovanni;Milano;0;bcai;1|0|0
 135182429;185000;51;2;1;S/ 9;1;B;Bilocale;45.51080;9.19850;Via Demonte;Prato Centenaro;Milano;0;bci;0|0|0
 135187805;780000;120;3;;4;1;R;Trilocale;45.48530;9.15240;Viale Teodorico;Portello - Parco Vittoria;Milano;0;bcd;0|0|0
 135209339;560000;114;3;1;S/ 6;1;R;Trilocale;45.46230;9.13620;Piazzale Giovanni Dalle Bande Nere, 10;Bande Nere;Milano;0;bc;0|0|0
@@ -41378,3 +41378,699 @@
 135220895;420000;37;1;1;2;1;N;Monolocale;45.44900;9.15500;Via San Cristoforo;Piazza Napoli;Milano;0;bca;0|0|0
 135223455;380000;85;3;1;7;1;O;Trilocale;45.46660;9.12920;Via Domenico Millelire;Piazzale Siena;Milano;0;bai;0|0|0
 135224049;915000;100;3;2;6;1;N;Trilocale;45.48740;9.14872;Via Marco Ulpio Traiano, 35;Portello - Parco Vittoria;Milano;0;t;0|0|0
+135058663;195000;80;3;1;3;0;B;Trilocale;45.40180;9.20200;Via Quintosole;Quintosole - Chiaravalle;Milano;0;ba;0|0|0
+135058857;515000;84;3;1;R;0;O;Trilocale;45.45210;9.18670;Piazzale di Porta Lodovica;Ticinese;Milano;0;cad;0|0|0
+135059703;37920;22;1;1;4;0;B;Monolocale;45.44260;9.17610;Via Cardinale Ascanio Sforza;Pezzotti - Meda;Milano;0;ba;0|0|0
+135060271;345000;64;2;1;4;0;B;Bilocale;45.44690;9.21260;Via Sannio;Lodi - Brenta;Milano;0;bd;0|0|0
+135060907;250000;65;2;1;3;1;B;Bilocale;45.42490;9.17672;Via Sant'Abbondio, 48;Chiesa Rossa;Milano;0;bc;0|0|0
+135060921;350000;56;1;1;4;1;O;Attico;45.45070;9.17800;Via Cardinale Ascanio Sforza;Ascanio Sforza;Milano;0;bai;0|0|0
+135060927;184500;77;3;1;3;1;B;Trilocale;45.43940;9.22600;Via Carlo Marochetti;Corvetto;Milano;0;ba;0|0|0
+135061475;398000;45;2;1;R;1;O;Bilocale;45.45380;9.19180;Via Bianca di Savoia;Quadronno - Crocetta;Milano;0;cap;0|0|0
+135062037;350000;105;3;1;R;1;O;Trilocale;45.49810;9.23350;Via Atene;Cimiano;Milano;0;bcad;0|0|0
+135062389;275000;70;2;1;1;1;B;Bilocale;45.43580;9.17380;Largo Promessi Sposi;Cantalupa - San Paolo;Milano;0;bai;0|0|0
+135062833;589000;85;2;2;2;1;B;Bilocale;45.45600;9.20500;Viale Monte Nero;Porta Romana - Medaglie d'Oro;Milano;0;ad;0|0|0
+135063593;880000;150;4;2;S2/ S/ 4;1;B;Quadrilocale;45.49420;9.19760;Via Erasmo Boschetti;Maggiolina;Milano;0;bcd;0|0|0
+135063669;169000;30;1;1;4;1;B;Monolocale;45.46070;9.22530;Via Giovanni Battista Piranesi 9;Porta Vittoria;Milano;0;api;0|0|0
+135064117;360000;120;4;1;3;1;B;Quadrilocale;45.49810;9.23350;Via Atene;Cimiano;Milano;0;tcad;0|0|0
+135064311;320000;71;2;1;1;1;R;Bilocale;45.46200;9.23310;Viale Corsica;Porta Vittoria;Milano;0;b;0|0|0
+135064461;369000;90;3;1;S;1;R;Trilocale;45.45290;9.19760;Via dei Pellegrini;Quadronno - Crocetta;Milano;0;ci;0|0|0
+135065003;499000;106;3;2;2;1;N;Trilocale;45.42980;9.19980;Via Monti Sabini;Vigentino - Fatima;Milano;0;tc;0|0|0
+135065235;665000;105;2;1;2;1;O;Loft;45.44670;9.19890;Viale Isonzo;Porta Romana - Medaglie d'Oro;Milano;0;tcad;0|0|0
+135065749;500000;51;2;1;1;0;O;Bilocale;45.45210;9.17720;Ripa di Porta Ticinese;Navigli - Darsena;Milano;0;bcai;0|0|0
+135067407;665000;105;2;1;2;1;O;Bilocale;45.44010;9.20200;Via Ampola;Ripamonti - Fondazione Prada;Milano;0;tad;0|0|0
+135068337;235000;61;2;1;S/ 2;1;B;Bilocale;45.44200;9.26330;Via Giacinto Serrati Menotti;Ponte Lambro;Milano;0;tcgi;0|0|0
+135069553;1120000;200;5;3;4;1;R;Appartamento;45.44960;9.19050;Via Ferdinando Bocconi;Bocconi;Milano;0;bcjpd;0|0|0
+135071019;520000;110;3;1;2;0;O;Trilocale;45.48900;9.22873;via Casoretto;Casoretto;Milano;0;bcad;0|0|0
+135071119;795000;80;5;2;1;1;O;Appartamento;45.45700;9.18670;Via Crocefisso;Carrobbio;Milano;0;bcad;0|0|0
+135071121;477000;76;2;1;1;1;O;Bilocale;45.44850;9.20770;CORSO LODI;Porta Romana - Medaglie d'Oro;Milano;0;bci;0|0|0
+135072031;499000;97;3;1;S/ 2;1;O;Trilocale;45.44880;9.21950;Via Tertulliano;Lodi - Brenta;Milano;0;cpd;0|0|0
+135072539;690000;70;2;1;2;1;O;Bilocale;45.45500;9.19760;Corso di Porta Romana;Quadronno - Crocetta;Milano;0;ba;0|0|0
+135073431;299000;65;2;1;R;1;B;Appartamento;45.44288;9.21872;Corso Lodi;Lodi - Brenta;Milano;1;;0|0|0
+135074479;159000;35;1;1;6;1;R;Monolocale;45.43270;9.20170;Via Giuseppe Ripamonti;Vigentino - Fatima;Milano;0;b;0|0|0
+135074633;292000;64;2;1;1;1;N;Bilocale;45.43380;9.15150;Via Barona;Cantalupa - San Paolo;Milano;0;btcd;0|0|0
+135075525;539000;135;4;2;5;1;O;Quadrilocale;45.43150;9.20380;Via Val di Sole;Vigentino - Fatima;Milano;0;bcagd;0|0|0
+135076379;543000;121;3;2;T;1;N;Trilocale;45.43380;9.15150;Via Barona;Cantalupa - San Paolo;Milano;0;cjd;0|0|0
+135076683;280000;51;2;1;S/ R;0;O;Bilocale;45.44380;9.21090;Via Macerata;Ripamonti - Fondazione Prada;Milano;0;cad;0|0|0
+135077721;295000;90;3;1;6;1;R;Trilocale;45.49620;9.11970;Via Uruguay;Gallaratese;Milano;0;bc;0|0|0
+135077777;605000;130;4;2;3;1;N;Quadrilocale;45.43380;9.15150;Via Barona;Cantalupa - San Paolo;Milano;0;btcd;0|0|0
+135077993;235000;50;2;1;6;1;R;Bilocale;45.45100;9.14940;Via Giambellino;Giambellino;Milano;0;bci;0|0|0
+135078617;349000;70;2;1;R;1;R;Bilocale;45.48070;9.20200;Via San Gregorio;Centrale;Milano;0;d;0|0|0
+135078717;790000;70;2;1;1;1;B;Bilocale;45.45990;9.19140;Via Pantano;Missori;Milano;0;a;0|0|0
+135079473;190000;55;2;1;2;0;B;Bilocale;45.44590;9.12870;Via Angelo Inganni;Giambellino;Milano;0;bcai;0|0|0
+135080179;255000;56;2;1;2;1;O;Bilocale;45.43680;9.21140;Via Marco D'Agrate 33;Corvetto;Milano;0;a;0|0|0
+135080671;215000;60;2;1;R;1;O;Bilocale;45.44770;9.25020;Via Marco Fabio Quintiliano;Viale Ungheria - Mecenate;Milano;0;bt;0|0|0
+135080811;249000;95;3;1;6;1;R;Trilocale;45.43290;9.16440;Via San Paolino 8;Cantalupa - San Paolo;Milano;0;bd;0|0|0
+135080935;895000;75;2;2;7;1;O;Appartamento;45.48216;9.18474;Via Nino Bonnet;Garibaldi - Corso Como;Milano;1;ba;0|0|0
+135081005;195000;38;1;1;S;1;O;Monolocale;45.45260;9.14850;Via Vespri Siciliani;Giambellino;Milano;0;a;0|0|0
+135081229;379000;80;3;1;8;1;O;Appartamento;45.45112;9.12641;Via Cascina Corba;Lorenteggio;Milano;1;ba;0|0|0
+135093171;1300000;125;4;2;1;1;O;Quadrilocale;45.46360;9.16710;Via Matteo Bandello;San Vittore;Milano;0;bcasi;0|0|0
+135093549;474000;88;2;1;T;0;N;Bilocale;45.43850;9.19280;Via Bernardino Verro;Ripamonti - Fondazione Prada;Milano;0;bi;0|0|0
+135093571;230000;60;3;1;T;0;R;Trilocale;45.45050;9.17980;Corso San Gottardo;Ascanio Sforza;Milano;0;i;0|0|0
+135093591;290000;74;2;1;3;1;B;Bilocale;45.43800;9.15868;Via Felice Venosta;Famagosta;Milano;0;bcd;0|0|0
+135093679;780000;170;4;2;4 - 5;1;B;Quadrilocale;45.45000;9.16650;Ripa di Porta Ticinese;Navigli - Darsena;Milano;0;c;0|0|0
+135093681;230000;60;3;1;T;0;R;Trilocale;45.45210;9.18000;Piazza 24 Maggio;Ascanio Sforza;Milano;0;i;0|0|0
+135093785;265000;65;2;1;T;1;O;Loft;45.49560;9.14475;Via Casella;Certosa;Milano;0;d;0|0|0
+135094449;780000;135;4;2;1;1;O;Quadrilocale;45.44290;9.15080;Via Giacomo Watt;Barona;Milano;0;cad;0|0|0
+135094451;279000;56;2;1;T;0;N;Bilocale;45.43480;9.18130;Via Nicola Palmieri;Cermenate - Abbiategrasso;Milano;0;ad;0|0|0
+135094765;849000;122;4;2;T;0;O;Quadrilocale;45.44360;9.19810;Via Pietrasanta;Ripamonti - Fondazione Prada;Milano;0;bjd;0|0|0
+135094839;109000;40;1;1;R;0;O;Monolocale;45.44420;9.26550;Via degli Umiliati;Ponte Lambro;Milano;0;ci;0|0|0
+135094947;197000;20;1;1;5;1;B;Monolocale;45.47370;9.21180;Via Rosolino Pilo;Porta Venezia;Milano;0;i;0|0|0
+135094969;459000;85;3;2;7;1;O;Trilocale;45.44110;9.22458;Viale Lucania;Corvetto;Milano;0;bad;0|0|0
+135095035;469000;77;2;2;T;1;O;Bilocale;45.47800;9.20530;Via Felice Casati;Buenos Aires;Milano;0;ai;0|0|0
+135095041;595000;86;3;1;R;1;O;Trilocale;45.45590;9.21070;Via Bergamo 25;Cadore;Milano;0;cad;0|0|0
+135095339;140000;15;1;1;5;1;O;Monolocale;45.48330;9.22640;Via AMPERE 46;Città Studi;Milano;0;ai;0|0|0
+135095525;490000;130;4;2;1;1;B;Quadrilocale;45.49780;9.15510;Via delle Querce;Bovisa;Milano;0;bcd;0|0|0
+135095597;350000;128;4;2;7;1;R;Quadrilocale;45.45580;9.10580;Via Viterbo;Bisceglie;Milano;0;bcd;0|0|0
+135095601;249000;60;2;1;T;1;;Bilocale;45.49340;9.15560;Via Privata Chiasso;Ghisolfa - Mac Mahon;Milano;0;a;0|0|0
+135095673;248000;65;3;1;S;0;O;Trilocale;45.50280;9.23630;Via Democrito;Cimiano;Milano;0;a;0|0|0
+135095757;295000;45;2;1;4;1;O;Bilocale;45.48500;9.23570;Piazza Bottini 3;Città Studi;Milano;0;bca;0|0|0
+135095767;290000;40;1;1;R;1;O;Monolocale;45.45350;9.17700;Via Arena;Ticinese;Milano;0;bai;0|0|0
+135096003;870000;96;3;1;6;1;B;Attico;45.45180;9.18000;Corso San Gottardo;Ascanio Sforza;Milano;0;bc;0|0|0
+135096159;550000;76;3;1;1;0;B;Trilocale;45.45540;9.20600;Via Carlo Botta;Porta Romana - Medaglie d'Oro;Milano;0;bd;0|0|0
+135096203;300000;68;2;1;4;1;B;Bilocale;45.46260;9.14058;Via Desenzano;Gambara;Milano;0;bi;0|0|0
+135096245;229000;50;2;;6;1;R;Bilocale;45.45110;9.14950;Via Giambellino;Giambellino;Milano;0;i;0|0|0
+135096277;870000;116;3;2;5;1;B;Trilocale;45.46200;9.21430;Corso XXII Marzo 28;Cadore;Milano;0;ba;0|0|0
+135096463;325000;120;4;2;4;1;B;Quadrilocale;45.44160;9.26210;Via Giacinto Serrati Menotti;Ponte Lambro;Milano;0;btcd;0|0|0
+135096465;458000;45;2;1;R;1;O;Bilocale;45.46510;9.16740;Via Matteo Bandello;San Vittore;Milano;0;ca;0|0|0
+135096467;560000;170;5;2;2;1;;Appartamento;45.44370;9.11714;Via Molinetto Di Lorenteggio;Giambellino;Milano;0;d;0|0|0
+135096473;430000;65;3;1;2;1;N;Trilocale;45.44670;9.22160;Via Giovanni Cadolini;Lodi - Brenta;Milano;0;bt;0|0|0
+135096595;690000;110;3;2;1;1;O;Trilocale;45.48910;9.16970;Via Giuseppe Antonio Borgese 14;Cenisio;Milano;0;bcad;0|0|0
+135096683;227000;55;2;1;3;0;O;Bilocale;45.44100;9.12970;Via Lodovico il Moro;Tre Castelli - Faenza;Milano;0;bcad;0|0|0
+135096725;598000;140;5+;2;S;1;B;Appartamento;45.44840;9.19560;Via Giovanni Bellezza;Bocconi;Milano;0;ad;0|0|0
+135096749;1690000;150;4;2;2;1;O;Quadrilocale;45.47140;9.16028;via Via Panzini;Pagano;Milano;0;bcd;0|0|0
+135096751;1300000;200;4;3;4;1;B;Attico;45.48100;9.14482;via Veniero  41;Monte Rosa - Lotto;Milano;0;btc;0|0|0
+135096755;1300000;200;5+;3;4;1;B;Appartamento;45.48100;9.14482;via Veniero 41;Monte Rosa - Lotto;Milano;0;btc;0|0|0
+135097183;110000;49;3;1;2;0;B;Trilocale;45.44370;9.26488;Via Privata Montecassino;Ponte Lambro;Milano;0;ca;0|0|0
+135097193;195000;70;3;1;R;1;R;Trilocale;45.49840;9.10440;Via Enrico Falck;Gallaratese;Milano;0;bcd;0|0|0
+135097233;355000;62;2;1;1;0;O;Bilocale;45.46570;9.23430;Via Giancarlo Sismondi;Argonne - Corsica;Milano;0;bcad;0|0|0
+135097557;780000;115;5;2;T;1;O;Appartamento;45.47580;9.17210;Piazza Sempione;Arco della Pace;Milano;0;cad;0|0|0
+135097621;595000;105;3;1;2;1;O;Trilocale;45.48130;9.20870;Via Vitruvio;Buenos Aires;Milano;0;bcd;0|0|0
+135097729;1215000;158;4;2;3;1;B;Quadrilocale;45.47020;9.21600;Via Giulio Uberti;Indipendenza;Milano;0;bcpd;0|0|0
+135097917;610000;122;3;2;6;1;O;Trilocale;45.43750;9.15990;Viale Famagosta;Famagosta;Milano;0;bt;0|0|0
+135097981;1490000;145;4;2;4;1;R;Quadrilocale;45.47390;9.18200;Via Legnano;Lanza;Milano;0;btcai;0|0|0
+135098019;3890000;307;5+;3+;S/ T/ 3/ 4;1;N;Attico;45.48320;9.21620;Via Niccolò Paganini;Buenos Aires;Milano;0;btcad;0|0|0
+135098027;630000;93;4;2;S/ 5;1;R;Quadrilocale;45.45540;9.21440;Via Simone d'Orsenigo;Cadore;Milano;0;bcd;0|0|0
+135098031;319000;82;3;1;R;1;R;Trilocale;45.48840;9.21270;Via Giulio e Corrado Venini;Pasteur;Milano;0;cd;0|0|0
+135098311;170000;42;1;1;3;1;B;Monolocale;45.50270;9.13890;Via Filippo Palizzi;Certosa;Milano;0;tca;0|0|0
+135098529;115000;32;3;1;2;0;R;Trilocale;45.43700;9.21602;Piazza Angilberto II;Corvetto;Milano;0;i;0|0|0
+135098821;760000;85;3;1;6;1;B;Mansarda;45.45530;9.17550;Via Galeazzo Alessi;Corso Genova;Milano;0;cd;0|0|0
+135098873;295000;70;2;1;T;0;B;Bilocale;45.44630;9.15510;Via Giovanni Enrico Pestalozzi;Barona;Milano;0;i;0|0|0
+135098879;460000;59;2;1;4;1;O;Bilocale;45.44920;9.16300;Ripa di Porta Ticinese;Navigli - Darsena;Milano;0;bai;0|0|0
+135099131;395000;80;3;1;3;1;O;Trilocale;45.49120;9.15163;Via Plana;Certosa;Milano;0;bca;0|0|0
+135099169;4000000;350;5+;3+;11;1;O;Appartamento;45.47860;9.20920;Corso Buenos Aires;Buenos Aires;Milano;0;ta;0|0|0
+135099213;200000;53;2;1;4;0;B;Bilocale;45.50180;9.16680;Via Antonio Carnevali;Bovisa;Milano;0;bcai;0|0|0
+135099299;1998000;162;5;3;S/ 2;1;O;Appartamento;45.45930;9.17810;Via Caminadella;Carrobbio;Milano;0;bcad;0|0|0
+135099343;1490000;145;3;2;4;1;R;Trilocale;45.47390;9.18200;Via Legnano;Lanza;Milano;0;btcagi;0|0|0
+135099409;360000;65;2;1;6;1;O;Bilocale;45.46960;9.23520;Via Ajaccio;Città Studi;Milano;0;bc;0|0|0
+135099423;329000;99;3;2;T/ 1/ 2;0;N;Trilocale;45.50380;9.24490;Via Vittorio Bottego;Crescenzago;Milano;0;td;0|0|0
+135099475;995000;96;3;2;S/ 2;1;O;Trilocale;45.46930;9.15200;Via Vittoria Colonna;Amendola - Buonarroti;Milano;0;bcad;0|0|0
+135099523;855000;95;3;2;2;0;B;Attico;45.45890;9.17970;Via Gian Giacomo Mora;Carrobbio;Milano;0;tad;0|0|0
+135099573;259000;52;2;1;2;1;O;Appartamento;45.49035;9.21783;Viale Monza;Pasteur;Milano;1;ba;0|0|0
+135099585;1490000;130;3;3;4;1;O;Trilocale;45.47870;9.18720;Via Marsala;Moscova;Milano;0;btad;0|0|0
+135099591;1480000;205;5;2;7;1;B;Attico;45.45500;9.16620;Via Savona;Solari;Milano;0;btcd;0|0|0
+135099761;290000;100;4;2;1;1;O;Quadrilocale;45.43720;9.21180;Via Cassano d'Adda;Corvetto;Milano;0;bcasd;0|0|0
+135099777;3000000;350;;;11;0;;Appartamento;45.47860;9.20920;Corso Buenos Aires;Buenos Aires;Milano;0;t;0|0|0
+135100037;570000;108;3;2;1;1;B;Trilocale;45.46230;9.14110;Via Desenzano , 11;Gambara;Milano;0;bcjd;0|0|0
+135100095;515000;75;2;1;T;1;B;Bilocale;45.47670;9.21772;Via Plinio;Città Studi;Milano;0;ap;0|0|0
+135100177;90000;35;1;1;2;0;B;Monolocale;45.44450;9.26350;Via Elio Vittorini;Ponte Lambro;Milano;0;i;0|0|0
+135100253;185000;45;2;1;1;0;O;Bilocale;45.49790;9.14190;Viale Carlo Espinasse;Certosa;Milano;0;bci;0|0|0
+135100325;239000;45;2;1;1;0;O;Bilocale;45.50120;9.17600;Via Giacinto Collegno;Dergano;Milano;0;d;0|0|0
+135100941;750000;80;3;2;5;1;O;Trilocale;45.47870;9.18980;Via Castelfidardo;Moscova;Milano;0;ai;0|0|0
+135101059;649000;125;4;2;R/ 1;1;B;Quadrilocale;45.46850;9.23610;Via Francesco Cucchi;Argonne - Corsica;Milano;0;bcad;0|0|0
+135101547;1700000;185;4;2;3;0;O;Quadrilocale;45.45030;9.17580;Via Magolfa;Navigli - Darsena;Milano;0;ad;0|0|0
+135101907;4200000;291;5+;3;4;1;O;Attico;45.46650;9.20240;Via Conservatorio;Palestro;Milano;0;bca;0|0|0
+135102041;405000;46;2;1;6;1;N;Bilocale;45.48420;9.19720;Via Giovanni Battista Pirelli;Melchiorre Gioia;Milano;0;bca;0|0|0
+135102169;204000;54;2;1;T;1;B;Bilocale;45.50460;9.23884;Via Cesare Arici, 28;Crescenzago;Milano;0;;0|0|0
+135102651;395000;98;3;2;T;0;O;Loft;45.44660;9.16390;Via Eugenio Villoresi;Navigli - Darsena;Milano;0;ad;0|0|0
+135102655;790000;60;2;1;1;1;B;Bilocale;45.46740;9.18590;Via Dei Bossi;Duomo;Milano;0;a;0|0|0
+135102707;990000;190;4;3;8;1;B;Quadrilocale;45.50260;9.19810;Viale Fulvio Testi;Istria;Milano;0;bcad;0|0|0
+135102993;4520000;310;5;3;7;1;R;Appartamento;45.47800;9.18460;Largo La Foppa;Moscova;Milano;0;btcd;0|0|0
+135103531;445000;80;2;1;R;1;B;Bilocale;45.47430;9.14750;Via Filippo Carcano;Monte Rosa - Lotto;Milano;0;cad;0|0|0
+135103581;259000;75;2;1;R;1;O;Bilocale;45.42740;9.20690;Via Fryderyk Chopin;Vigentino - Fatima;Milano;0;bca;0|0|0
+135103663;219000;46;1;1;R;1;;Monolocale;45.44960;9.14900;Via Tito Vignoli;Giambellino;Milano;0;;0|0|0
+135103735;850000;110;4;2;2;1;O;Quadrilocale;45.48200;9.17310;Via Luca Signorelli;Paolo Sarpi;Milano;0;btag;0|0|0
+135104149;335000;47;2;1;7/ 9;1;B;Bilocale;45.44340;9.21690;Corso Lodi;Lodi - Brenta;Milano;0;ai;0|0|0
+135104541;499000;89;3;2;R;1;O;Trilocale;45.49170;9.16460;Via Generale Giuseppe Govone;Cenisio;Milano;0;;0|0|0
+135104621;365000;50;2;1;2;1;O;Bilocale;45.45300;9.17190;Via Vigevano;Navigli - Darsena;Milano;0;bcd;0|0|0
+135104775;218000;41;2;1;2;1;B;Bilocale;45.50760;9.20740;Via Comune Antico;Greco - Segnano;Milano;0;cad;0|0|0
+135104793;1050000;190;5+;3+;3;1;B;Appartamento;45.49310;9.20770;Via Gianfranco Zuretti;Cascina dei Pomi;Milano;0;ba;0|0|0
+135104809;550000;80;3;1;1;1;O;Trilocale;45.48200;9.17140;Via Giovanni Battista Bertini;Paolo Sarpi;Milano;0;bc;0|0|0
+135104907;7900000;330;5+;3+;4;1;O;Appartamento;45.47860;9.18840;Via Solferino;Moscova;Milano;0;ba;0|0|0
+135104909;995000;170;5;2;7;1;R;Appartamento;45.46530;9.22350;Viale Campania;Plebisciti - Susa;Milano;0;bcjd;0|0|0
+135104969;229000;45;2;1;2;1;O;Bilocale;45.45030;9.12640;Via Angelo Inganni;Lorenteggio;Milano;0;bca;0|0|0
+135105099;69000;28;1;1;S;0;O;Monolocale;45.50350;9.20890;Via Felice Romani;Greco - Segnano;Milano;0;ai;0|0|0
+135105295;229000;45;2;1;2;1;;Bilocale;45.45030;9.12640;Via Angelo Inganni;Lorenteggio;Milano;0;t;0|0|0
+135105535;159000;35;1;1;3;1;R;Monolocale;45.51130;9.17790;Via Privata Cesare Vignati;Affori;Milano;0;bd;0|0|0
+135105653;310000;76;3;1;1;1;O;Appartamento;45.43200;9.24266;Via Rogoredo;Santa Giulia;Milano;1;a;0|0|0
+135105691;195000;83;3;1;1;1;B;Trilocale;45.46020;9.09829;Via delle Forze Armate;Baggio;Milano;0;ba;0|0|0
+135105745;369000;100;3;1;6;1;B;Trilocale;45.51630;9.20310;Viale Giovanni Suzzani;Niguarda;Milano;0;bcd;0|0|0
+135106261;230000;57;2;1;1;1;;Bilocale;45.45100;9.20340;CORSO LODI, 4;Porta Romana - Medaglie d'Oro;Milano;0;d;0|0|0
+135106461;595000;105;3;2;2;1;B;Trilocale;45.48560;9.20960;Piazza Caiazzo;Centrale;Milano;0;bcd;0|0|0
+135106833;645000;92;3;2;S/ 3;1;O;Trilocale;45.46980;9.22810;Via Cesare Tallone;Città Studi;Milano;0;bcad;0|0|0
+135106907;270000;56;2;1;T;0;B;Bilocale;45.44470;9.16730;Viale Romolo, 5;Navigli - Darsena;Milano;0;i;0|0|0
+135106991;280000;77;3;1;1;0;B;Trilocale;45.47290;9.25140;Via Camillo e Otto Cima 39/B;Lambrate;Milano;0;bc;0|0|0
+135106995;185000;40;1;1;2;1;O;Monolocale;45.43680;9.21140;Via Marco D'Agrate 33;Corvetto;Milano;0;a;0|0|0
+135107427;728000;96;3;2;2;1;O;Trilocale;45.44660;9.16030;Via Giovanni Pastorelli, 16;Navigli - Darsena;Milano;0;tcd;0|0|0
+135107471;229000;32;2;1;R;1;O;Bilocale;45.44880;9.16330;Ripa di Porta Ticinese;Navigli - Darsena;Milano;0;ca;0|0|0
+135107491;249000;35;1;1;S;1;O;Monolocale;45.47860;9.17230;Via Francesco Melzi d'Eril;Paolo Sarpi;Milano;0;a;0|0|0
+135107501;275000;48;2;1;4;1;B;Bilocale;45.44120;9.19060;Via Corrado II il Salico;Ripamonti - Fondazione Prada;Milano;0;ta;0|0|0
+135107735;1750000;280;5+;2;6;1;B;Attico;45.48340;9.21120;Via Saverio Mercadante;Buenos Aires;Milano;0;btcd;0|0|0
+135107841;229000;64;3;1;3;0;O;Trilocale;45.51870;9.17225;Via Privata Publio Rutilio Rufo;Affori;Milano;0;;0|0|0
+135107905;425000;60;2;1;4;1;O;Bilocale;45.47650;9.20370;Via Panfilo Castaldi;Porta Venezia;Milano;0;a;0|0|0
+135108599;585000;145;4;2;4;1;B;Quadrilocale;45.43840;9.21000;Via Cassano d'Adda;Corvetto;Milano;0;tcad;0|0|0
+135109085;565000;134;3;2;2;0;O;Trilocale;45.46470;9.23040;Via Lomellina;Argonne - Corsica;Milano;0;btad;0|0|0
+135109189;319000;53;2;1;4;0;B;Bilocale;45.47780;9.21220;Via Francesco Redi;Morgagni;Milano;0;i;0|0|0
+135109267;309000;82;3;1;2;1;O;Trilocale;45.44640;9.24180;Via Oreste Salomone;Viale Ungheria - Mecenate;Milano;0;ba;0|0|0
+135109275;219000;55;2;1;T;1;O;Bilocale;45.49740;9.13300;Via Lucilio Gaio;Certosa;Milano;0;cad;0|0|0
+135109447;2650000;187;5+;2;2;1;B;Appartamento;45.47190;9.16980;Via Giuseppe Revere;Vincenzo Monti;Milano;0;bc;0|0|0
+135110249;456000;81;3;1;3;1;B;Trilocale;45.45680;9.22360;Viale Molise;Martini - Insubria;Milano;0;bcd;0|0|0
+135110271;265000;65;2;1;R;0;O;Bilocale;45.44620;9.12555;via Lorenteggio;Giambellino;Milano;0;bca;0|0|0
+135110301;748000;107;2;2;2;0;O;Bilocale;45.48640;9.18760;Via Pastrengo;Isola;Milano;0;bcad;0|0|0
+135110337;329000;105;3;1;1;1;R;Trilocale;45.51980;9.17273;Via Gaeta;Affori;Milano;0;bc;0|0|0
+135110519;375000;100;3;2;T;1;O;Trilocale;45.41460;9.16310;Via della Chiesa Rossa;Gratosoglio;Milano;0;taji;0|0|0
+135110535;490000;143;4;1;1;1;B;Quadrilocale;45.51810;9.17110;Via Alessandro Astesani;Affori;Milano;0;ad;0|0|0
+135110809;192000;54;2;1;3;1;B;Bilocale;45.50260;9.17857;Via Giuseppe Cesare Abba;Dergano;Milano;0;bai;0|0|0
+135110857;560000;124;3;2;S/ 4;1;B;Trilocale;45.45370;9.14170;Via Mario Donati;Tripoli - Soderini;Milano;0;cg;0|0|0
+135110925;280000;65;2;1;R;0;O;Bilocale;45.43170;9.18195;Via Ferdinand Lassalle;Chiesa Rossa;Milano;0;;0|0|0
+135110927;320000;110;4;2;3;0;B;Quadrilocale;45.42780;9.17470;Via Beato Padre Pio da Pietrelcina;Chiesa Rossa;Milano;0;bca;0|0|0
+135111311;850000;84;3;1;4;1;B;Trilocale;45.48140;9.18972;Via Carlo de Cristoforis 12;Garibaldi - Corso Como;Milano;0;bad;0|0|0
+135111347;365000;75;2;1;4;1;B;Bilocale;45.49040;9.21240;Via Pietro Marocco;Pasteur;Milano;0;bcad;0|0|0
+135111659;309000;70;2;1;3;1;B;Bilocale;45.43220;9.20270;Via Val di Sole;Vigentino - Fatima;Milano;0;a;0|0|0
+135111681;1100000;165;5;2;3;1;B;Appartamento;45.45620;9.21610;Via Maestri Campionesi;Cadore;Milano;0;btcagd;0|0|0
+135111755;400000;95;3;1;8;1;R;Trilocale;45.44120;9.16580;Via Franco Russoli;Famagosta;Milano;0;bcad;0|0|0
+135111865;450000;70;2;1;1;1;B;Bilocale;45.45360;9.18434;Via Marco Burigozzo;Ticinese;Milano;0;ti;0|0|0
+135112081;350000;70;2;2;T;1;B;Bilocale;45.49170;9.20600;Via Edolo;Cascina dei Pomi;Milano;0;ai;0|0|0
+135112371;849000;140;3;3;R;0;O;Loft;45.44610;9.15330;via Pestalozzi;Barona;Milano;0;;0|0|0
+135113417;1399000;235;5+;3;2;1;B;Appartamento;45.48420;9.20700;Via Domenico Scarlatti;Centrale;Milano;0;bcad;0|0|0
+135113427;549000;80;3;1;2;1;B;Trilocale;45.48420;9.20700;Via Domenico Scarlatti;Centrale;Milano;0;bcad;0|0|0
+135113449;395000;43;1;1;1;0;O;Monolocale;45.45150;9.17460;Ripa Di Porta Ticinese;Navigli - Darsena;Milano;0;btai;0|0|0
+135123863;2350000;235;5+;3;6;1;O;Appartamento;45.46690;9.21460;Via Fratelli Bronzetti;Indipendenza;Milano;0;bcd;0|0|0
+135123931;800000;90;3;1;4;1;O;Trilocale;45.47680;9.20300;Via Panfilo Castaldi;Porta Venezia;Milano;0;btcad;0|0|0
+135124161;319000;82;2;1;R;1;R;Bilocale;45.48710;9.21180;Via Giulio e Corrado Venini;Centrale;Milano;0;cd;0|0|0
+135124505;330000;60;2;1;R;0;B;Bilocale;45.48640;9.21310;Via Montepulciano;Centrale;Milano;0;bcai;0|0|0
+135124529;980000;135;3;2;6;1;B;Trilocale;45.45980;9.15810;Via Egadi;Dezza;Milano;0;bcd;0|0|0
+135124807;515000;91;3;1;T;0;O;Loft;45.44250;9.20938;Via calabiana arciv. 1/A;Ripamonti - Fondazione Prada;Milano;0;ai;0|0|0
+135124813;760000;85;2;1;3;1;O;Bilocale;45.46480;9.16790;Via Matteo Bandello;San Vittore;Milano;0;bci;0|0|0
+135124823;310000;53;2;1;4;0;B;Bilocale;45.45110;9.19458;Viale Bligny;Bocconi;Milano;0;cai;0|0|0
+135124853;480000;90;3;2;4;1;O;Trilocale;45.49870;9.18700;Via Valassina;Dergano;Milano;0;bcd;0|0|0
+135125143;468000;97;3;1;S/ 4;1;O;Trilocale;45.49410;9.14570;Via Dario Niccodemi;Certosa;Milano;0;btcad;0|0|0
+135125351;370000;45;2;1;R;1;;Bilocale;45.45600;9.20411;Viale Emilio Caldara 32;Porta Romana - Medaglie d'Oro;Milano;0;;0|0|0
+135125963;840000;140;3;2;2;1;B;Trilocale;45.49070;9.20310;Via Giovanni Schiaparelli;Centrale;Milano;0;bcd;0|0|0
+135126003;425000;78;2;1;5;1;B;Bilocale;45.48780;9.22090;Via Andrea Costa;Pasteur;Milano;0;tc;0|0|0
+135126169;1790000;160;4;2;1;1;O;Quadrilocale;45.48150;9.18539;Viale Pasubio;Garibaldi - Corso Como;Milano;0;b;0|0|0
+135126209;1350000;120;4;3;1;1;O;Quadrilocale;45.45920;9.17250;Via Ariberto;Corso Genova;Milano;0;cd;0|0|0
+135126337;259000;45;2;1;R;1;B;Bilocale;45.44070;9.15570;Via Bonaventura Zumbini;Barona;Milano;0;ai;0|0|0
+135126519;625000;95;3;1;3;1;B;Trilocale;45.47730;9.21698;Viale Abruzzi;Buenos Aires;Milano;0;b;0|0|0
+135126605;479000;98;3;;T/ 1;1;B;Trilocale;45.43910;9.18660;Via Leopoldo Marchetti;Pezzotti - Meda;Milano;0;bcd;0|0|0
+135126679;1590000;120;3;2;5;1;R;Trilocale;45.46930;9.17290;via Leopardi 25;Vincenzo Monti;Milano;0;bci;0|0|0
+135126767;595000;95;3;1;2;1;B;Trilocale;45.47680;9.20740;Corso Buenos Aires;Buenos Aires;Milano;0;bcd;0|0|0
+135127109;960000;107;3;1;2;1;N;Trilocale;45.46000;9.18590;Via Olmetto;Carrobbio;Milano;0;bcad;0|0|0
+135127197;389000;100;4;1;5;1;R;Attico;45.51870;9.19360;Via Palanzone;Niguarda;Milano;0;tcd;0|0|0
+135127213;500000;55;2;1;5;1;O;Bilocale;45.48240;9.18460;Via Nino Bonnet;Garibaldi - Corso Como;Milano;0;cad;0|0|0
+135127515;205000;50;2;1;2;0;O;Bilocale;45.43800;9.15420;Via Santa Rita da Cascia;Famagosta;Milano;0;bad;0|0|0
+135127739;299000;70;3;1;1;1;O;Trilocale;45.44100;9.12970;Via Lodovico il Moro;Tre Castelli - Faenza;Milano;0;cad;0|0|0
+135127795;449000;136;4;2;2;0;;Quadrilocale;45.48940;9.21010;Viale Brianza;Pasteur;Milano;0;c;0|0|0
+135127801;890000;120;3;2;5;1;O;Trilocale;45.48510;9.21430;Via Giovanni Pierluigi da Palestrina;Buenos Aires;Milano;0;btcad;0|0|0
+135127921;268000;50;2;1;2;1;O;Bilocale;45.43290;9.17730;Via Anna Neera;Cermenate - Abbiategrasso;Milano;0;bai;0|0|0
+135128447;610000;109;3;1;2;1;R;Trilocale;45.45200;9.17770;Alzaia Naviglio Pavese;Navigli - Darsena;Milano;0;bd;0|0|0
+135128755;360000;44;1;1;1;1;O;Monolocale;45.45770;9.17270;Via Cesare da Sesto;Corso Genova;Milano;0;ca;0|0|0
+135128807;1350000;134;4;2;4;1;O;Quadrilocale;45.47920;9.18260;via Pinamonte da Vimercate 7;Moscova;Milano;0;bcagd;0|0|0
+135128931;184000;45;2;1;3;0;O;Bilocale;45.49970;9.18359;Via Carlo Imbonati;Dergano;Milano;0;ai;0|0|0
+135129095;449000;69;;;4;0;B;Appartamento;45.45760;9.16020;Via Vincenzo Foppa;Solari;Milano;0;bd;0|0|0
+135129291;900000;110;3;2;1;0;O;Trilocale;45.45190;9.20470;Via Lodovico Muratori;Porta Romana - Medaglie d'Oro;Milano;0;tai;0|0|0
+135129365;325000;55;2;1;5;1;O;Bilocale;45.49100;9.16140;Via Francesco Caracciolo;Cenisio;Milano;0;cad;0|0|0
+135129923;1120000;140;4;2;4;1;O;Quadrilocale;45.47440;9.20880;Via Melzo;Porta Venezia;Milano;0;cad;0|0|0
+135130003;968000;117;3;2;2;1;R;Trilocale;45.47380;9.20820;Via Lambro;Porta Venezia;Milano;0;btcd;0|0|0
+135130215;415000;52;2;1;2;1;N;Bilocale;45.45310;9.20790;Via Pier Lombardo;Porta Romana - Medaglie d'Oro;Milano;0;bad;0|0|0
+135130243;450000;105;3;1;R;1;R;Trilocale;45.48030;9.22000;Via Donatello;Città Studi;Milano;0;cd;0|0|0
+135130399;850000;95;3;2;1;1;O;Trilocale;45.47300;9.21310;Via Rosolino Pilo;Porta Venezia;Milano;0;cad;0|0|0
+135130439;550000;45;3;1;4;1;O;Trilocale;45.47460;9.18363;Corso Garibaldi;Lanza;Milano;0;i;0|0|0
+135130573;879000;145;4;1;3;1;B;Quadrilocale;45.48260;9.17718;Via Giovanni Battista Niccolini;Paolo Sarpi;Milano;0;bc;0|0|0
+135130859;679000;90;3;1;6;1;B;Trilocale;45.45600;9.20410;Viale Emilio Caldara;Porta Romana - Medaglie d'Oro;Milano;0;bca;0|0|0
+135130925;239000;75;2;1;5;1;R;Bilocale;45.50110;9.18800;Via Valassina;Dergano;Milano;0;bt;0|0|0
+135130975;365000;80;3;1;2;1;O;Trilocale;45.43680;9.21140;Via Marco D'Agrate 33;Corvetto;Milano;0;a;0|0|0
+135131125;2550000;235;5+;3;4;1;O;Appartamento;45.47660;9.16980;Via Giovanni Gherardini;Arco della Pace;Milano;0;btcad;0|0|0
+135131155;629000;105;3;1;4;1;O;Trilocale;45.44920;9.17980;Corso San Gottardo;Corso San Gottardo;Milano;0;bi;0|0|0
+135131183;285000;43;2;1;R;1;O;Bilocale;45.47850;9.20400;Via Felice Casati;Buenos Aires;Milano;0;;0|0|0
+135131227;450000;146;5;3;4;1;B;Appartamento;45.45260;9.06720;via Luciano Bianciardi;Muggiano;Milano;0;btcg;0|0|0
+135131609;1250000;160;3;1;S/ 3;1;O;Trilocale;45.48070;9.20600;Via Ruggero Boscovich;Buenos Aires;Milano;0;bcad;0|0|0
+135131865;225000;65;2;1;6;1;B;Attico;45.51020;9.25370;Via Palmanova;Crescenzago;Milano;0;ba;0|0|0
+135132319;720000;77;2;1;1;0;B;Appartamento;45.47911;9.18453;Via Varese;Moscova;Milano;1;ba;0|0|0
+135133431;278000;40;2;1;2;1;O;Bilocale;45.48130;9.20870;Via Vitruvio;Buenos Aires;Milano;0;ai;0|0|0
+135133455;189000;41;1;1;1;1;O;Monolocale;45.43680;9.21140;Via Marco D'Agrate 33;Corvetto;Milano;0;ba;0|0|0
+135133683;515000;65;2;1;2;1;B;Bilocale;45.47100;9.15610;Via Tiziano;Pagano;Milano;0;ba;0|0|0
+135133857;235000;53;2;1;1;1;O;Bilocale;45.43680;9.21140;Via Marco D'Agrate 33;Corvetto;Milano;0;a;0|0|0
+135133859;345000;58;2;1;T;1;O;Bilocale;45.47890;9.18060;Viale Montello 18/A;Arena;Milano;0;a;0|0|0
+135134121;240000;33;2;1;2;0;O;Bilocale;45.45960;9.13480;Via Raimondo Montecuccoli;Bande Nere;Milano;0;btcai;0|0|0
+135134157;540000;80;2;1;1;0;O;Bilocale;45.45320;9.16572;Via novi 3;Solari;Milano;0;tad;0|0|0
+135134601;559000;81;2;1;3;1;B;Bilocale;45.47780;9.20020;Via Panfilo Castaldi;Repubblica;Milano;0;;0|0|0
+135134803;960000;101;4;2;3;1;O;Quadrilocale;45.45590;9.17544;Via Gaudenzio Ferrari, 3;Corso Genova;Milano;0;b;0|0|0
+135134901;450000;47;2;1;4;1;O;Bilocale;45.45680;9.20020;Via Alfonso La Marmora;Quadronno - Crocetta;Milano;0;;0|0|0
+135134987;290000;70;3;1;8;1;B;Trilocale;45.42570;9.17890;Via dei Missaglia;Chiesa Rossa;Milano;0;tc;0|0|0
+135135057;279000;65;3;1;R;0;O;Trilocale;45.49870;9.20320;Via Dario Papa;Maggiolina;Milano;0;ad;0|0|0
+135135069;510000;101;3;2;3;1;O;Trilocale;45.50030;9.20760;Via Emilio De Marchi;Maggiolina;Milano;0;bci;0|0|0
+135135085;550000;55;2;1;R;1;N;Bilocale;45.46000;9.18590;Via Olmetto;Carrobbio;Milano;0;c;0|0|0
+135135151;176000;36;1;1;R;1;O;Monolocale;45.43680;9.21140;Via Marco D'Agrate 33;Corvetto;Milano;0;ta;0|0|0
+135135233;340000;62;2;1;2;0;B;Bilocale;45.45990;9.13720;Via Bartolomeo d'Alviano, 75;Bande Nere;Milano;0;cd;0|0|0
+135135441;550000;100;3;1;5;1;R;Trilocale;45.45450;9.17320;Viale Gorizia;Navigli - Darsena;Milano;0;i;0|0|0
+135135491;540000;66;2;1;2;1;O;Bilocale;45.47710;9.20190;Via Panfilo Castaldi;Porta Venezia;Milano;0;cd;0|0|0
+135135667;299000;31;1;1;1;1;O;Monolocale;45.48520;9.21550;Corso Buenos Aires;Buenos Aires;Milano;0;a;0|0|0
+135136341;769000;100;4;2;4;1;O;Quadrilocale;45.47970;9.20540;Via Lodovico Settala;Buenos Aires;Milano;0;ca;0|0|0
+135136415;190000;43;2;1;R;1;O;Bilocale;45.43680;9.21140;Via Marco D'Agrate 33;Corvetto;Milano;0;ta;0|0|0
+135136865;1780000;162;4;2;3;1;O;Quadrilocale;45.47790;9.18590;via della Moscova 46;Moscova;Milano;0;bcagi;0|0|0
+135136987;485000;60;3;1;7;1;O;Trilocale;45.48160;9.19580;Viale della Liberazione;Porta Nuova;Milano;0;cai;0|0|0
+135137075;450000;110;3;2;3;1;O;Trilocale;45.42500;9.20770;Via Federico Chopin, 83;Vigentino - Fatima;Milano;0;bcd;0|0|0
+135137295;460000;82;3;1;1;1;O;Trilocale;45.49220;9.21480;Via Nino Oxilia;Pasteur;Milano;0;bca;0|0|0
+135137345;1020000;116;3;2;3;1;N;Trilocale;45.48330;9.19840;Via Generale Gustavo Fara;Centrale;Milano;0;tcd;0|0|0
+135137637;199000;73;2;1;T;1;O;Bilocale;45.42560;9.20170;Via Fra' Riccardo Pampuri;Vigentino - Fatima;Milano;0;ai;0|0|0
+135137699;175000;35;1;1;T;1;B;Monolocale;45.44000;9.20039;Via Serio;Ripamonti - Fondazione Prada;Milano;0;;0|0|0
+135137741;339000;60;2;1;4;1;B;Bilocale;45.45070;9.21867;Via TITO LIVIO 26;Lodi - Brenta;Milano;0;bcj;0|0|0
+135137743;270000;65;2;1;4;1;O;Bilocale;45.44230;9.22681;Via Francesco Martinengo;Bologna - Sulmona;Milano;0;ba;0|0|0
+135137779;89000;25;1;1;3;0;B;Monolocale;45.50560;9.24460;Via Giovanni da Verrazzano;Crescenzago;Milano;0;bai;0|0|0
+135137957;470000;125;2;2;;0;B;Bilocale;45.43810;9.14526;Via Bari;Tre Castelli - Faenza;Milano;0;ba;0|0|0
+135138023;389500;63;2;1;1;1;O;Bilocale;45.47850;9.20400;Via Felice Casati;Buenos Aires;Milano;0;;0|0|0
+135138027;359000;50;2;1;3;1;N;Bilocale;45.48930;9.16950;Piazza Giovanni Perego;Cenisio;Milano;0;bcad;0|0|0
+135138057;290000;55;2;1;1;0;B;Bilocale;45.44110;9.19130;Via dei Fontanili;Ripamonti - Fondazione Prada;Milano;0;bad;0|0|0
+135138061;557000;70;2;1;1;0;O;Bilocale;45.47920;9.17380;Via Luigi Canonica;Arena;Milano;0;btcai;0|0|0
+135138065;570000;100;3;2;3;1;O;Trilocale;45.50120;9.18800;Via Valassina;Dergano;Milano;0;cad;0|0|0
+135138325;298000;100;3;1;2;1;R;Trilocale;45.50210;9.24303;VIA PALMANOVA;Crescenzago;Milano;0;bc;0|0|0
+135138367;883500;131;3;2;T/ 1;1;O;Trilocale;45.47850;9.20400;Via Felice Casati;Buenos Aires;Milano;0;bsd;0|0|0
+135138381;330000;50;2;1;2;1;O;Bilocale;45.48870;9.16290;Via Principe Eugenio;Cenisio;Milano;0;bci;0|0|0
+135138525;159000;45;2;1;3;0;B;Bilocale;45.50560;9.24460;Via Giovanni da Verrazzano;Crescenzago;Milano;0;bai;0|0|0
+135138541;339000;86;3;1;4;1;O;Trilocale;45.52660;9.20524;Via Arezzo;Bignami - Ponale;Milano;0;bca;0|0|0
+135138663;238000;40;2;1;3;1;R;Bilocale;45.45190;9.18300;Viale Col di Lana;Corso San Gottardo;Milano;0;ad;0|0|0
+135138809;270750;57;2;1;R;1;O;Bilocale;45.47850;9.20400;Via Felice Casati;Buenos Aires;Milano;0;i;0|0|0
+135138811;460000;85;3;1;1;1;O;Trilocale;45.49150;9.21360;Via Nino Oxilia;Pasteur;Milano;0;bcad;0|0|0
+135138917;238000;40;2;1;3;1;R;Bilocale;45.45210;9.18670;Piazzale di Porta Lodovica;Ticinese;Milano;0;ad;0|0|0
+135139209;220000;73;2;1;T;0;O;Bilocale;45.43150;9.20550;Via Ermanno Wolf-Ferrari;Vigentino - Fatima;Milano;0;ca;0|0|0
+135139507;1650000;297;5+;3+;;0;O;Villa unifamiliare;45.48850;9.23146;via Privata Antonio Picozzi;Casoretto;Milano;0;btca;0|0|0
+135139533;355000;60;3;1;2;1;O;Trilocale;45.48240;9.23770;Via Giovanni Battista Viotti;Città Studi;Milano;0;ba;0|0|0
+135139679;365000;49;2;1;1;0;B;Bilocale;45.48880;9.19343;Via Pola;Isola;Milano;0;ba;0|0|0
+135139781;249000;60;2;1;T;0;O;Bilocale;45.47100;9.24210;Via Ortica;Ortica;Milano;0;ad;0|0|0
+135140021;420000;80;3;1;7;1;O;Trilocale;45.49320;9.20578;Via Gaetano Braga;Cascina dei Pomi;Milano;0;bcd;0|0|0
+135140559;610000;80;3;1;5;1;O;Trilocale;45.45670;9.21732;Viale Umbria;Martini - Insubria;Milano;0;a;0|0|0
+135140843;565000;161;3;3;T;1;O;Loft;45.45520;9.21250;Via Comelico;Cadore;Milano;0;cai;0|0|0
+135141045;450000;72;3;1;T;1;O;Trilocale;45.46610;9.21410;Via Mameli, 11;Indipendenza;Milano;0;d;0|0|0
+135141535;1900000;100;3;2;2;1;O;Trilocale;45.48290;9.18840;Via Vincenzo Capelli;Garibaldi - Corso Como;Milano;0;tca;0|0|0
+135141671;309000;50;2;1;1;1;O;Bilocale;45.47080;9.23080;Via Aselli, 18;Città Studi;Milano;0;ca;0|0|0
+135141785;305000;46;2;1;3;1;O;Bilocale;45.44170;9.15360;Via Ettore Ponti;Barona;Milano;0;tca;0|0|0
+135141971;260000;50;2;1;7;1;O;Bilocale;45.42510;9.20270;Via Fra' Riccardo Pampuri;Vigentino - Fatima;Milano;0;tcai;0|0|0
+135142321;470000;110;3;2;1;1;B;Trilocale;45.46480;9.14290;Piazzale Veronica Gambara;Gambara;Milano;0;btcd;0|0|0
+135142325;2980000;188;4;2;6;1;O;Attico;45.45500;9.19760;Corso di Porta Romana;Quadronno - Crocetta;Milano;0;btcad;0|0|0
+135143153;1520000;134;4;2;1;1;B;Quadrilocale;45.46850;9.20640;Via Ippolito Pindemonte;Piave - Tricolore;Milano;0;cd;0|0|0
+135143377;285000;66;2;1;6;1;B;Bilocale;45.42630;9.20450;Via Dei Guarneri;Vigentino - Fatima;Milano;0;bcai;0|0|0
+135143381;260000;60;2;1;3;1;B;Bilocale;45.44060;9.22350;Corso Lodi;Corvetto;Milano;0;bci;0|0|0
+135143599;415000;50;2;1;2;1;N;Mansarda;45.45330;9.21360;Viale Cirene;Cadore;Milano;0;ca;0|0|0
+135143635;350000;100;3;1;T;1;B;Trilocale;45.44360;9.22520;Via Domenico Veneziano;Bologna - Sulmona;Milano;0;c;0|0|0
+135147309;295000;62;2;1;4;1;O;Bilocale;45.44340;9.22632;Via Del Castagno;Bologna - Sulmona;Milano;0;;0|0|0
+135152505;255000;40;2;1;S;1;O;Bilocale;45.46380;9.15050;Via dei Gracchi;Frua;Milano;0;i;0|0|0
+135152611;273000;52;2;1;R;1;O;Bilocale;45.47420;9.22690;Via Luigi Mangiagalli;Città Studi;Milano;0;i;0|0|0
+135152629;499000;56;2;1;2;0;O;Appartamento;45.47466;9.20937;Bastioni di Porta Venezia;Palestro;Milano;1;b;0|0|0
+135152673;319000;82;3;1;R;1;R;Trilocale;45.48710;9.21180;Via Giulio e Corrado Venini;Centrale;Milano;0;cd;0|0|0
+135152917;349000;50;2;1;1;1;O;Bilocale;45.46480;9.13990;Via Jacopo Palma;Gambara;Milano;0;ta;0|0|0
+135153247;175000;58;2;1;3;1;B;Bilocale;45.52720;9.17530;Via Luigi Angeloni;Bruzzano;Milano;0;bcad;0|0|0
+135153725;215000;46;2;1;3;1;R;Bilocale;45.45270;9.14570;Via Lorenteggio, 53;Giambellino;Milano;0;ba;0|0|0
+135153833;198000;70;3;1;T;1;O;Trilocale;45.43680;9.21350;Via Marco d'Agrate;Corvetto;Milano;0;ad;0|0|0
+135154135;825000;120;3;2;1;1;N;Trilocale;45.50130;9.19980;Via Tullo Morgagni;Maggiolina;Milano;0;tc;0|0|0
+135154189;750000;108;3;2;T;1;N;Trilocale;45.47880;9.20730;Via Alessandro Tadino;Buenos Aires;Milano;0;btcaji;0|0|0
+135154289;281000;77;2;1;4;1;B;Bilocale;45.50250;9.24260;Via Madre Anna Eugenia Picco;Crescenzago;Milano;0;bcai;0|0|0
+135154399;279000;41;2;1;3;1;N;Bilocale;45.44270;9.15510;Via Ambrogio Binda;Barona;Milano;0;ai;0|0|0
+135154463;205000;75;2;1;2;0;B;Bilocale;45.52890;9.17210;Via Antonio Oroboni;Bruzzano;Milano;0;bcd;0|0|0
+135154527;698000;90;3;2;3;1;O;Trilocale;45.48080;9.22110;Via Filippino Lippi;Città Studi;Milano;0;bcad;0|0|0
+135154689;110000;30;1;1;7;1;B;Monolocale;45.47000;9.24400;Via Tucidide;Ortica;Milano;0;s;0|0|0
+135155183;348000;60;3;1;2;1;O;Trilocale;45.48240;9.23770;Via Giovanni Battista Viotti;Città Studi;Milano;0;bai;0|0|0
+135155349;585000;113;3;2;1;1;B;Trilocale;45.45490;9.14570;Via Scipione Riva Rocci;Tripoli - Soderini;Milano;0;btcd;0|0|0
+135155601;750000;95;3;1;7;1;O;Appartamento;45.48131;9.22382;Viale Lombardia;Città Studi;Milano;1;ba;0|0|0
+135156291;535000;93;3;1;6;1;O;Trilocale;45.49740;9.14350;Via Baldo degli Ubaldi;Certosa;Milano;0;btc;0|0|0
+135156397;350000;80;3;1;8;1;B;Trilocale;45.45130;9.12690;Via Cascina Corba;Lorenteggio;Milano;0;bcad;0|0|0
+135156975;319000;56;2;1;2;1;O;Bilocale;45.43480;9.17990;Via Nicola Palmieri;Cermenate - Abbiategrasso;Milano;0;ta;0|0|0
+135156977;520000;78;3;1;1;1;O;Appartamento;45.46811;9.22383;Piazzale Susa;Plebisciti - Susa;Milano;1;ba;0|0|0
+135157001;229000;65;3;1;3;0;O;Trilocale;45.51870;9.17225;Via Privata Publio Rutilio Rufo;Affori;Milano;0;;0|0|0
+135157157;490000;77;2;1;S/ 5;1;O;Attico;45.49290;9.15960;Via Mac Mahon;Ghisolfa - Mac Mahon;Milano;0;btcad;0|0|0
+135157195;229000;64;2;1;3;0;B;Bilocale;45.51870;9.17225;Via Privata Publio Rutilio Rufo;Affori;Milano;0;;0|0|0
+135157205;319000;56;2;1;2;1;O;Bilocale;45.43480;9.17990;Via Nicola Palmieri;Cermenate - Abbiategrasso;Milano;0;td;0|0|0
+135157671;220000;35;1;1;3;1;O;Monolocale;45.49550;9.17630;Via Teglio;Farini;Milano;0;c;0|0|0
+135157741;289000;47;2;1;3;1;O;Bilocale;45.49550;9.17630;Via Teglio;Farini;Milano;0;bci;0|0|0
+135157825;350000;79;3;2;7;1;O;Appartamento;45.50754;9.16235;Via Enrico Cosenz;Bovisa;Milano;1;ta;0|0|0
+135157835;4520000;310;5;3;7;1;R;Appartamento;45.47300;9.19200;Via Fatebenefratelli;Turati;Milano;0;btcd;0|0|0
+135157879;610000;87;3;2;2;1;O;Trilocale;45.45790;9.21700;Viale Umbria;Cadore;Milano;0;bcad;0|0|0
+135158597;239000;29;1;1;2;1;O;Monolocale;45.46630;9.21230;Via Pasquale Sottocorno;Indipendenza;Milano;0;ai;0|0|0
+135158615;280000;30;;;3;0;B;Appartamento;45.48180;9.18740;Corso Como;Garibaldi - Corso Como;Milano;1;a;0|0|0
+135158841;840000;107;3;2;S/ 2;1;O;Trilocale;45.45570;9.16270;Via Ambrogio da Fossano Bergognone;Solari;Milano;0;bcd;0|0|0
+135162453;287000;56;2;1;S/ 5;1;O;Bilocale;45.43290;9.17730;Via Anna Neera;Cermenate - Abbiategrasso;Milano;0;bcai;0|0|0
+135167013;290000;71;2;1;T;1;O;Appartamento;45.41795;9.23905;Via San Bernardo;Quintosole - Chiaravalle;Milano;1;b;0|0|0
+135167903;1790000;181;4;3;;1;N;Villa unifamiliare;45.45760;9.16020;Via Vincenzo Foppa;Solari;Milano;0;bcagjd;0|0|0
+135168183;490000;50;2;;R;1;O;Appartamento;45.46069;9.18163;Via San Sisto;Carrobbio;Milano;1;a;0|0|0
+135168555;479000;63;2;1;3;1;O;Appartamento;45.45788;9.21945;Via Vertoiba;Martini - Insubria;Milano;1;b;0|0|0
+135168589;330000;56;2;1;T;1;R;Bilocale;45.45840;9.21950;Via vertoiba, 4;Martini - Insubria;Milano;0;bc;0|0|0
+135168969;125000;40;2;1;2;0;R;Bilocale;45.50610;9.22870;Via Pisino;Gorla;Milano;0;bc;0|0|0
+135169003;470000;100;3;2;2;1;N;Trilocale;45.43070;9.20050;Via Noto;Vigentino - Fatima;Milano;0;btcad;0|0|0
+135169147;1750000;173;4;2;5;1;B;Quadrilocale;45.46160;9.16380;Piazzale Aquileia;Dezza;Milano;0;btcpd;0|0|0
+135169159;190000;68;3;1;3;1;B;Appartamento;45.45935;9.08928;Via Antonio Mosca;Baggio;Milano;1;b;0|0|0
+135169269;229000;50;2;1;4;0;O;Appartamento;45.48937;9.21007;Viale Brianza;Pasteur;Milano;1;;0|0|0
+135169277;199000;117;3;2;;0;R;Villa unifamiliare;45.41890;9.19440;Via Selvanesco;Chiesa Rossa;Milano;0;cd;0|0|0
+135169675;280000;49;2;1;2;1;O;Appartamento;45.52673;9.17639;Via Carlotta Marchionni;Bruzzano;Milano;1;a;0|0|0
+135169677;1600000;160;2;3;R;0;B;Bilocale;45.47030;9.18210;piazza castello;Cadorna - Castello;Milano;0;ca;0|0|0
+135169811;400000;50;2;1;3;1;O;Appartamento;45.44274;9.15510;Via Ambrogio Binda;Barona;Milano;1;a;0|0|0
+135169867;460000;57;2;1;1;1;O;Bilocale;45.48330;9.19660;via Bordoni, 12;Melchiorre Gioia;Milano;0;bas;0|0|0
+135169871;400000;45;2;1;2;1;O;Bilocale;45.48330;9.19660;via Bordoni, 12;Melchiorre Gioia;Milano;0;bcas;0|0|0
+135169881;595000;70;2;1;2;1;O;Bilocale;45.48330;9.19660;via Bordoni, 12;Melchiorre Gioia;Milano;0;;0|0|0
+135169883;700000;86;3;1;1;1;O;Trilocale;45.48330;9.19660;via Bordoni, 12;Melchiorre Gioia;Milano;0;;0|0|0
+135169885;500000;60;2;1;1;1;O;Bilocale;45.48330;9.19660;via Bordoni, 12;Melchiorre Gioia;Milano;0;cas;0|0|0
+135170889;492000;92;4;1;T;0;N;Quadrilocale;45.43850;9.19280;Via Bernardino Verro;Ripamonti - Fondazione Prada;Milano;0;bi;0|0|0
+135170907;2800000;230;5;3;6;1;N;Attico;45.45390;9.15900;Via Stendhal;Solari;Milano;0;btcag;0|0|0
+135173193;85000;35;2;1;1;0;B;Bilocale;45.42400;9.20360;Via Giuseppe Ripamonti;Vigentino - Fatima;Milano;0;ai;0|0|0
+135179251;149000;45;2;1;1;0;R;Bilocale;45.43330;9.14990;Via Boffalora 116;Cantalupa - San Paolo;Milano;0;b;0|0|0
+135179785;248000;65;3;1;S;0;O;Trilocale;45.50800;9.22870;Via Teocrito;Gorla;Milano;0;a;0|0|0
+135179847;395000;63;3;1;4;1;N;Trilocale;45.48910;9.22990;Via Teodosio;Casoretto;Milano;0;b;0|0|0
+135179851;1780000;160;4;2;R;0;O;Quadrilocale;45.47170;9.21034;Via Carlo Poerio, 24;Piave - Tricolore;Milano;0;tjd;0|0|0
+135179955;380000;48;2;1;3;1;B;Bilocale;45.45640;9.18080;Corso di Porta Ticinese;Ticinese;Milano;0;bai;0|0|0
+135180081;440000;85;3;1;1;1;O;Trilocale;45.44240;9.15600;Via Ettore Ponti;Barona;Milano;0;bci;0|0|0
+135180109;380000;46;2;1;3;1;B;Bilocale;45.47680;9.20310;Via Panfilo Castaldi;Porta Venezia;Milano;0;bcai;0|0|0
+135180459;1765000;130;3;2;2;1;O;Trilocale;45.47550;9.15230;Via Ambrogio Spinola;City Life;Milano;0;tcajd;0|0|0
+135180721;249000;52;2;1;8;1;B;Bilocale;45.43720;9.17920;VIA  GIOVANNI DA CERMENATE , 24;Cermenate - Abbiategrasso;Milano;0;a;0|0|0
+135180885;620000;97;3;2;1;0;O;Trilocale;45.48940;9.18220;Via Valtellina;Isola;Milano;0;bt;0|0|0
+135181779;435000;80;2;2;T;1;O;Bilocale;45.48900;9.22080;Via Padova;Pasteur;Milano;0;cai;0|0|0
+135181909;369000;80;3;1;4;1;O;Trilocale;45.42820;9.16840;Via Jan Palach;Cantalupa - San Paolo;Milano;0;bcagi;0|0|0
+135181989;260000;50;2;1;3;1;B;Bilocale;45.49090;9.21570;Via Giulio e Corrado Venini;Pasteur;Milano;0;bcs;0|0|0
+135182065;250000;50;2;1;2;0;B;Bilocale;45.46620;9.23230;Via Negroli;Argonne - Corsica;Milano;0;bd;0|0|0
+135182241;1050000;191;5;2;6;1;O;Appartamento;45.49080;9.23700;Piazzale Udine;Udine;Milano;0;btcad;0|0|0
+135182295;350000;45;2;1;T;1;O;Bilocale;45.47900;9.17810;Via Pietro Giannone;Arena;Milano;0;ai;0|0|0
+135182335;275000;68;2;1;5;1;O;Bilocale;45.42260;9.17910;Via Dei Missaglia;Chiesa Rossa;Milano;0;bcai;0|0|0
+135182575;399000;81;3;2;8;1;B;Trilocale;45.50770;9.16140;Via Enrico Cosenz;Bovisa;Milano;0;btca;0|0|0
+135182595;320000;53;2;1;S/ R;1;O;Bilocale;45.48400;9.22520;Via Antonio Bazzini;Città Studi;Milano;0;cad;0|0|0
+135182669;500000;60;2;1;4;1;O;Bilocale;45.48200;9.18720;Corso Como;Garibaldi - Corso Como;Milano;0;bad;0|0|0
+135182775;295000;53;2;1;R;1;N;Bilocale;45.49720;9.17172;Via Privata Catone;Bovisa;Milano;0;ta;0|0|0
+135182859;599000;70;3;1;T;1;;Trilocale;45.46420;9.19040;Piazza del Duomo;Duomo;Milano;0;cag;0|0|0
+135182863;288000;47;2;1;1;1;O;Bilocale;45.44150;9.16150;Via Santander;Famagosta;Milano;0;bcad;0|0|0
+135182865;520000;61;2;1;1;1;O;Bilocale;45.48310;9.19610;via Bordoni, 8;Melchiorre Gioia;Milano;0;bas;0|0|0
+135183013;730000;88;3;1;1;1;O;Trilocale;45.48310;9.19610;via Bordoni, 8;Melchiorre Gioia;Milano;0;bas;0|0|0
+135183023;695000;84;3;1;1;1;O;Trilocale;45.48310;9.19610;via Bordoni, 8;Melchiorre Gioia;Milano;0;bas;0|0|0
+135183081;645000;77;2;1;1;1;O;Bilocale;45.48310;9.19610;via Bordoni, 8;Melchiorre Gioia;Milano;0;bas;0|0|0
+135183083;490000;59;2;1;1;1;O;Bilocale;45.48310;9.19610;via Bordoni, 8;Melchiorre Gioia;Milano;0;as;0|0|0
+135183109;515000;62;2;1;1;1;O;Bilocale;45.48310;9.19610;via Bordoni, 8;Melchiorre Gioia;Milano;0;as;0|0|0
+135183129;419000;133;5+;2;2;1;B;Appartamento;45.43599;9.14610;Via Davide Campari;Cantalupa - San Paolo;Milano;1;bta;0|0|0
+135183177;329000;75;3;1;4;1;B;Trilocale;45.49420;9.14745;Tavazzano , 16;Certosa;Milano;0;ba;0|0|0
+135183189;595000;120;3;2;3;1;B;Trilocale;45.47270;9.23240;Via Vigilio Inama;Città Studi;Milano;0;bcgd;0|0|0
+135183307;230000;50;2;1;2;1;O;Bilocale;45.42740;9.20618;Via Federico Chopin;Vigentino - Fatima;Milano;0;bcaj;0|0|0
+135183339;309000;62;2;1;2;1;O;Bilocale;45.43930;9.21270;Via Gardone;Corvetto;Milano;0;btcad;0|0|0
+135183643;357000;55;2;1;1;1;O;Bilocale;45.48190;9.19745;Via Gustavo Fara;Melchiorre Gioia;Milano;0;ca;0|0|0
+135183671;1450000;155;4;3;3;1;O;Quadrilocale;45.48340;9.18300;Via Pietro Maroncelli;Garibaldi - Corso Como;Milano;0;bcad;0|0|0
+135183735;319000;56;2;1;2;1;O;Bilocale;45.43480;9.17990;Via Nicola Palmieri;Cermenate - Abbiategrasso;Milano;0;tad;0|0|0
+135183789;850000;130;4;3+;R;1;O;Quadrilocale;45.46140;9.23020;Via Azzo Carbonera;Porta Vittoria;Milano;0;;0|0|0
+135184123;450000;56;2;1;3;1;B;Bilocale;45.48140;9.17900;Via Bramante;Paolo Sarpi;Milano;0;ca;0|0|0
+135184591;156750;50;2;1;S;0;N;Bilocale;45.50490;9.24030;Via Paolo Paruta;Crescenzago;Milano;0;;0|0|0
+135184615;142500;45;2;1;S;0;N;Bilocale;45.50510;9.24040;Via Paolo Paruta;Crescenzago;Milano;0;;0|0|0
+135184635;133000;52;1;1;S;0;N;Monolocale;45.50490;9.24030;Via Paolo Paruta;Crescenzago;Milano;0;;0|0|0
+135184713;166250;54;2;1;S;0;N;Bilocale;45.50490;9.24030;Via Paolo Paruta;Crescenzago;Milano;0;;0|0|0
+135184761;209000;65;2;1;S;0;N;Bilocale;45.50490;9.24030;Via Paolo Paruta;Crescenzago;Milano;0;;0|0|0
+135184819;114000;45;1;1;S;0;N;Monolocale;45.50490;9.24030;Via Paolo Paruta;Crescenzago;Milano;0;;0|0|0
+135184927;585000;141;3;2;S/ 5;1;R;Trilocale;45.49510;9.18420;Viale Stelvio;Farini;Milano;0;bcgd;0|0|0
+135185051;165000;48;2;1;1;1;B;Bilocale;45.50860;9.17060;Via Don Bartolomeo Grazioli;Affori;Milano;0;bca;0|0|0
+135185289;2300000;227;5;3;4;1;B;Attico;45.45290;9.19230;Via Carlo Crivelli;Quadronno - Crocetta;Milano;0;btcd;0|0|0
+135185633;380000;50;2;1;1;1;O;Bilocale;45.48190;9.19745;Via Gustavo Fara;Melchiorre Gioia;Milano;0;a;0|0|0
+135185683;249000;43;1;1;2;1;O;Monolocale;45.47200;9.23750;Via Alessandro Milesi;Città Studi;Milano;0;b;0|0|0
+135185763;590000;115;4;2;S2/ S/ 5;1;O;Quadrilocale;45.51210;9.09980;Via Pier Paolo Pasolini;Uptown - Mind - Cascina Merlata;Milano;0;tcd;0|0|0
+135186179;324000;105;3;2;2;1;O;Trilocale;45.45310;9.07250;Via Antonio Mosca;Muggiano;Milano;0;bcad;0|0|0
+135186263;260000;44;2;1;R;1;O;Bilocale;45.45830;9.14712;Viale Etiopia;Tripoli - Soderini;Milano;0;a;0|0|0
+135186273;235000;45;2;1;3;1;O;Bilocale;45.44030;9.22470;Piazzale Luigi Emanuele Corvetto;Corvetto;Milano;0;bapi;0|0|0
+135186873;250000;45;2;1;T;0;B;Bilocale;45.50470;9.17340;Via Filippo Baldinucci;Dergano;Milano;0;ad;0|0|0
+135186973;420000;65;3;1;R;1;O;Trilocale;45.48610;9.21430;Viale Andrea Doria;Centrale;Milano;0;bai;0|0|0
+135187031;319000;56;2;1;2;1;O;Bilocale;45.43490;9.18010;Via Nicola Palmieri;Cermenate - Abbiategrasso;Milano;0;tad;0|0|0
+135187141;319000;80;3;1;S/ 3;0;O;Trilocale;45.50430;9.18860;Via Benefattori dell'Ospedale;Dergano;Milano;0;tcad;0|0|0
+135187429;210000;41;2;1;T;0;O;Loft;45.49530;9.15130;Via Jacopino da Tradate;Certosa;Milano;0;cad;0|0|0
+135188021;290000;49;2;1;R;1;O;Bilocale;45.45830;9.14712;Viale Etiopia;Tripoli - Soderini;Milano;0;a;0|0|0
+135188567;350000;90;3;1;T;0;O;Trilocale;45.43220;9.20160;Via Giuseppe Ripamonti;Vigentino - Fatima;Milano;0;ai;0|0|0
+135188751;389000;50;2;1;7;1;O;Bilocale;45.48180;9.19520;Viale della Liberazione;Porta Nuova;Milano;0;bca;0|0|0
+135189133;455000;140;4;2;1;1;B;Quadrilocale;45.50460;9.12790;Via Sapri;Musocco;Milano;0;bcdi;0|0|0
+135189219;580000;112;4;2;4;1;R;Quadrilocale;45.48590;9.21320;Viale Andrea Doria;Centrale;Milano;0;bca;0|0|0
+135189299;495000;60;3;1;7;1;O;Trilocale;45.48160;9.19580;Viale della Liberazione;Porta Nuova;Milano;0;cai;0|0|0
+135189519;655000;125;4;2;4;1;B;Quadrilocale;45.50090;9.19049;Via Cufra;Istria;Milano;0;bd;0|0|0
+135189551;820000;127;3;2;5;1;O;Trilocale;45.47250;9.22850;Via Moretto da Brescia;Città Studi;Milano;0;bcd;0|0|0
+135190583;490000;55;2;1;5;1;R;Bilocale;45.48230;9.18510;Via Nino Bonnet;Garibaldi - Corso Como;Milano;0;a;0|0|0
+135190659;420000;45;2;1;3;1;;Bilocale;45.47100;9.20660;Viale Piave;Piave - Tricolore;Milano;0;bai;0|0|0
+135190947;395000;101;3;2;1;1;O;Trilocale;45.48390;9.24279;Via Giovanni Ventura;Lambrate;Milano;0;ca;0|0|0
+135190975;237000;56;2;1;4;1;O;Bilocale;45.42230;9.20260;Via Girardo Patecchio;Vigentino - Fatima;Milano;0;bc;0|0|0
+135191023;570000;61;2;1;3;1;;Bilocale;45.47100;9.20660;Viale Piave;Piave - Tricolore;Milano;0;cai;0|0|0
+135191291;770000;102;3;2;7;1;N;Attico;45.45850;9.13220;Via Marcello Nizzoli;Bande Nere;Milano;0;btcd;0|0|0
+135191383;285000;90;3;1;1;1;B;Trilocale;45.42640;9.17580;Via Pietro Boifava;Chiesa Rossa;Milano;0;bcai;0|0|0
+135191393;280000;35;2;1;T;0;O;Loft;45.48350;9.24250;Via Conte Rosso;Lambrate;Milano;0;a;0|0|0
+135191499;189000;60;2;1;4;0;O;Bilocale;45.50260;9.12780;Via San Brunone;Musocco;Milano;0;bcad;0|0|0
+135191511;1150000;170;4;2;3;1;B;Quadrilocale;45.48700;9.20870;Via Soperga;Centrale;Milano;0;btcd;0|0|0
+135192129;419000;58;2;1;4;1;B;Bilocale;45.45740;9.21560;Via Perugino;Cadore;Milano;0;cad;0|0|0
+135192265;1155000;143;3;1;6;1;O;Trilocale;45.45360;9.20680;Via Giorgio Vasari;Porta Romana - Medaglie d'Oro;Milano;0;bt;0|0|0
+135192767;337000;60;2;1;7;1;B;Bilocale;45.49850;9.14150;Viale Carlo Espinasse;Certosa;Milano;0;bca;0|0|0
+135192933;159000;50;2;1;2;0;O;Bilocale;45.40340;9.16822;Via Costantino Baroni;Gratosoglio;Milano;0;;0|0|0
+135193037;1495000;145;5;3+;T;0;O;Appartamento;45.45620;9.19950;Via della Commenda, 33;Quadronno - Crocetta;Milano;0;ai;0|0|0
+135193585;220000;45;1;2;T;0;R;Monolocale;45.49320;9.16380;Via Melchiorre Delfico;Ghisolfa - Mac Mahon;Milano;0;;0|0|0
+135193735;435000;60;2;1;4/ 7;1;O;Bilocale;45.45590;9.16260;Via Ambrogio da Fossano Bergognone;Solari;Milano;0;bai;0|0|0
+135193837;599000;85;3;2;6;1;O;Trilocale;45.47580;9.22470;Piazza Giovanni Giolitti;Città Studi;Milano;0;bcd;0|0|0
+135193889;239000;110;4;1;4;0;B;Quadrilocale;45.52700;9.17770;Via Carlotta Marchionni;Bruzzano;Milano;0;btcad;0|0|0
+135193893;310000;45;2;1;R;1;N;Loft;45.44890;9.20010;Via Altaguardia;Porta Romana - Medaglie d'Oro;Milano;0;ca;0|0|0
+135193959;240000;34;2;1;5;1;B;Bilocale;45.48490;9.23400;Via Giovanni Bottesini;Città Studi;Milano;0;ba;0|0|0
+135194013;370000;50;2;1;3;1;O;Bilocale;45.44380;9.21070;Via Valsugana;Ripamonti - Fondazione Prada;Milano;0;t;0|0|0
+135194127;289000;50;2;1;1;1;B;Bilocale;45.44080;9.18240;Via Ruggero Bonghi;Pezzotti - Meda;Milano;0;bcai;0|0|0
+135194241;245000;39;2;1;T;0;N;Bilocale;45.44500;9.14360;Via Lodovico il Moro;Tre Castelli - Faenza;Milano;0;ji;0|0|0
+135194867;315000;50;2;1;1;0;O;Bilocale;45.44340;9.17730;Viale Tibaldi;Pezzotti - Meda;Milano;0;bai;0|0|0
+135195189;305000;56;3;1;T;0;N;Trilocale;45.44500;9.14360;Via Lodovico il Moro;Tre Castelli - Faenza;Milano;0;aji;0|0|0
+135195911;1590000;253;5+;3;S/ 2;1;R;Appartamento;45.45550;9.21070;Via Cadore;Cadore;Milano;0;bcd;0|0|0
+135196501;310000;45;2;1;2;1;O;Bilocale;45.47460;9.14340;Viale Murillo;San Siro;Milano;0;bca;0|0|0
+135196615;1600000;173;5;3;6;1;B;Attico;45.47550;9.21990;Via Plinio;Città Studi;Milano;0;btcad;0|0|0
+135196653;145000;9;1;1;5;1;B;Mansarda;45.48310;9.22660;Via André-Marie Ampère;Città Studi;Milano;0;a;0|0|0
+135196705;400000;115;4;2;8;1;B;Quadrilocale;45.42520;9.21070;Via Paolo Mezzanotte;Vigentino - Fatima;Milano;0;btcgd;0|0|0
+135197153;285000;53;3;1;T;0;N;Trilocale;45.44500;9.14360;Via Lodovico il Moro;Tre Castelli - Faenza;Milano;0;aji;0|0|0
+135197267;235000;36;2;1;T;0;N;Bilocale;45.44500;9.14360;Via Lodovico il Moro;Tre Castelli - Faenza;Milano;0;ji;0|0|0
+135197511;980000;134;5;2;5;1;O;Appartamento;45.46530;9.14940;Via dei Martinitt;Frua;Milano;0;bc;0|0|0
+135197567;735000;90;4;2;2;1;B;Quadrilocale;45.44730;9.19800;Via Giuseppe Ripamonti;Porta Romana - Medaglie d'Oro;Milano;0;bad;0|0|0
+135197577;265000;71;2;1;1;1;;Bilocale;45.51670;9.17560;Via Pietro Bembo;Affori;Milano;0;bcd;0|0|0
+135197665;225000;73;3;2;R;0;R;Trilocale;45.49960;9.17380;Via Carlo Cafiero;Dergano;Milano;0;;0|0|0
+135197715;435000;50;2;1;2;1;B;Bilocale;45.44730;9.19800;Via Giuseppe Ripamonti;Porta Romana - Medaglie d'Oro;Milano;0;bai;0|0|0
+135198187;445000;49;3;1;1;1;O;Trilocale;45.46310;9.20960;Via Lodovico Mancini;Piave - Tricolore;Milano;0;ad;0|0|0
+135198271;429000;96;3;2;S/ 1;0;O;Trilocale;45.49200;9.21700;Via delle Leghe;Pasteur;Milano;0;bcd;0|0|0
+135198481;490000;75;3;1;2;1;O;Trilocale;45.47920;9.21020;Galleria Buenos Aires;Morgagni;Milano;0;ba;0|0|0
+135198695;670000;100;3;2;S/ 1;1;O;Trilocale;45.48230;9.14820;Viale Paolo Onorato Vigliani;Monte Rosa - Lotto;Milano;0;bca;0|0|0
+135198721;375000;111;3;;3;1;O;Trilocale;45.51690;9.16040;Via Gabbro, 18;Affori;Milano;0;bcad;0|0|0
+135199035;670000;100;3;2;S/ 1;1;O;Trilocale;45.48860;9.15770;Via Francesco Caracciolo;Cenisio;Milano;0;bca;0|0|0
+135199199;365000;74;2;1;4;1;O;Bilocale;45.49350;9.16450;Via Francesco Caracciolo, 93, 20155 Milano MI, Italia;Ghisolfa - Mac Mahon;Milano;0;bc;0|0|0
+135199241;629000;120;3;2;6;1;B;Trilocale;45.45380;9.14800;Via Lorenteggio;Tripoli - Soderini;Milano;0;bcd;0|0|0
+135199777;247000;65;2;1;1;1;B;Bilocale;45.44160;9.14840;Via Santa Rita da Cascia;Tre Castelli - Faenza;Milano;0;bcai;0|0|0
+135200827;235000;55;2;1;1;1;B;Bilocale;45.51420;9.17330;Via Pellegrino Rossi;Affori;Milano;0;cad;0|0|0
+135200881;430000;75;2;1;R;0;R;Bilocale;45.47580;9.21180;Via Antonio Stoppani, 4;Morgagni;Milano;0;cd;0|0|0
+135200963;432000;84;3;2;1;1;N;Trilocale;45.50540;9.24610;Via Rovigo;Crescenzago;Milano;0;btd;0|0|0
+135200967;190000;45;2;1;1;0;O;Bilocale;45.49190;9.22290;Via Giuseppe Giacosa;Parco Trotter;Milano;0;ai;0|0|0
+135201015;364000;70;2;1;2;1;N;Bilocale;45.50540;9.24620;Via Rovigo;Crescenzago;Milano;0;td;0|0|0
+135201037;239000;50;2;1;4;1;O;Bilocale;45.49040;9.15040;Viale Certosa;Certosa;Milano;0;ba;0|0|0
+135201061;795000;125;3;1;5;1;O;Trilocale;45.48910;9.15940;Via Tolentino;Cenisio;Milano;0;bcad;0|0|0
+135201257;478000;94;3;1;3;1;B;Trilocale;45.49040;9.19950;Viale Sondrio;Isola;Milano;0;bcd;0|0|0
+135201371;250000;90;3;2;2;0;O;Trilocale;45.40340;9.16822;Via Costantino Baroni;Gratosoglio;Milano;0;g;0|0|0
+135201391;319000;56;2;1;2;1;B;Bilocale;45.43490;9.18010;Via Nicola Palmieri;Cermenate - Abbiategrasso;Milano;0;ti;0|0|0
+135201553;560000;77;3;1;1;1;O;Trilocale;45.45060;9.19630;Via Salasco;Bocconi;Milano;0;ad;0|0|0
+135201573;600000;63;3;1;4;1;O;Attico;45.44820;9.19610;Via Cesare Balbo;Bocconi;Milano;0;a;0|0|0
+135201577;185000;110;3;1;10;1;B;Mansarda;45.45760;9.08803;Via Valle Antrona;Baggio;Milano;0;bc;0|0|0
+135201745;199000;70;2;1;S;1;O;Bilocale;45.51750;9.19150;Via Luigi Ornato;Niguarda;Milano;0;bi;0|0|0
+135202031;770000;120;3;2;2;1;O;Trilocale;45.46550;9.14870;Via Giuseppe Frua;Frua;Milano;0;bd;0|0|0
+135202125;995000;150;4;2;1;1;O;Quadrilocale;45.48950;9.16430;Via Mac Mahon;Cenisio;Milano;0;bcad;0|0|0
+135203313;385000;50;2;1;4;1;O;Bilocale;45.48420;9.21730;Viale Abruzzi;Città Studi;Milano;0;bapi;0|0|0
+135203331;195000;60;2;1;2;1;B;Bilocale;45.50180;9.23720;Via Padova 175;Cimiano;Milano;0;bad;0|0|0
+135203509;490000;124;3;1;T;0;N;Trilocale;45.48890;9.22040;Via Padova;Pasteur;Milano;0;tasji;0|0|0
+135203551;282000;90;3;1;2;1;B;Trilocale;45.50190;9.24300;Via Palmanova;Crescenzago;Milano;0;bci;0|0|0
+135203889;320000;30;1;1;2;1;O;Monolocale;45.45500;9.20043;Via Orti;Quadronno - Crocetta;Milano;0;a;0|0|0
+135203999;288000;60;2;1;3;1;O;Mansarda;45.51510;9.16870;Via Ernesto Teodoro Moneta;Affori;Milano;0;cad;0|0|0
+135204231;450000;65;2;1;1;0;B;Bilocale;45.47430;9.20980;Via Lambro 12;Porta Venezia;Milano;0;tcai;0|0|0
+135204485;185000;50;2;1;T;0;O;Bilocale;45.50120;9.14200;Via Varesina;Certosa;Milano;0;;0|0|0
+135204849;525000;116;4;;6;1;B;Attico;45.49510;9.20140;Viale Evaristo Stefini;Maggiolina;Milano;0;c;0|0|0
+135205055;240000;40;2;1;4;1;O;Bilocale;45.45060;9.14590;Via Giacinto Bruzzesi;Giambellino;Milano;0;bai;0|0|0
+135205061;280000;46;2;1;T;1;O;Bilocale;45.48790;9.16700;Via Cenisio;Cenisio;Milano;0;ad;0|0|0
+135205119;380000;70;3;1;T;1;O;Trilocale;45.48790;9.16700;Via Cenisio;Cenisio;Milano;0;d;0|0|0
+135209411;390000;100;3;1;4;1;B;Trilocale;45.43740;9.16482;via famagosta;Famagosta;Milano;0;ca;0|0|0
+135209569;259000;44;2;1;1;1;O;Bilocale;45.45160;9.22108;via Resnati;Martini - Insubria;Milano;0;b;0|0|0
+135209669;170000;33;1;1;3;0;O;Monolocale;45.50730;9.23227;Via Melette;Gorla;Milano;0;b;0|0|0
+135213809;325000;90;3;1;4;0;B;Trilocale;45.50580;9.22850;VIA PISINO;Gorla;Milano;0;bd;0|0|0
+135214191;1850000;189;4;2;5;1;B;Quadrilocale;45.46660;9.22267;Via Macedonio Melloni 70, ;Plebisciti - Susa;Milano;0;btc;0|0|0
+135214197;380000;85;2;1;7;1;R;Bilocale;45.46710;9.13956;Via Pisanello, 2;Gambara;Milano;0;bcd;0|0|0
+135220103;127000;30;1;1;S;0;O;Monolocale;45.43550;9.18360;Via Volvinio;Cermenate - Abbiategrasso;Milano;0;i;0|0|0
+135220383;545000;119;3;2;T;0;O;Trilocale;45.48880;9.22060;Via Padova;Pasteur;Milano;0;asji;0|0|0
+135220511;700000;80;3;1;4;1;O;Trilocale;45.48120;9.18250;Via Alessandro Volta;Garibaldi - Corso Como;Milano;0;bcad;0|0|0
+135220523;590000;76;2;1;1;1;O;Bilocale;45.45260;9.20320;via Monte Nero;Porta Romana - Medaglie d'Oro;Milano;0;;0|0|0
+135220603;640000;73;2;2;2;1;N;Appartamento;45.48214;9.22663;Via André-Marie Ampère;Città Studi;Milano;1;c;0|0|0
+135220807;2350000;100;5;1;1;1;B;Appartamento;45.46590;9.17050;Piazza Santa Maria delle Grazie;Vincenzo Monti;Milano;0;td;0|0|0
+135220843;259000;50;2;1;T;0;O;Bilocale;45.47140;9.26290;Via Arcangelo Corelli;Quartiere Forlanini;Milano;0;sjd;0|0|0
+135220979;700000;80;3;1;4;1;O;Trilocale;45.48120;9.18250;Via Alessandro Volta;Garibaldi - Corso Como;Milano;0;bcd;0|0|0
+135221163;5800000;575;5+;3+;;0;R;Villa unifamiliare;45.45940;9.18530;Via Olmetto;Carrobbio;Milano;0;btcjd;0|0|0
+135221209;379000;131;4;2;4;1;B;Quadrilocale;45.50530;9.12690;Via Sapri;Musocco;Milano;0;bci;0|0|0
+135221355;260000;43;2;1;4;1;O;Bilocale;45.49080;9.23700;Piazzale Udine;Udine;Milano;0;ca;0|0|0
+135221423;295000;55;2;1;4;1;O;Bilocale;45.49080;9.23700;Piazzale Udine;Udine;Milano;0;bcai;0|0|0
+135221487;225000;49;2;1;2;0;R;Bilocale;45.49440;9.14461;Viale Carlo Espinasse;Certosa;Milano;0;bci;0|0|0
+135221535;300000;65;2;1;2;1;N;Bilocale;45.43510;9.21940;Via Ravenna;Corvetto;Milano;0;bcai;0|0|0
+135221567;768000;100;3;2;4;1;O;Trilocale;45.45660;9.17480;Corso Genova;Corso Genova;Milano;0;bc;0|0|0
+135221643;840000;107;3;2;2;1;O;Trilocale;45.45570;9.16270;Via Ambrogio da Fossano Bergognone;Solari;Milano;0;bcd;0|0|0
+135221651;239000;50;2;1;T;1;O;Bilocale;45.49120;9.16190;Via Generale Mac Mahon 40;Cenisio;Milano;0;a;0|0|0
+135221673;395000;55;2;1;2;1;O;Bilocale;45.44890;9.19950;Via Giulio Romano;Porta Romana - Medaglie d'Oro;Milano;0;ci;0|0|0
+135221781;455000;80;3;2;1;1;O;Trilocale;45.48460;9.20750;Via Mauro Macchi;Centrale;Milano;0;bai;0|0|0
+135222269;295000;50;2;1;3;1;O;Bilocale;45.47000;9.13320;Via Antonio Pianella;San Siro;Milano;0;tai;0|0|0
+135222283;2250000;155;4;2;1;1;B;Quadrilocale;45.46760;9.20010;Via San Damiano;San Babila;Milano;0;ca;0|0|0
+135222417;275000;74;2;1;T;0;B;Bilocale;45.48960;9.24146;Via Crescenzago;Quartiere Feltre;Milano;0;;0|0|0
+135222663;730000;95;3;1;3;1;O;Trilocale;45.46250;9.16086;Via Andrea Verga 15;Dezza;Milano;0;bcd;0|0|0
+135222695;275000;40;1;1;T;1;O;Monolocale;45.44940;9.19610;Via Vignola;Bocconi;Milano;0;ai;0|0|0
+135223053;319000;70;3;1;3;1;B;Trilocale;45.44100;9.17370;Via Bordighera, 22, 20142 Milano MI, Italia;Famagosta;Milano;0;bcad;0|0|0
+135223057;670000;100;3;1;2;1;B;Trilocale;45.48150;9.21430;Via spontini 9;Buenos Aires;Milano;0;bcapd;0|0|0
+135223155;460000;62;3;1;5;1;B;Attico;45.48480;9.21040;Via Giovan Battista Pergolesi;Buenos Aires;Milano;0;td;0|0|0
+135223291;82000;22;1;1;2;0;B;Monolocale;45.45940;9.13180;Via Pantigliate;Bande Nere;Milano;0;bai;0|0|0
+135223553;330000;51;2;1;4;0;B;Bilocale;45.48290;9.20730;Via Luigi Settembrini;Buenos Aires;Milano;0;bai;0|0|0
+135223751;2390000;186;5;3;2;1;N;Appartamento;45.46750;9.21410;Corso Indipendenza;Indipendenza;Milano;0;bci;0|0|0
+135223829;460000;82;3;1;1;1;O;Trilocale;45.49220;9.21480;Via Nino Oxilia;Pasteur;Milano;0;bca;0|0|0
+135223875;379000;80;3;1;1;1;O;Trilocale;45.49280;9.22880;Via Clitumno;Parco Trotter;Milano;0;btcad;0|0|0
+135223915;320000;105;4;1;4;1;B;Quadrilocale;45.49360;9.11280;Via Ugo Ojetti;Gallaratese;Milano;0;bcd;0|0|0
+135224169;528000;90;3;1;5;1;R;Trilocale;45.48220;9.21970;Viale Gran Sasso;Città Studi;Milano;0;bca;0|0|0
+135224177;209000;70;2;1;4;1;O;Bilocale;45.51310;9.14240;Via Arturo Graf;Quarto Oggiaro;Milano;0;bcad;0|0|0
+135224303;319000;56;4;1;2;1;B;Quadrilocale;45.43480;9.17990;Via Nicola Palmieri;Cermenate - Abbiategrasso;Milano;0;t;0|0|0
+135224847;495000;62;2;1;1;0;B;Bilocale;45.45690;9.21250;Via Cadore;Cadore;Milano;0;bai;0|0|0
+135224853;540000;85;3;1;3;1;O;Trilocale;45.44800;9.20850;Corso Lodi;Porta Romana - Medaglie d'Oro;Milano;0;bad;0|0|0
+135224871;630000;100;3;2;7;1;O;Trilocale;45.46580;9.14540;Via Antonio Tolomeo Trivulzio;Gambara;Milano;0;bad;0|0|0
+135224949;587000;106;3;2;2;1;N;Trilocale;45.49320;9.14990;Via Giambattista Bodoni;Certosa;Milano;0;btcd;0|0|0
+135224951;450000;66;2;1;3;1;O;Bilocale;45.45050;9.20680;Via Lazzaro Papi;Porta Romana - Medaglie d'Oro;Milano;0;ai;0|0|0
+135224973;560000;115;3;2;T;0;O;Trilocale;45.48880;9.22060;Via Padova;Pasteur;Milano;0;tasji;0|0|0
+135224997;135000;42;2;1;3;1;R;Bilocale;45.42650;9.25100;Via Rogoredo;Santa Giulia;Milano;0;bai;0|0|0
+135225013;199000;40;2;1;8;1;O;Bilocale;45.44030;9.13890;Via Camillo Giussani;Tre Castelli - Faenza;Milano;0;ba;0|0|0
+135225085;279000;75;3;1;2;1;B;Trilocale;45.51580;9.18870;Via Val di Ledro;Niguarda;Milano;0;bad;0|0|0
+135225127;268000;85;3;1;R;1;O;Trilocale;45.51160;9.14451;Via Filippo de Pisis;Quarto Oggiaro;Milano;0;bcd;0|0|0
+135225161;375000;57;2;1;S/ T;1;O;Loft;45.45620;9.18120;Via Vetere;Ticinese;Milano;0;ca;0|0|0
+135225225;295000;50;2;1;6;1;O;Bilocale;45.47500;9.14190;Via Vodice;San Siro;Milano;0;bc;0|0|0
+135225253;195000;35;1;1;1;1;O;Monolocale;45.50400;9.17560;Via Giuseppe Tartini;Dergano;Milano;0;btcai;0|0|0
+135225335;229000;60;2;1;2;0;B;Bilocale;45.51830;9.17080;Via Alessandro Astesani;Affori;Milano;0;bad;0|0|0
+135225369;990000;230;4;3;S/ 1;1;B;Quadrilocale;45.48180;9.11480;Via Pinerolo;San Siro;Milano;0;btcd;0|0|0
+135225443;572000;45;2;1;R;1;O;Bilocale;45.47840;9.18760;Via Marsala;Moscova;Milano;0;ai;0|0|0
+135225559;373000;68;2;1;1;1;N;Bilocale;45.49320;9.14990;Via Giambattista Bodoni;Certosa;Milano;0;btc;0|0|0
+135225753;490000;100;3;1;4;1;B;Trilocale;45.43970;9.17490;Alzaia Naviglio Pavese;Famagosta;Milano;0;bd;0|0|0
+135225951;580000;85;3;2;T;1;N;Trilocale;45.45200;9.17770;Alzaia Naviglio Pavese;Navigli - Darsena;Milano;0;ai;0|0|0
+135226071;680000;112;3;2;3;1;N;Attico;45.49320;9.14990;Via Giambattista Bodoni;Certosa;Milano;0;tc;0|0|0
+135226103;448000;90;3;1;6;1;B;Trilocale;45.45430;9.13110;Via delle Gardenie;Primaticcio;Milano;0;bcai;0|0|0
+135226161;219000;43;2;1;8;1;O;Bilocale;45.44030;9.13890;Via Camillo Giussani;Tre Castelli - Faenza;Milano;0;bai;0|0|0
+135226235;255000;50;2;1;1;1;O;Bilocale;45.46860;9.13370;Via Alfonso Capecelatro;San Siro;Milano;0;bcai;0|0|0
+135226297;330000;64;2;1;4;1;O;Bilocale;45.47600;9.14380;Piazzale Fratelli Zavattari;Monte Rosa - Lotto;Milano;0;bcai;0|0|0
+135226505;339000;90;3;1;4;1;B;Trilocale;45.51040;9.24280;Via del Ricordo 24;Ponte Nuovo;Milano;0;btcd;0|0|0
+135226535;249000;45;2;1;7;1;O;Bilocale;45.53160;9.16990;Via Senigallia;Bruzzano;Milano;0;bi;0|0|0
+135226571;590000;132;4;2;1;0;B;Quadrilocale;45.48870;9.23170;Via Antonio Picozzi;Casoretto;Milano;0;bcd;0|0|0
+135226655;620000;100;3;2;T;1;R;Trilocale;45.45990;9.15350;Via Costanza;Washington;Milano;0;bci;0|0|0
+135226981;154000;45;2;1;1;1;B;Bilocale;45.50520;9.13650;Via Varesina;Certosa;Milano;0;cad;0|0|0
+135227171;329000;65;3;1;2;0;O;Trilocale;45.49840;9.23270;Via Padova;Cimiano;Milano;0;bcai;0|0|0
+135227515;226000;43;2;1;8;1;O;Bilocale;45.44030;9.13890;Via Camillo Giussani;Tre Castelli - Faenza;Milano;0;ad;0|0|0
+135227743;230000;95;3;1;3;0;B;Trilocale;45.47560;9.09100;Via Caldera;Quinto Romano;Milano;0;bci;0|0|0
+135228083;359000;74;3;2;7;1;O;Trilocale;45.51590;9.22510;Via Privata Giovanni Livraghi 1/A;Precotto;Milano;0;b;0|0|0
+135228221;148000;35;1;1;T;0;N;Monolocale;45.45310;9.12497;Via Angelo Inganni;Primaticcio;Milano;0;a;0|0|0
+135228395;269000;105;4;1;4;0;R;Quadrilocale;45.49630;9.14820;Via Chiari;Certosa;Milano;0;bcdi;0|0|0
+135228823;235000;53;2;1;3;1;B;Bilocale;45.51020;9.17490;Via Giovanni Nicotera;Affori;Milano;0;bd;0|0|0
+135228965;388000;72;3;1;R;1;O;Trilocale;45.45720;9.12930;Via delle Azalee;Primaticcio;Milano;0;bci;0|0|0
+135229173;350000;60;2;1;T;1;O;Bilocale;45.44730;9.15920;Via Luigi Sala;Navigli - Darsena;Milano;0;ad;0|0|0
+135229309;510000;60;2;1;2;1;O;Bilocale;45.48100;9.15080;Via Guglielmo Silva;Monte Rosa - Lotto;Milano;0;bd;0|0|0
+135229373;2400000;190;5;2;3;1;O;Appartamento;45.46830;9.15570;Piazza Riccardo Wagner;Vercelli - Wagner;Milano;0;bcad;0|0|0
+135229399;300000;91;2;1;4;1;B;Appartamento;45.50134;9.11524;Via Cefalù;Gallaratese;Milano;1;btca;0|0|0
+135229407;490000;100;3;1;4;1;B;Trilocale;45.43970;9.17490;Alzaia Naviglio Pavese;Famagosta;Milano;0;bcad;0|0|0
+135229963;400000;78;3;2;T;0;N;Loft;45.50110;9.16020;Via Cernobbio;Bovisa;Milano;0;i;0|0|0
+135230339;265000;45;2;1;R;1;O;Bilocale;45.50800;9.20830;Via Roberto Cozzi;Greco - Segnano;Milano;0;a;0|0|0
+135230489;385000;52;2;1;5;1;B;Bilocale;45.48300;9.16570;Via Piero della Francesca;Sempione;Milano;0;bad;0|0|0
+135231371;350000;60;2;1;T;0;O;Bilocale;45.43560;9.20460;Via Broni;Vigentino - Fatima;Milano;0;cagji;0|0|0
+135232167;279000;51;2;1;2;0;O;Bilocale;45.49470;9.22010;Via Rovereto;Rovereto;Milano;0;cad;0|0|0
+135232195;2400000;345;5;3+;1 - 2;0;O;Loft;45.44490;9.15050;Via Morimondo;Barona;Milano;0;t;0|0|0
+135232211;298000;67;2;1;4;1;R;Bilocale;45.47540;9.14370;Viale Murillo;Monte Rosa - Lotto;Milano;0;bi;0|0|0
+135232391;245000;55;2;1;5;1;B;Bilocale;45.49550;9.21000;Via Gianfranco Zuretti;Cascina dei Pomi;Milano;0;bji;0|0|0
+135232563;398000;45;2;1;2;1;B;Bilocale;45.45010;9.19370;Via Salasco;Bocconi;Milano;0;;0|0|0
+135232583;495000;60;2;1;1;1;O;Bilocale;45.48140;9.18970;Via Carlo De Cristoforis;Garibaldi - Corso Como;Milano;0;bcai;0|0|0
+135232645;215000;55;2;1;3;1;B;Bilocale;45.50360;9.24636;via Palmanova;Crescenzago;Milano;0;bc;0|0|0
+135232683;820000;102;4;1;1;0;B;Appartamento;45.45340;9.16199;Via Savona;Solari;Milano;1;bca;0|0|0
+135232701;1490000;160;5;2;3;1;R;Appartamento;45.47220;9.16150;Via Angelo Michele Grancini, 4;Pagano;Milano;0;bc;0|0|0
+135232741;548000;110;3;2;T;0;O;Trilocale;45.44630;9.15513;via pestalozzi 10;Barona;Milano;0;ad;0|0|0
+135232791;460000;85;3;1;1;1;O;Trilocale;45.49160;9.21600;Via Venini;Pasteur;Milano;0;bcad;0|0|0
+135232863;369000;80;2;1;1;1;O;Bilocale;45.45190;9.15180;Via Giambellino;Piazza Napoli;Milano;0;c;0|0|0
+135232887;259000;70;2;1;2;1;R;Bilocale;45.50340;9.22302;Via Privata Giancarlo Puecher;Turro;Milano;0;bcd;0|0|0
+135232957;1980000;200;5;;5;1;O;Appartamento;45.45770;9.21282;;Cadore;Milano;0;;0|0|0
+135233063;2400000;345;5;3+;1 - 2;0;O;Appartamento;45.44630;9.14990;Via Lodovico il Moro;Barona;Milano;0;ti;0|0|0
+135233223;335000;48;2;1;1;1;O;Bilocale;45.48560;9.21630;Corso Buenos Aires;Buenos Aires;Milano;0;;0|0|0
+135233447;349000;82;2;1;S/ 1;1;O;Bilocale;45.43620;9.18100;Via Francesco De Sanctis;Cermenate - Abbiategrasso;Milano;0;bcad;0|0|0
+135233475;795000;145;3;2;1;0;O;Trilocale;45.44500;9.21620;Via Nervesa;Lodi - Brenta;Milano;0;tc;0|0|0
+135233519;169000;51;2;1;S/ R;1;R;Bilocale;45.49630;9.13830;Viale Certosa;Certosa;Milano;0;c;0|0|0
+135234273;379000;83;3;1;1;1;R;Trilocale;45.49050;9.20340;Via Giovanni Schiaparelli;Centrale;Milano;0;bc;0|0|0
+135234703;890000;126;5;1;6;1;B;Appartamento;45.45774;9.16829;Viale Coni Zugna;Solari;Milano;1;b;0|0|0
+135234797;320000;90;3;1;4;1;O;Trilocale;45.49480;9.12370;Via Uruguay;Gallaratese;Milano;0;bcd;0|0|0
+135234921;235000;43;1;1;8;1;O;Monolocale;45.49270;9.22940;piazza sire raoul;Parco Trotter;Milano;0;bca;0|0|0
+135234983;445000;72;2;1;2;1;B;Bilocale;45.44540;9.18703;Viale Tibaldi;Pezzotti - Meda;Milano;0;ba;0|0|0
+135235299;235000;43;2;1;8;1;O;Bilocale;45.49270;9.22940;piazza sire raoul;Parco Trotter;Milano;0;bca;0|0|0
+135236859;970000;130;4;2;4;1;O;Quadrilocale;45.47640;9.20380;Via Panfilo Castaldi;Porta Venezia;Milano;0;bcd;0|0|0
+135237363;590000;74;3;1;T;1;B;Trilocale;45.46000;9.18590;Via Olmetto;Carrobbio;Milano;0;cd;0|0|0
+135237631;350000;70;3;1;7;1;O;Trilocale;45.50100;9.24130;Via Bernardo Celentano;Cimiano;Milano;0;bca;0|0|0
+135237711;550000;103;3;1;5;1;B;Trilocale;45.47210;9.14420;Viale Murillo;San Siro;Milano;0;bad;0|0|0
+135238703;250000;50;2;1;2;0;O;Bilocale;45.51700;9.16940;Viale Affori;Affori;Milano;0;bca;0|0|0
+135240147;260000;73;3;1;S/ 2;1;R;Trilocale;45.47160;9.24280;Via Val Caffaro;Ortica;Milano;0;bcd;0|0|0
+135240917;259000;50;1;1;6;1;B;Monolocale;45.46550;9.22917;GIANCARLO SISMONDI;Argonne - Corsica;Milano;0;b;0|0|0
+135241285;1430000;110;3;2;3;1;O;Trilocale;45.45700;9.17216;Viale Papiniano;Corso Genova;Milano;0;btca;0|0|0
+135241947;324000;86;3;1;R;1;O;Trilocale;45.50780;9.22480;Via Aristotele;Gorla;Milano;0;cd;0|0|0
+135242007;1220000;142;4;2;1;1;O;Quadrilocale;45.46880;9.14920;Via Correggio;De Angeli;Milano;0;btcad;0|0|0
+135242029;348000;80;3;2;1;1;O;Trilocale;45.50680;9.20770;VIA COMUNE ANTICO;Greco - Segnano;Milano;0;tcj;0|0|0
+135242093;439000;98;3;1;6;1;B;Trilocale;45.44130;9.21390;Piazza Geremia Bonomelli;Lodi - Brenta;Milano;0;bcd;0|0|0
+135242185;319000;98;3;1;3;0;B;Trilocale;45.51700;9.22020;Via Ernesto Breda 138/B;Villa San Giovanni;Milano;0;bcd;0|0|0
+135242197;395000;100;3;1;T;0;O;Open space;45.49120;9.15343;Via Bartolini;Ghisolfa - Mac Mahon;Milano;0;ai;0|0|0
+135242203;289000;46;1;1;1;1;B;Monolocale;45.45340;9.20350;Viale Monte Nero;Porta Romana - Medaglie d'Oro;Milano;0;bai;0|0|0
+135242221;1950000;113;2;1;15;1;O;Bilocale;45.48230;9.19370;Viale della Liberazione;Porta Nuova;Milano;0;tcad;0|0|0
+135242401;495000;89;3;1;8;1;N;Trilocale;45.46940;9.13220;Via Alfonso Capecelatro;San Siro;Milano;0;tasd;0|0|0
+135242447;559000;80;3;2;3;1;O;Trilocale;45.46170;9.22360;Viale Mugello;Porta Vittoria;Milano;0;bci;0|0|0
+135242537;475000;83;3;1;8;1;N;Trilocale;45.46940;9.13220;Via Alfonso Capecelatro;San Siro;Milano;0;basd;0|0|0
+135242597;280000;80;3;1;T;1;B;Trilocale;45.45310;9.19290;Via Luigi Anelli;Quadronno - Crocetta;Milano;0;ad;0|0|0
+135242611;440000;78;3;1;5;1;O;Appartamento;45.44905;9.14446;Via Filippo Brunelleschi;Giambellino;Milano;1;ta;0|0|0
+135242975;1290000;136;4;2;4;1;O;Quadrilocale;45.48730;9.15043;Via Marco Ulpio Traiano;Portello - Parco Vittoria;Milano;0;btc;0|0|0
+135242981;220000;55;2;1;1;0;B;Bilocale;45.44390;9.14230;Via Pandino;Tre Castelli - Faenza;Milano;0;bi;0|0|0
+135243099;790000;118;3;1;5;1;O;Trilocale;45.48040;9.22460;Piazzale Gabrio Piola;Città Studi;Milano;0;cad;0|0|0
+135243181;299000;40;2;1;R;1;O;Bilocale;45.46130;9.18350;Via Nerino;Carrobbio;Milano;0;i;0|0|0
+135243417;289000;60;2;1;S;1;O;Bilocale;45.46410;9.23140;Via Zanella;Argonne - Corsica;Milano;0;ai;0|0|0
+135243743;430000;79;2;1;7;1;B;Bilocale;45.49590;9.20542;Via Adeodato Ressi;Maggiolina;Milano;0;bca;0|0|0
+135243861;395000;75;3;1;5;1;B;Trilocale;45.48650;9.22780;Via Accademia;Casoretto;Milano;0;btcai;0|0|0
+135243977;149000;45;2;1;T;0;B;Bilocale;45.49500;9.22750;Via Bassano Del Grappa;Parco Trotter;Milano;0;i;0|0|0
+135244493;448000;86;3;1;2;1;O;Trilocale;45.47590;9.14050;Via Monreale;San Siro;Milano;0;bcd;0|0|0
+135244537;590000;87;3;2;1;1;N;Trilocale;45.45790;9.21700;Viale Umbria;Cadore;Milano;0;bcad;0|0|0
+135244541;365000;94;3;1;6;1;O;Trilocale;45.50490;9.12830;Via Sapri, 77;Musocco;Milano;0;bcdi;0|0|0
+135244665;345000;67;2;1;1;0;B;Bilocale;45.44870;9.16171;ripa di porta ticinese;Navigli - Darsena;Milano;0;bc;0|0|0
+135244683;410000;55;2;1;1;0;R;Bilocale;45.47420;9.20992;Via Lambro;Porta Venezia;Milano;0;;0|0|0
+135244965;355000;80;3;1;R;0;B;Trilocale;45.49850;9.19708;Via Filippo Filippi;Maggiolina;Milano;0;a;0|0|0
+135245135;765000;171;5+;3;6 - 7;1;R;Appartamento;45.49440;9.20460;Via Belgirate;Maggiolina;Milano;0;bcd;0|0|0
+135245337;280000;50;2;1;2;1;O;Bilocale;45.50350;9.17640;Via Giuseppe Tartini;Dergano;Milano;0;b;0|0|0
+135245471;375000;45;2;1;3;1;O;Bilocale;45.46230;9.21500;Corso XXII Marzo 33;Indipendenza;Milano;0;bcai;0|0|0
+135245487;775000;95;3;1;5;1;O;Trilocale;45.46890;9.15126;Via Vittoria Colonna;Amendola - Buonarroti;Milano;0;bca;0|0|0
+135245947;369000;58;2;1;1;1;N;Bilocale;45.44080;9.14510;Via San Giuseppe Cottolengo;Tre Castelli - Faenza;Milano;0;btca;0|0|0
+135245957;339000;65;3;1;2;0;O;Trilocale;45.43960;9.21340;Via Gardone;Corvetto;Milano;0;ba;0|0|0
+135246181;280000;70;2;1;6;1;O;Attico;45.46800;9.13410;Via Alfonso Capecelatro;San Siro;Milano;0;b;0|0|0
+135246297;590000;90;3;1;1;1;O;Trilocale;45.46550;9.22150;Via Giuseppe Compagnoni;Plebisciti - Susa;Milano;0;btcad;0|0|0
+135246317;449000;83;2;1;7;1;B;Bilocale;45.49060;9.16540;Via Principe Eugenio;Cenisio;Milano;0;bc;0|0|0
+135246339;419000;53;2;1;3;1;O;Bilocale;45.47830;9.20270;Viale Tunisia;Porta Venezia;Milano;0;b;0|0|0
+135246353;355000;80;3;1;1;0;O;Trilocale;45.46770;9.13510;Via Rembrandt;San Siro;Milano;0;bcagd;0|0|0
+135246473;395000;100;3;1;4;1;B;Trilocale;45.51540;9.17740;Via Palmaria;Affori;Milano;0;btcg;0|0|0
+135246573;165000;50;2;1;S;0;B;Bilocale;45.49960;9.14947;Via paolo mantegazza;Bovisa;Milano;0;;0|0|0
+135246581;378000;56;2;1;1;1;N;Bilocale;45.47080;9.23280;Via Giovanni Antonio Amadeo;Città Studi;Milano;0;bpd;0|0|0
+135246607;378000;56;2;1;1;1;O;Bilocale;45.47080;9.23280;Via Giovanni Antonio Amadeo;Città Studi;Milano;0;bpd;0|0|0
+135247357;349000;45;2;1;7;1;O;Appartamento;45.47119;9.14583;Via Lorenzo di Credi;Monte Rosa - Lotto;Milano;1;ba;0|0|0
+135247409;265000;50;2;1;T;0;B;Bilocale;45.44530;9.21310;Corso Lodi;Ripamonti - Fondazione Prada;Milano;0;ai;0|0|0
+135247469;690000;100;3;2;2;1;O;Trilocale;45.47780;9.22120;Via Pinturicchio;Città Studi;Milano;0;bcgd;0|0|0
+135247533;550000;45;2;1;R;1;O;Bilocale;45.45440;9.19150;Via Quadronno;Quadronno - Crocetta;Milano;0;a;0|0|0
+135247695;470000;55;2;1;1;1;N;Bilocale;45.48410;9.19670;Via Giovanni Battista Pirelli;Melchiorre Gioia;Milano;0;bca;0|0|0
+135247715;475000;100;3;1;7;1;B;Trilocale;45.46740;9.13230;Via Rembrandt;Piazzale Siena;Milano;0;bci;0|0|0
+135247717;250000;61;2;1;1;1;B;Bilocale;45.46760;9.23060;Via Argonne;Argonne - Corsica;Milano;0;bi;0|0|0
+135247777;980000;250;5;3+;;0;O;Villa unifamiliare;45.50760;9.20740;Via Comune Antico;Greco - Segnano;Milano;0;btcajd;0|0|0
+135247809;180000;30;1;1;2;0;O;Monolocale;45.50450;9.16920;Via Giuseppe Candiani;Dergano;Milano;0;i;0|0|0
+135247855;390000;80;2;1;3;1;O;Bilocale;45.45050;9.15120;Via Leone Tolstoj;Giambellino;Milano;0;bad;0|0|0
+135247891;855000;119;3;2;5;1;O;Trilocale;45.45580;9.16510;Via Andrea Solari;Solari;Milano;0;bcd;0|0|0
+135247983;980000;250;5;3+;;0;O;Villa unifamiliare;45.50090;9.20290;Via Orio Vergani;Maggiolina;Milano;0;btcajd;0|0|0
+135247985;99000;44;2;1;S;0;N;Bilocale;45.45050;9.13600;Via Francesco Primaticcio;Lorenteggio;Milano;0;;0|0|0
+135247987;269000;118;3;1;1;1;O;Trilocale;45.44040;9.26410;Via Guido Ucelli di Nemi;Ponte Lambro;Milano;0;bcagd;0|0|0
+135248003;980000;250;5;3+;;0;O;Villa unifamiliare;45.49970;9.20390;Via Renato Birolli;Maggiolina;Milano;0;btcajd;0|0|0
+135248179;848000;145;3;2;6;1;O;Attico;45.45430;9.14920;Via Leone Tolstoj;Tripoli - Soderini;Milano;0;btca;0|0|0
+135248381;295000;66;2;1;S/ 5;1;O;Bilocale;45.43290;9.17730;Via Anna Neera;Cermenate - Abbiategrasso;Milano;0;cai;0|0|0
+135248423;230000;50;2;1;R;1;O;Bilocale;45.47040;9.13260;Via Antonio Pianella;San Siro;Milano;0;cai;0|0|0
+135248505;248000;60;2;1;R;1;B;Bilocale;45.49760;9.19680;Via Ragusa;Maggiolina;Milano;0;ci;0|0|0
+135248573;275000;66;2;1;1;1;O;Bilocale;45.44940;9.14180;Via Curio Dentato;Giambellino;Milano;0;bc;0|0|0
+135248597;848000;145;3;2;6;1;O;Attico;45.45470;9.15450;Via George Washington;Solari;Milano;0;btca;0|0|0
+135248627;270000;100;3;1;2;1;B;Trilocale;45.45810;9.08970;Via Bartolomeo Cabella;Baggio;Milano;0;bcd;0|0|0
+135249131;395000;70;3;1;1;0;B;Trilocale;45.48490;9.23350;Via Astolfo;Città Studi;Milano;0;bad;0|0|0
+135249241;295000;70;2;1;6;1;B;Bilocale;45.47260;9.14260;Via Carlo Dolci;San Siro;Milano;0;bcd;0|0|0
+135249277;375000;87;3;1;3;1;B;Trilocale;45.52010;9.19169;via ornato, 67;Niguarda;Milano;0;b;0|0|0
+135249281;359000;87;3;1;2;1;R;Trilocale;45.44920;9.16300;Ripa di Porta Ticinese;Navigli - Darsena;Milano;0;bca;0|0|0
+135249327;280000;70;3;1;4;0;R;Trilocale;45.43480;9.18380;Via Volvinio;Cermenate - Abbiategrasso;Milano;0;bd;0|0|0
+135249361;299000;60;2;1;1;1;O;Bilocale;45.47150;9.24173;Via San Faustino 10/NUOVO;Ortica;Milano;0;bc;0|0|0
+135249919;325000;57;2;1;2;0;O;Bilocale;45.44920;9.16300;Ripa di Porta Ticinese;Navigli - Darsena;Milano;0;bad;0|0|0

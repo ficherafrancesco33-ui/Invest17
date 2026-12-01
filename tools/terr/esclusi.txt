@@ -1642,3 +1642,27 @@
 135064567;non residenziale
 135124467;nuda proprietà
 135133315;non residenziale
+135059001;progetto / nuova costruzione
+135093971;progetto / nuova costruzione
+135094331;nuda proprietà
+135095883;nuda proprietà
+135096505;nuda proprietà
+135107171;non residenziale
+135110381;uso non abitativo
+135111423;nuda proprietà
+135139277;uso non abitativo
+135139437;asta
+135162759;asta
+135174873;asta
+135183433;non residenziale
+135185809;progetto / nuova costruzione
+135192163;non residenziale
+135205085;nuda proprietà
+135224315;uso non abitativo
+135227925;progetto / nuova costruzione
+135228013;non residenziale
+135229023;non residenziale
+135235107;progetto / nuova costruzione
+135241349;progetto / nuova costruzione
+135243031;nuda proprietà
+135248439;nuda proprietà
