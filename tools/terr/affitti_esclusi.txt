@@ -2209,6 +2209,41 @@
 135199153;non residenziale
 135216025;€/m² impossibile
 135216085;€/m² impossibile
+135088173;senza canone o m²
+135089867;€/m² impossibile
+135089879;€/m² impossibile
+135101155;€/m² impossibile
+135104721;€/m² impossibile
+135119037;senza canone o m²
+135120457;privato: troppe poche foto
+135125293;affitto breve / turistico
+135127643;affitto breve / turistico
+135137579;canone fuori scala
+135137691;asta
+135137695;asta
+135138889;privato: troppe poche foto
+135148305;senza canone o m²
+135148359;senza canone o m²
+135149423;€/m² impossibile
+135149445;€/m² impossibile
+135157943;privato: troppe poche foto
+135161013;privato: troppe poche foto
+135163075;senza canone o m²
+135163169;€/m² impossibile
+135163173;€/m² impossibile
+135163185;senza canone o m²
+135164099;€/m² impossibile
+135169077;€/m² impossibile
+135169163;privato: troppe poche foto
+135176719;€/m² impossibile
+135203487;senza canone o m²
+135216347;€/m² impossibile
+135216397;€/m² impossibile
+135216407;€/m² impossibile
+135216783;€/m² impossibile
+135226393;asta
+135230425;privato: troppe poche foto
+135241257;affitto breve / turistico
 114931621;doppione
 118471483;doppione
 123818193;doppione
@@ -3864,6 +3899,244 @@
 135216349;doppione
 135219341;doppione
 135223457;doppione
+135058703;doppione
+135067409;doppione
+135073341;doppione
+135089911;doppione
+135090041;doppione
+135090121;doppione
+135090279;doppione
+135090281;doppione
+135090289;doppione
+135090293;doppione
+135090461;doppione
+135090463;doppione
+135092505;doppione
+135093057;doppione
+135093431;doppione
+135093693;doppione
+135093803;doppione
+135094355;doppione
+135098603;doppione
+135098799;doppione
+135099071;doppione
+135099373;doppione
+135099673;doppione
+135100801;doppione
+135101351;doppione
+135102545;doppione
+135102573;doppione
+135102745;doppione
+135103165;doppione
+135103665;doppione
+135103831;doppione
+135103833;doppione
+135106399;doppione
+135106535;doppione
+135113423;doppione
+135120543;doppione
+135120573;doppione
+135120619;doppione
+135120625;doppione
+135127029;doppione
+135128329;doppione
+135134951;doppione
+135138163;doppione
+135139783;doppione
+135140947;doppione
+135149469;doppione
+135149489;doppione
+135149577;doppione
+135149725;doppione
+135149753;doppione
+135149791;doppione
+135149961;doppione
+135152347;doppione
+135153033;doppione
+135153375;doppione
+135164085;doppione
+135164107;doppione
+135164125;doppione
+135164139;doppione
+135164177;doppione
+135164241;doppione
+135164361;doppione
+135164391;doppione
+135164407;doppione
+135164413;doppione
+135167105;doppione
+135176671;doppione
+135176689;doppione
+135176693;doppione
+135176707;doppione
+135176715;doppione
+135176751;doppione
+135176767;doppione
+135176831;doppione
+135176903;doppione
+135176947;doppione
+135177033;doppione
+135177177;doppione
+135181079;doppione
+135182181;doppione
+135183693;doppione
+135184951;doppione
+135185941;doppione
+135186927;doppione
+135187645;doppione
+135187753;doppione
+135187785;doppione
+135192733;doppione
+135194529;doppione
+135194637;doppione
+135198231;doppione
+135200217;doppione
+135203211;doppione
+135204517;doppione
+135215931;doppione
+135215945;doppione
+135215949;doppione
+135215971;doppione
+135216017;doppione
+135216037;doppione
+135216061;doppione
+135216069;doppione
+135216093;doppione
+135216121;doppione
+135216151;doppione
+135216185;doppione
+135216235;doppione
+135216241;doppione
+135216243;doppione
+135216245;doppione
+135216249;doppione
+135216251;doppione
+135216261;doppione
+135216265;doppione
+135216271;doppione
+135216273;doppione
+135216277;doppione
+135216281;doppione
+135216287;doppione
+135216289;doppione
+135216307;doppione
+135216311;doppione
+135216313;doppione
+135216317;doppione
+135216319;doppione
+135216327;doppione
+135216339;doppione
+135216351;doppione
+135216401;doppione
+135216405;doppione
+135216409;doppione
+135216415;doppione
+135216417;doppione
+135216423;doppione
+135216431;doppione
+135216433;doppione
+135216437;doppione
+135216439;doppione
+135216443;doppione
+135216445;doppione
+135216447;doppione
+135216449;doppione
+135216453;doppione
+135216461;doppione
+135216475;doppione
+135216477;doppione
+135216489;doppione
+135216491;doppione
+135216495;doppione
+135216511;doppione
+135216519;doppione
+135216521;doppione
+135216525;doppione
+135216541;doppione
+135216683;doppione
+135216685;doppione
+135216699;doppione
+135216703;doppione
+135216705;doppione
+135216707;doppione
+135216711;doppione
+135216715;doppione
+135216717;doppione
+135216721;doppione
+135216725;doppione
+135216727;doppione
+135216729;doppione
+135216731;doppione
+135216733;doppione
+135216735;doppione
+135216737;doppione
+135216739;doppione
+135216741;doppione
+135216745;doppione
+135216747;doppione
+135216749;doppione
+135216751;doppione
+135216753;doppione
+135216755;doppione
+135216757;doppione
+135216759;doppione
+135216761;doppione
+135216763;doppione
+135216765;doppione
+135216769;doppione
+135216771;doppione
+135216773;doppione
+135216775;doppione
+135216777;doppione
+135216781;doppione
+135216785;doppione
+135216787;doppione
+135216789;doppione
+135216791;doppione
+135216793;doppione
+135216795;doppione
+135216801;doppione
+135216803;doppione
+135216807;doppione
+135216809;doppione
+135216811;doppione
+135216813;doppione
+135216815;doppione
+135216817;doppione
+135216819;doppione
+135216821;doppione
+135216823;doppione
+135216825;doppione
+135216827;doppione
+135216829;doppione
+135216833;doppione
+135216835;doppione
+135216837;doppione
+135216843;doppione
+135216845;doppione
+135216849;doppione
+135216851;doppione
+135216853;doppione
+135216855;doppione
+135216859;doppione
+135216861;doppione
+135216863;doppione
+135216867;doppione
+135216895;doppione
+135216919;doppione
+135216921;doppione
+135219357;doppione
+135219467;doppione
+135222233;doppione
+135226233;doppione
+135227431;doppione
+135230371;doppione
+135237173;doppione
+135242173;doppione
+135244543;doppione
+135247597;doppione
+135247871;doppione
+135248511;doppione
 98412190;doppione
 115749769;doppione
 117371577;doppione
@@ -3884,6 +4157,7 @@
 132659358;doppione
 133641236;doppione
 133796432;doppione
+134680173;doppione
 122572816;doppione
 122599532;doppione
 127597428;doppione
@@ -3926,13 +4200,17 @@
 133765758;doppione
 133874580;doppione
 134017527;doppione
+134305397;doppione
 134463127;doppione
 134526655;doppione
+59510418;doppione
+73228364;doppione
 89357817;doppione
 90499215;doppione
 107121627;doppione
 122164780;doppione
 127100319;doppione
+127171989;doppione
 127544912;doppione
 127874270;doppione
 128405332;doppione
@@ -3944,10 +4222,12 @@
 133366788;doppione
 133870662;doppione
 134520791;doppione
+134925005;doppione
 67001647;doppione
 72042332;doppione
 88617421;doppione
 107701657;doppione
+109719469;doppione
 113909993;doppione
 114196725;doppione
 120477116;doppione
@@ -3999,6 +4279,10 @@
 133870502;doppione
 134492719;doppione
 134996733;doppione
+135120065;doppione
+135134687;doppione
+135209481;doppione
+135232771;doppione
 86131296;privato: canone troppo basso per la zona
 90082527;privato: canone troppo basso per la zona
 100111866;privato: canone troppo basso per la zona
@@ -4025,7 +4309,7 @@
 111311027;privato: canone troppo basso per la zona
 121099654;privato: canone troppo basso per la zona
 123154595;privato: canone troppo basso per la zona
-116309553;privato: canone troppo basso per la zona
+129399298;privato: canone troppo basso per la zona
 122906606;privato: canone troppo basso per la zona
 132540568;privato: canone troppo basso per la zona
 133804622;privato: canone troppo basso per la zona
@@ -4036,7 +4320,6 @@
 132929998;privato: canone troppo basso per la zona
 134822933;privato: canone troppo basso per la zona
 134910383;privato: canone troppo basso per la zona
-86843854;privato: canone troppo basso per la zona
 113258193;privato: canone troppo basso per la zona
 121975122;privato: canone troppo basso per la zona
 132704988;privato: canone troppo basso per la zona
@@ -4060,3 +4343,6 @@
 135069975;privato: canone troppo basso per la zona
 135153689;privato: canone troppo basso per la zona
 135168121;privato: canone troppo basso per la zona
+135149251;privato: canone troppo basso per la zona
+135230803;privato: canone troppo basso per la zona
+135234257;privato: canone troppo basso per la zona
