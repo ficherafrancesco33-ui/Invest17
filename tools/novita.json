@@ -828,14 +828,15 @@
   "1a2208e70265b6b0",
   "1a225afb4724a438",
   "1a22ada8119866b8",
-  "1a230025a01896a2"
+  "1a230025a01896a2",
+  "1a2352909ed128fc"
  ],
  "pendenti": [
   {
-   "titolo": "Ricerca salvata \"Immobili in vendita nell'area disegnata\" (avvisi del 26/11, 27/11, 28/11, 29/11, 30/11 e 01/12/2026: 121, 99, 97, 35, 25 e 71 nuovi annunci)",
-   "link": "https://clicks.immobiliare.it/f/a/daoVCS-7pVVavb_xcCrYsg~~/AAAHahA~/GAKZ5GBTfiOCZ3CHD_AA6SCzlqqCwMEhqP4Y6CQfnXqsxDAmip5giqp1MDQoSkFz3o6fuCEP-rhAGPuq5aXmjRUGvuNg3FOF3S7BPm62Z0Zj4G-ReqkUKCNc9WY8-tkWtsCPRWREjbRqcoNCqJO6bX8abcGis0-OqwMkZsOMv8ovDH1J-pPDHrn0_T4x6Xn9kkDmlMXF6-dVI2DRqiu6e-WxV0Jg2AEWO-AHAz2Y6xbGh4BR4zT6UQO7xTcQExpqOxHGiGHJiyVn-4fCCua0PItJz7snM5tHYuLnMr-VYhhfPiZ27vcKPktsvGAzlregjhDip3cNUAXrvg5pCfZdKreqEwKzs5xQoVLnZzSz3V_3l3NDMjNnmNs0-REyAFWY75I_v106MaV6wKE30QC7wA8XfT6OXNYetDzKiIVoWcD1EKK9PSqITenZr2L8j2NfXXXzDs-aBV29L_V99uiPbM2U-HF206qMbMmuM2Uv4SFQJmKrLLyQCsloK_RqlALH2vxX7k6Kpar4WWU7MhDn9zYkvR7mjrwbrybG3shIU7zb1F2SKNefLiEQDPn1oka4MgxCbJC0ldotG8mOXeVe8i-7aR4-L7YyXpbxdB5cy8yNMMIXJKcVU8N3-wzJcMNwYSa9qOsDjGd2PsWYhuzNOIJYmwDyB-SASmOINtDoY2uGFAP8uwCa7_lT8B1yxA_ALg6K_d3Ug0oKhs2QQYsU3lpLKSc7DuPJ5lmqf0Y9utH1gDuAz5uNw8f9P7ZvRSSyI8NtGOhCE9xKQZ9lh88kUQ~~",
-   "email": "1a230025a01896a2",
-   "motivo": "403 Immobiliare il 01/12 alle 10:45 UTC: Chrome raggiungibile, pagina della ricerca aperta ma la chiamata della lista (api-next/search-list/listings) ha risposto 403; nessun annuncio letto, da riprovare al prossimo giro (prima il 30/11: captcha)"
+   "titolo": "Ricerca salvata \"Immobili in vendita nell'area disegnata\" (avvisi del 26/11, 27/11, 28/11, 29/11, 30/11, 01/12 e 02/12/2026: 121, 99, 97, 35, 25, 71 e 68 nuovi annunci)",
+   "link": "https://clicks.immobiliare.it/f/a/JFLmVWzO7-98n0-AufelrQ~~/AAAHahA~/7N5DKPm9i0RejMhAVlSHJxLVQK4FlldwnbcPN_5Jb1Wp3HWolhuQ4MO2I-VmmsINb_TXLiCiysjc9I40a4VZNcSUway4g8lOhJIKVoP7hJmke2QAXReZQHgUobBkREELBx2qQeG8FCT_6W2607IYzjUBusB_pwhdILz09MqKzd4cIYWLGja809AEaVJRVV2qM4Z4eqTSY1pW-DnWKt4B4puqL9eEU0vKm6u9Bzx02304Tws3VFLI4wIs63P5C__B78Ee-fZjlHvUIqxWYfnmN5S_akVPi6MGSSVhwM0BSD8hh9eikYCf9hOqrFkb467bPBTTnh4hVwNuBimDpuMlx6-Xf5ZMY04kxJRCVFDSmzTjzVfGWktOfxFpEDCa0OXzDHjIl2ZO-RLFz6p8dfGAewri-FY3vxd4s32Bixd-WOX-918T9d0sUVw4HDzBhjfe6B8XoO7wMwIdib-6GowGZHYoWV0_jjrkLLDmwR1DcBMUgvLkglvgxiTsUIrRgbvkZv7wqPkzbmfmiTmkr0-1tdtIUDNd4dwCY0oLbZGe9g8uYVFmLXO3I94iqeQJtwvrCm21kN60JQCUqZwmKx1QSEuR0UB6P7F6nJ9uxrEe9FmHE8zRfyL13X-t3MlZWq6Ruv5eCqbUG4aivFkGdxD9rZI_q6soYFwnb3leJrPA2glKUbHwT-e2elb2f5HiqcaRIMRz9jD8747b7CxN6pe6A7ROQxCm5i0nfYUbGlsRLgNV4d-ziSKH8cKhipuqv_L6ewm5POAvR5LPPaBNawb9MQ~~",
+   "email": "1a2352909ed128fc",
+   "motivo": "02/12 alle 14:55 UTC: Chrome non raggiungibile (Mac spento o estensione non collegata), ricerca non aperta; da riprovare al prossimo giro (01/12: 403 sulla lista, 30/11: captcha)"
   },
   {
    "titolo": "Bilocale buono stato, piano terra, Cameri",
@@ -903,6 +904,15 @@
    "link": "https://clicks.immobiliare.it/f/a/orskg8FzeX-Q0uFd7WWQsQ~~/AAAHahA~/j4uMr_uZW_aB3kTR1HxTT6GtEjhVKlJTbJIcKgUN0kyxejNq00XIDNyyEaFAuIIr-Roqf2lMglY_RY-VyXLIAAAYSmUMnQ8E_OvFPkEy10B830euG_1j4oCrqfa5k24GJ1HNzGB7L5yVEXFjQKWtW4TEF2bIxLU-0tHIU_AOn-XM8krEV-wNKXqyvBRFsdnFZKYDrG5BWFiLiSPIvRawIiNPUiuzuMxTWKWxRy7zkovP8pcvGFcBmtr5fZ_MCskzTCTO8Oqhx81cwPy1SD9_Lg~~",
    "email": "1a22ada8119866b8",
    "motivo": "annuncio in evidenza, Chrome non raggiungibile: scheda non aperta"
+  },
+  {
+   "titolo": "Monolocale Cascina San Nazzaro 8, Centro, Bellusco",
+   "prezzo": 49000,
+   "mq": 25,
+   "locali": 1,
+   "link": "https://clicks.immobiliare.it/f/a/lZxaSLn4ZFFNEygQbyuk2w~~/AAAHahA~/dAb10qZ_AnpYlChRRu9qia42liecbPMEj-Gvo7lxfkhxZE_PBa5Tv8OMdHQLwh8c5MkDMtm76zW7NMLMgKZQgOrbg81GLQ-g1-J9pDMk1wfJQgmt9BSdd4eHBB-yf4Y9Vl7heLs46I9NhwZJV1eqOunUEtufvILTmikUyJA5aG1MKgtIRValHVAiPRtPeAgk34S1_AdhHp86vTepEaHhJKuv45SdXnaYgB1FXpdynIikDdj4tk1T1LSou_xsiwB-",
+   "email": "1a2352909ed128fc",
+   "motivo": "Chrome non raggiungibile il 02/12: scheda non aperta (25 m², al limite minimo)"
   }
  ],
  "visti": [
